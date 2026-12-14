@@ -1,0 +1,96 @@
+# 数据源配置。改完不用重启：schedule 模式每轮都会重新读取。
+#
+# defaults 里是所有来源的公共参数，每个来源可以单独覆盖。
+# 令牌/密码不要写在这里，只放环境变量（见 oauth_api 示例）。
+
+defaults:
+  # 诚实的身份标识：写上你的项目名和联系方式。采集器不会轮换或伪装 User-Agent。
+  user_agent: "MyTrendCollector/0.1 (+mailto:you@example.com)"
+  interval_minutes: 60            # 调度间隔
+  min_interval_seconds: 10        # 同一来源两次请求的最小间隔
+  jitter_seconds: [1, 5]          # 随机间隔
+  max_retries: 2                  # 429 / 5xx 在同一次运行里最多重试几次
+  backoff_base_seconds: 2         # 指数退避基数：2、4、8 秒……再加随机抖动
+  max_inline_wait_seconds: 60     # Retry-After 超过这个秒数就不在本次等，交给下次调度
+  max_interval_multiplier: 8      # 每次 429 调度间隔翻倍，最多放慢到 8 倍；成功一次减半
+  stale_after_hours: 6            # 超过多久没成功，就标记“数据已过期”
+  backfill_chunk_hours: 24        # 补采时每次请求的时间段长度
+  backfill_max_days: 7            # 最多补采多少天，更早的缺口标为“无法补采”
+  breaker:
+    captcha_cooldown_hours: 24    # 遇到验证码暂停多久
+    captcha_manual_reset: false   # true = 遇到验证码后必须人工 reset 才恢复
+    structure_fail_threshold: 3   # 结构变化连续几次后熔断
+    structure_cooldown_hours: 6
+    unavailable_fail_threshold: 5 # 来源不可用连续几次后熔断
+    unavailable_cooldown_hours: 1
+    max_cooldown_hours: 72        # 试探恢复失败时冷却期翻倍，最长 72 小时
+
+sources:
+  # ① 手动导入：把你合法导出的 CSV / JSON / HTML 放进 inbox/manual_inbox/ 即可。
+  #    它也是下面公开来源的“回退来源”，保证数据管道不断。
+  - name: manual_inbox
+    plugin: manual_import
+    dataset: product_heat
+    interval_minutes: 30
+    options:
+      inbox: inbox/manual_inbox
+      metric: heat
+      timezone: Asia/Tokyo        # CSV 里的时间不带时区时，按东京时间理解
+      html:                        # 导入保存下来的 HTML 页面时用的解析规则
+        item_selector: "li.item"
+        metric: heat
+        fields:
+          item_key: {selector: ".item-id"}
+          value: {selector: ".heat"}
+
+  # ② 公开 HTML 页面示例（默认停用）。只在对方允许（robots.txt、服务条款）时启用。
+  - name: example_public_ranking
+    plugin: html_page
+    dataset: product_heat
+    enabled: false
+    interval_minutes: 120
+    fallbacks: [manual_inbox]
+    options:
+      url: https://example.com/ranking
+      item_selector: "li.item"
+      metric: heat
+      fields:
+        item_key: {selector: ".item-id"}
+        value: {selector: ".heat"}
+        title: {selector: ".title"}
+
+  # ③ 公开 JSON 接口示例（默认停用）。window_params: true 表示可以按时间段取数 → 失败恢复后自动补采。
+  - name: example_public_trend_api
+    plugin: json_api
+    dataset: keyword_trend
+    enabled: false
+    interval_minutes: 360
+    options:
+      url: https://api.example.com/v1/trends
+      params: {keyword: "防災グッズ", from: "{start_date}", to: "{end_date}"}
+      window_params: true
+      items_path: data.points
+      item_key_path: keyword
+      value_path: score
+      observed_at_path: date
+      metric: search_score
+      timezone: Asia/Tokyo
+
+  # ④ 官方 API（OAuth / API Key）示例（默认停用）。
+  #    先在官方开发者后台由你本人完成授权，把令牌放进环境变量 EXAMPLE_API_TOKEN，
+  #    再执行：python -m collector auth-done example_official_api
+  - name: example_official_api
+    plugin: oauth_api
+    dataset: shop_sales
+    enabled: false
+    interval_minutes: 60
+    options:
+      url: https://open-api.example.com/v1/products/stats
+      token_env: EXAMPLE_API_TOKEN
+      params: {start_time: "{start_ts}", end_time: "{end_ts}"}
+      window_params: true
+      items_path: data.list
+      item_key_path: product_id
+      value_path: sold_count
+      observed_at_path: stat_time
+      metric: units_sold

@@ -1,0 +1,5 @@
+# 在自己的云服务器上用 cron 定时运行（crontab -e 后粘贴，路径改成你的）。
+# 每 10 分钟检查一次“到点的来源”；每个来源自己的间隔在 sources.yaml 里设置。
+# DATABASE_URL 和 API 令牌写在 /home/you/data_collector/.env 里（不要提交到 git）。
+
+*/10 * * * * cd /home/you/data_collector && set -a && . ./.env && set +a && ./.venv/bin/python -m collector run-due >> logs/collector.log 2>&1

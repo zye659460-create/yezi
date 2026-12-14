@@ -1,0 +1,9 @@
+[project]
+name = "data-collector"
+version = "0.1.0"
+description = "插件化数据采集器：PostgreSQL + 定时任务 + 可验证的判断器"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

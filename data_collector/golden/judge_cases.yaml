@@ -1,0 +1,156 @@
+# 标准答案集：人工写好的“输入 → 应得结论”。
+# 运行 `python -m collector judge-eval` 会逐条核对，任何一条不通过都会列出原因。
+# 发现判断器判错了：先在这里补一个用例（写上你认为正确的结论），再去改 config/judge_rules.yaml，
+# 直到全部通过。这样每次改规则都不会把以前判对的情况改坏。
+#
+# 用例里省略的字段：metric 默认 heat，observed_at 默认等于 collected_at，history 默认为空。
+
+judge_cases:
+  - name: 正常一批数据
+    input:
+      collected_at: "2026-12-14T10:00:00+00:00"
+      records:
+        - {item_key: P001, value: 12000}
+        - {item_key: P002, value: 8450}
+      history: {"P001|heat": [11000, 11500, 11800], "P002|heat": [8000, 8200, 8300]}
+      recent_batch_sizes: [2, 2, 2]
+    expect: {verdict: ACCEPT, record_verdicts: [ACCEPT, ACCEPT], must_hit: []}
+
+  - name: 验证码页面不能当数据
+    input:
+      collected_at: "2026-12-14T10:00:00+00:00"
+      page_class: captcha
+      records: []
+    expect: {verdict: REJECT, must_hit: [B01_PAGE_NOT_NORMAL]}
+
+  - name: 页面正常但一条都没解析出来，不能写成热度为零
+    input:
+      collected_at: "2026-12-14T10:00:00+00:00"
+      records: []
+    expect: {verdict: REJECT, must_hit: [B02_EMPTY_BATCH]}
+
+  - name: 数值是“--”解析不出来，这一条拒收而不是写 0
+    input:
+      collected_at: "2026-12-14T10:00:00+00:00"
+      records:
+        - {item_key: P001, value: 12000}
+        - {item_key: P002, value: null, raw: {value_text: "--"}}
+    expect: {verdict: ACCEPT, record_verdicts: [ACCEPT, REJECT], must_hit: [R02_VALUE_MISSING]}
+
+  - name: 真实归零（历史本来就很低）应该接受
+    input:
+      collected_at: "2026-12-14T10:00:00+00:00"
+      records:
+        - {item_key: P009, value: 0}
+      history: {"P009|heat": [3, 1, 2, 0]}
+    expect: {verdict: ACCEPT, record_verdicts: [ACCEPT], must_not_hit: [R04_ZERO_AFTER_HIGH]}
+
+  - name: 一直几千的热度突然变 0，隔离待人工确认
+    input:
+      collected_at: "2026-12-14T10:00:00+00:00"
+      records:
+        - {item_key: P001, value: 0}
+        - {item_key: P002, value: 8450}
+      history: {"P001|heat": [5000, 5200, 4900, 5100], "P002|heat": [8000, 8200, 8300]}
+    expect: {verdict: ACCEPT, record_verdicts: [QUARANTINE, ACCEPT], must_hit: [R04_ZERO_AFTER_HIGH]}
+
+  - name: 大部分条目都是 0，疑似骨架屏/占位符
+    input:
+      collected_at: "2026-12-14T10:00:00+00:00"
+      records:
+        - {item_key: A, value: 0}
+        - {item_key: B, value: 0}
+        - {item_key: C, value: 0}
+        - {item_key: D, value: 0}
+        - {item_key: E, value: 0}
+        - {item_key: F, value: 35}
+    expect: {verdict: QUARANTINE, must_hit: [B03_MOSTLY_ZERO]}
+
+  - name: 条数从 50 条掉到 5 条，疑似只加载了一部分
+    input:
+      collected_at: "2026-12-14T10:00:00+00:00"
+      records:
+        - {item_key: A, value: 100}
+        - {item_key: B, value: 90}
+        - {item_key: C, value: 80}
+        - {item_key: D, value: 70}
+        - {item_key: E, value: 60}
+      recent_batch_sizes: [50, 48, 52, 50]
+    expect: {verdict: QUARANTINE, must_hit: [B04_BATCH_SIZE_DROP]}
+
+  - name: 负数热度拒收
+    input:
+      collected_at: "2026-12-14T10:00:00+00:00"
+      records:
+        - {item_key: A, value: -5}
+        - {item_key: B, value: 30}
+    expect: {verdict: ACCEPT, record_verdicts: [REJECT, ACCEPT], must_hit: [R03_VALUE_NEGATIVE]}
+
+  - name: 比历史中位数暴涨 50 倍，隔离
+    input:
+      collected_at: "2026-12-14T10:00:00+00:00"
+      records:
+        - {item_key: A, value: 50000}
+      history: {"A|heat": [900, 1000, 1100]}
+    expect: {verdict: ACCEPT, record_verdicts: [QUARANTINE], must_hit: [R05_ABNORMAL_JUMP]}
+
+  - name: 涨 3 倍属于正常波动（爆款起量），接受
+    input:
+      collected_at: "2026-12-14T10:00:00+00:00"
+      records:
+        - {item_key: A, value: 3000}
+      history: {"A|heat": [900, 1000, 1100]}
+    expect: {verdict: ACCEPT, record_verdicts: [ACCEPT], must_not_hit: [R05_ABNORMAL_JUMP]}
+
+  - name: 观测时间在未来（时区解析错），拒收
+    input:
+      collected_at: "2026-12-14T10:00:00+00:00"
+      records:
+        - {item_key: A, value: 10, observed_at: "2026-12-14T19:00:00+00:00"}
+        - {item_key: B, value: 10}
+    expect: {verdict: ACCEPT, record_verdicts: [REJECT, ACCEPT], must_hit: [R06_FUTURE_TIMESTAMP]}
+
+  - name: 每一条都被拒收，整批拒收
+    input:
+      collected_at: "2026-12-14T10:00:00+00:00"
+      records:
+        - {item_key: A, value: null}
+        - {item_key: "", value: 10}
+    expect: {verdict: REJECT, record_verdicts: [REJECT, REJECT], must_hit: [B05_ALL_RECORDS_REJECTED, R01_KEY_MISSING]}
+
+  - name: 补采时拿到窗口之前很久的旧数据，隔离
+    input:
+      collected_at: "2026-12-14T10:00:00+00:00"
+      window_start: "2026-12-10T00:00:00+00:00"
+      records:
+        - {item_key: A, value: 10, observed_at: "2026-11-01T00:00:00+00:00"}
+        - {item_key: A, value: 12, observed_at: "2026-12-11T00:00:00+00:00"}
+    expect: {verdict: ACCEPT, record_verdicts: [QUARANTINE, ACCEPT], must_hit: [R07_BEFORE_WINDOW]}
+
+  - name: 同一批里重复出现，第二条隔离
+    input:
+      collected_at: "2026-12-14T10:00:00+00:00"
+      records:
+        - {item_key: A, value: 10}
+        - {item_key: A, value: 11}
+    expect: {verdict: ACCEPT, record_verdicts: [ACCEPT, QUARANTINE], must_hit: [R08_DUPLICATE_IN_BATCH]}
+
+  - name: 历史不足 3 次时，0 值不做历史比较
+    input:
+      collected_at: "2026-12-14T10:00:00+00:00"
+      records:
+        - {item_key: A, value: 0}
+      history: {"A|heat": [5000, 5100]}
+    expect: {verdict: ACCEPT, record_verdicts: [ACCEPT], must_not_hit: [R04_ZERO_AFTER_HIGH]}
+
+page_cases:
+  - {name: 正常排行榜（含验证码脚本和“ログイン”链接）, file: pages/normal_ranking.html, status: 200, expect: normal}
+  - {name: 正常排行榜在找不到数据时也不误判为验证码, file: pages/normal_ranking.html, status: 200, data_missing: true, expect: normal}
+  - {name: Cloudflare 挑战页（403）, file: pages/captcha_challenge.html, status: 403, expect: captcha}
+  - {name: Cloudflare 挑战页（200）, file: pages/captcha_challenge.html, status: 200, expect: captcha}
+  - {name: 中文滑块验证页, file: pages/captcha_cn_slider.html, status: 200, expect: captcha}
+  - {name: 改版后的页面（无任何标记，应走“结构变化”）, file: pages/redesigned_ranking.html, status: 200, data_missing: true, expect: normal}
+  - {name: 登录墙（找不到数据时）, file: pages/login_wall.html, status: 200, data_missing: true, expect: login_wall}
+  - {name: 软 404（200 但内容是错误页）, file: pages/soft_404.html, status: 200, data_missing: true, expect: error_page}
+  - {name: 硬 404, file: pages/soft_404.html, status: 404, expect: error_page}
+  - {name: 空响应, text: "", status: 200, expect: empty}

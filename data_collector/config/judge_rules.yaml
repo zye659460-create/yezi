@@ -1,0 +1,137 @@
+# 判断规则表（白盒）：改这里就能调整判断器，不用改代码。
+#
+# verdict 含义：
+#   REJECT      拒收：不入库（整批规则命中 = 整批不入库，记一次失败）
+#   QUARANTINE  隔离：入库但状态为 quarantined，不进“最新数据”，等人工确认
+#   WARN        提醒：正常入库，但在判断记录里留下标记
+#
+# 每次判断都会把“命中的规则编号 + 证据数值”写进 judgments 表，
+# 用 `python -m collector judge-explain <编号>` 查看，
+# 用 `python -m collector judge-eval` 对照标准答案集复核。
+
+page_markers:
+  # 出现即判定为验证码/人机验证（挑战页专用字样）
+  captcha_strong:
+    - "cf-challenge"
+    - "cf_chl_"
+    - "challenge-platform"
+    - "verify you are human"
+    - "are you a robot"
+    - "unusual traffic from your computer"
+    - "人机验证"
+    - "安全验证"
+    - "滑动验证"
+    - "请完成验证"
+    - "私はロボットではありません"
+    - "ロボットではないことを確認"
+    - "画像認証"
+  # 正常页面也可能出现（例如联系表单），只有在 HTTP 出错或“页面上找不到数据”时才算验证码
+  captcha_weak:
+    - "captcha"
+    - "recaptcha"
+    - "hcaptcha"
+    - "turnstile"
+    - "验证码"
+    - "認証コード"
+  # 只有在 401/403 或“页面上找不到数据”时才算登录墙（避免把页眉的“登录”按钮当真）
+  login_wall:
+    - "please log in"
+    - "sign in to continue"
+    - "ログインしてください"
+    - "ログインが必要です"
+    - "请登录"
+    - "登录后查看"
+  # 只有在 HTTP 出错或“页面上找不到数据”时才算错误页
+  error_page:
+    - "404 not found"
+    - "page not found"
+    - "service unavailable"
+    - "internal server error"
+    - "ページが見つかりません"
+    - "エラーが発生しました"
+    - "页面不存在"
+    - "系统繁忙"
+
+rules:
+  # ---------- 整批规则 ----------
+  B01_PAGE_NOT_NORMAL:
+    scope: batch
+    verdict: REJECT
+    desc: 页面被判定为验证码 / 登录墙 / 错误页 / 空页面，不能当数据用
+
+  B02_EMPTY_BATCH:
+    scope: batch
+    verdict: REJECT
+    desc: 页面看起来正常，但一条记录都没解析出来（不能当成“热度为零”）
+
+  B03_MOSTLY_ZERO:
+    scope: batch
+    verdict: QUARANTINE
+    desc: 大部分记录的值是 0，疑似解析到了占位符或骨架屏
+    params:
+      min_records: 5
+      max_zero_ratio: 0.8
+
+  B04_BATCH_SIZE_DROP:
+    scope: batch
+    verdict: QUARANTINE
+    desc: 本次条数比最近几次成功运行的中位数少很多，疑似页面只加载了一部分
+    params:
+      min_history: 3
+      max_drop_ratio: 0.7
+
+  B05_ALL_RECORDS_REJECTED:
+    scope: batch
+    verdict: REJECT
+    desc: 每一条记录都被单条规则拒收
+
+  # ---------- 单条规则 ----------
+  R01_KEY_MISSING:
+    scope: record
+    verdict: REJECT
+    desc: 商品/关键词标识为空
+
+  R02_VALUE_MISSING:
+    scope: record
+    verdict: REJECT
+    desc: 数值没解析出来（为空），禁止当作 0 写入
+
+  R03_VALUE_NEGATIVE:
+    scope: record
+    verdict: REJECT
+    desc: 数值为负，不可能是热度/销量
+
+  R04_ZERO_AFTER_HIGH:
+    scope: record
+    verdict: QUARANTINE
+    desc: 本次是 0，但该条目历史中位数很高，疑似解析错误而不是真实归零
+    params:
+      min_history: 3
+      min_median: 100
+
+  R05_ABNORMAL_JUMP:
+    scope: record
+    verdict: QUARANTINE
+    desc: 与历史中位数相比暴涨或暴跌超过 factor 倍
+    params:
+      min_history: 3
+      factor: 20
+
+  R06_FUTURE_TIMESTAMP:
+    scope: record
+    verdict: REJECT
+    desc: 观测时间晚于采集时间（时间解析错误）
+    params:
+      tolerance_minutes: 10
+
+  R07_BEFORE_WINDOW:
+    scope: record
+    verdict: QUARANTINE
+    desc: 观测时间早于本次请求的时间窗口，疑似拿到了缓存的旧数据
+    params:
+      tolerance_hours: 24
+
+  R08_DUPLICATE_IN_BATCH:
+    scope: record
+    verdict: QUARANTINE
+    desc: 同一批里同一条目、同一指标、同一时间出现了不止一次

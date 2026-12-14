@@ -1,0 +1,42 @@
+# 用 GitHub Actions 定时运行采集器（免费额度内即可）。
+# 使用方法：把这个文件复制到仓库根目录的 .github/workflows/collector.yml，
+# 再在 GitHub 仓库 Settings → Secrets and variables → Actions 里添加：
+#   DATABASE_URL        云端 PostgreSQL 连接串（Supabase / Neon 等）
+#   EXAMPLE_API_TOKEN   （可选）官方 API 令牌，名字要和 sources.yaml 里的 token_env 一致
+# 注意：GitHub 的定时任务最短 5 分钟一次，而且高峰期可能延迟几分钟。
+
+name: data-collector
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"     # 每 30 分钟检查一次“到点的来源”（每个来源自己的间隔在 sources.yaml）
+  workflow_dispatch: {}         # 也可以在 Actions 页面手动点运行
+
+concurrency:
+  group: data-collector         # 上一次还没跑完就不启动新的
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: data_collector
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m collector init-db
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      - run: python -m collector run-due
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          EXAMPLE_API_TOKEN: ${{ secrets.EXAMPLE_API_TOKEN }}
+      - run: python -m collector status
+        if: always()
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
