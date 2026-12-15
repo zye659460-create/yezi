@@ -4,3 +4,5 @@ __pycache__/
 .pytest_cache/
 data_collector/collector.db
 data_collector/inbox/
+.env
+*.env.local

@@ -36,12 +36,23 @@ sources:
       inbox: inbox/manual_inbox
       metric: heat
       timezone: Asia/Tokyo        # CSV 里的时间不带时区时，按东京时间理解
+      encoding: auto              # CSV 编码：auto = 先试 UTF-8 再试 GBK；日文系统导出的文件改成 cp932
       html:                        # 导入保存下来的 HTML 页面时用的解析规则
         item_selector: "li.item"
         metric: heat
         fields:
           item_key: {selector: ".item-id"}
           value: {selector: ".heat"}
+
+  # ①-b 示例数据专用（2_demo.bat 用它验证整条链路），数据集是 demo，不会混进真实数据。
+  - name: manual_demo
+    plugin: manual_import
+    dataset: demo
+    schedule: false
+    options:
+      inbox: inbox/demo
+      metric: heat
+      timezone: Asia/Tokyo
 
   # ② 公开 HTML 页面示例（默认停用）。只在对方允许（robots.txt、服务条款）时启用。
   - name: example_public_ranking

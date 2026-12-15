@@ -32,7 +32,7 @@ from sqlalchemy import (
     create_engine,
     text,
 )
-from sqlalchemy.engine import Engine
+from sqlalchemy.engine import Engine, make_url
 
 metadata = MetaData()
 TS = DateTime(timezone=True)
@@ -178,15 +178,33 @@ def database_url(explicit: str | None = None) -> str:
     return normalize_url(explicit or os.environ.get("DATABASE_URL") or "sqlite:///collector.db")
 
 
+def connect_args_for(url: str) -> dict:
+    """PostgreSQL 连接参数：10 秒连不上就报错；Transaction pooler（6543 端口）关闭预编译语句。"""
+    parsed = make_url(url)
+    if not parsed.drivername.startswith("postgresql"):
+        return {}
+    args: dict = {"connect_timeout": 10}
+    if parsed.port == 6543:
+        args["prepare_threshold"] = None
+    return args
+
+
 def make_engine(url: str | None = None) -> Engine:
-    return create_engine(database_url(url), pool_pre_ping=True, future=True)
+    resolved = database_url(url)
+    return create_engine(resolved, pool_pre_ping=True, future=True, connect_args=connect_args_for(resolved))
 
 
 def init_db(engine: Engine) -> None:
     metadata.create_all(engine)
     with engine.begin() as conn:
         if engine.dialect.name == "postgresql":
-            conn.execute(text("CREATE OR REPLACE VIEW latest_records_v AS " + LATEST_VIEW_SQL))
+            # Supabase 会把 public 里的表自动开放给网页 API（anon key）。
+            # 开启行级安全且不加任何策略 = 网页 API 读写不到；本程序用表的所有者连接，不受影响。
+            for table in metadata.sorted_tables:
+                conn.execute(text(f'ALTER TABLE "{table.name}" ENABLE ROW LEVEL SECURITY'))
+            version = int(conn.execute(text("SHOW server_version_num")).scalar_one())
+            options = " WITH (security_invoker = true)" if version >= 150000 else ""
+            conn.execute(text(f"CREATE OR REPLACE VIEW latest_records_v{options} AS " + LATEST_VIEW_SQL))
         else:
             conn.execute(text("DROP VIEW IF EXISTS latest_records_v"))
             conn.execute(text("CREATE VIEW latest_records_v AS " + LATEST_VIEW_SQL))

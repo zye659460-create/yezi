@@ -1,6 +1,8 @@
 """命令行入口：python -m collector <命令>
 
 常用：
+  setup-db                     连接 Supabase：粘贴连接串 + 输入密码，测试后保存到 .env 并建表
+  check-db                     检查数据库连接和数据表
   init-db                      建表（第一次用）
   run <来源>                   跑一个来源
   run-due                      跑所有“到点了”的来源（给 cron / 定时任务用）
@@ -18,7 +20,9 @@
 from __future__ import annotations
 
 import argparse
+import getpass
 import os
+import shutil
 import sys
 import time
 import unicodedata
@@ -26,7 +30,8 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
-from collector.config import DEFAULT_CONFIG_PATH, load_config
+from collector.config import DEFAULT_CONFIG_PATH, PROJECT_ROOT, load_config
+from collector.envfile import load_env, read_env, set_env_value
 from collector.judge.engine import Judge
 from collector.judge.evaluate import (
     DEFAULT_GOLDEN_PATH,
@@ -40,6 +45,10 @@ from collector.judge.rules import VERDICTS, load_rules
 from collector.models import ERROR_LABELS_ZH, utcnow
 from collector.runner import Runner
 from collector.storage import Repo, init_db, make_engine
+from collector.storage.db import database_url
+from collector.supabase import PLACEHOLDERS, analyze_url, build_url, check_connection, explain_error
+
+DEFAULT_ENV_PATH = PROJECT_ROOT / ".env"
 
 
 # ---------- 输出工具 ----------
@@ -77,7 +86,8 @@ def print_table(headers: list[str], rows: list[list[Any]]) -> None:
 # ---------- 命令 ----------
 def _setup(args):
     if not args.db and "DATABASE_URL" not in os.environ:
-        print("提示：没有设置 DATABASE_URL，使用本地 SQLite 文件 collector.db（仅供试用）", file=sys.stderr)
+        print("提示：没有找到数据库连接串，使用本地 SQLite 文件 collector.db（仅供试用）。"
+              "要连 Supabase 请先运行 setup-db", file=sys.stderr)
     engine = make_engine(args.db)
     repo = Repo(engine)
     return engine, repo
@@ -87,6 +97,109 @@ def _runner(args, repo) -> Runner:
     config = load_config(args.config)
     judge = Judge(load_rules(args.rules))
     return Runner(config, repo, judge)
+
+
+def _short_error(exc: BaseException) -> str:
+    lines = [ln for ln in str(exc).splitlines() if ln.strip() and "sqlalche.me" not in ln]
+    return " ".join(lines[:3])[:500]
+
+
+def cmd_setup_db(args) -> int:
+    env_path = Path(args.env_file)
+    print("=== 连接 Supabase 数据库 ===")
+    print("1. 打开 Supabase 项目后台，点页面顶部的 Connect 按钮")
+    print("2. 在 Connection String 里：Type 选 URI，Method 选 Session pooler")
+    print("3. 复制整串，形如 postgresql://postgres.xxxx:[YOUR-PASSWORD]@aws-0-xxx.pooler.supabase.com:5432/postgres")
+    print()
+    if read_env(env_path).get("DATABASE_URL") and not args.yes:
+        answer = input(f"{env_path} 里已经有连接串，要替换吗？[y/N] ").strip().lower()
+        if answer not in ("y", "yes", "是"):
+            print("保持原样，没有修改。")
+            return 0
+    raw = args.url or input("粘贴连接串后按回车：").strip()
+    password = None
+    if any(ph in raw for ph in PLACEHOLDERS):
+        password = getpass.getpass("输入数据库密码（输入时屏幕不显示，这是正常的，输完按回车）：")
+    try:
+        url = build_url(raw, password)
+    except ValueError as exc:
+        print(f"连接串有问题：{exc}")
+        return 2
+    for note in analyze_url(url):
+        print(f"提醒：{note}")
+
+    from sqlalchemy.engine import make_url
+
+    print(f"正在连接 {make_url(url).render_as_string(hide_password=True)} …")
+    engine = make_engine(url)
+    try:
+        info = check_connection(engine)
+    except Exception as exc:  # 连接失败：给出原因和中文建议，不保存
+        print(f"连接失败：{_short_error(exc)}")
+        print(f"建议：{explain_error(exc)}")
+        print("连接串没有保存。改好后重新运行 setup-db。")
+        return 1
+    set_env_value(env_path, "DATABASE_URL", url)
+    os.environ["DATABASE_URL"] = url
+    print(f"连接成功：{info['server']}｜用户 {info['user']}｜加密连接：{_fmt(info['ssl'])}")
+    print(f"连接串已保存到 {env_path}（这个文件不会提交到 git，也不要发给别人）")
+    init_db(engine)
+    print("数据表已建好，并已开启行级安全（Supabase 的网页 API 读不到这些表，本程序不受影响）。")
+    return 0
+
+
+def cmd_check_db(args) -> int:
+    from sqlalchemy.engine import make_url
+
+    url = database_url(args.db)
+    if url.startswith("sqlite"):
+        print("当前用的是本地 SQLite，不是 Supabase。要连 Supabase 请先运行 setup-db。")
+    else:
+        for note in analyze_url(url):
+            print(f"提醒：{note}")
+    print(f"正在连接 {make_url(url).render_as_string(hide_password=True)} …")
+    try:
+        info = check_connection(make_engine(args.db))
+    except Exception as exc:
+        print(f"连接失败：{_short_error(exc)}")
+        print(f"建议：{explain_error(exc)}")
+        return 1
+    print_table(["项目", "结果"], [
+        ["数据库", info["server"]],
+        ["用户 / 库名", f"{info['user']} / {info['database']}"],
+        ["加密连接", "-" if info["ssl"] is None else ("是" if info["ssl"] else "否")],
+        ["数据表", "已建好" if info["tables_ready"] else f"缺少 {', '.join(info['missing_tables'])}"],
+    ])
+    if not info["tables_ready"]:
+        print("还没建表：运行 python -m collector init-db")
+    return 0
+
+
+def cmd_demo(args) -> int:
+    """用示例 CSV 走一遍完整链路：放进 inbox/demo → 导入 → 判断 → 入库 → 查看。数据集是 demo，不影响真实数据。"""
+    engine, repo = _setup(args)
+    init_db(engine)
+    runner = _runner(args, repo)
+    cfg = runner.config.sources.get("manual_demo")
+    if cfg is None:
+        print("配置里没有 manual_demo 来源（config/sources.yaml）")
+        return 2
+    inbox = Path(cfg.options["inbox"])
+    inbox.mkdir(parents=True, exist_ok=True)
+    shutil.copy(PROJECT_ROOT / "examples" / "sample_export.csv", inbox / "sample_export.csv")
+    print(f"已把示例文件 sample_export.csv 放进 {inbox.resolve()}")
+    print(f"数据库：{engine.url.render_as_string(hide_password=True)}\n")
+    report = runner.run_source("manual_demo")
+    print(report.summary_zh() + "\n")
+    rows = [[r["item_key"], r["value"], r["observed_at"], "数据已过期" if r["data_stale"] else "正常"]
+            for r in repo.latest_values("demo", 20)]
+    print_table(["条目", "数值", "观测时间(UTC)", "新鲜度"], rows)
+    if report.judgment_ids:
+        print(f"\n示例里 P004 的数值是“--”，所以被拒收而不是写成 0。查看依据：python -m collector judge-explain {report.judgment_ids[-1]}")
+    if engine.dialect.name == "postgresql":
+        print("在 Supabase 后台 Table Editor 里打开 latest_records_v（或 records 表，dataset = demo）也能看到这几行。")
+    print("下一步：把你自己的 CSV 放进 inbox/manual_inbox/，双击 3_import.bat")
+    return 0 if report.status == "success" else 1
 
 
 def cmd_init_db(args) -> int:
@@ -287,6 +400,13 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--rules", default=None, help="判断规则表 judge_rules.yaml")
     sub = p.add_subparsers(dest="cmd", required=True)
 
+    s = sub.add_parser("setup-db", help="连接 Supabase：粘贴连接串、输入密码、测试连接、保存到 .env 并建表")
+    s.add_argument("--url", help="连接串（不填则交互式粘贴）")
+    s.add_argument("--env-file", default=str(DEFAULT_ENV_PATH), help="保存到哪个 .env 文件")
+    s.add_argument("--yes", action="store_true", help="已有连接串时直接替换，不再询问")
+    s.set_defaults(func=cmd_setup_db)
+    sub.add_parser("check-db", help="检查数据库连接和数据表").set_defaults(func=cmd_check_db)
+    sub.add_parser("demo", help="用示例 CSV 验证整条链路（数据集 demo）").set_defaults(func=cmd_demo)
     sub.add_parser("init-db", help="建表").set_defaults(func=cmd_init_db)
     s = sub.add_parser("run", help="跑一个来源")
     s.add_argument("source")
@@ -341,5 +461,6 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
+    load_env(DEFAULT_ENV_PATH)   # 自动读取项目目录下的 .env（系统环境变量优先）
     args = build_parser().parse_args(argv)
     return args.func(args)

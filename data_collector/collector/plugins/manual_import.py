@@ -64,8 +64,10 @@ class ManualImportPlugin(SourcePlugin):
             raise FileFormatError(f"缺少列：{missing}（需要 item_key / value / observed_at，不替你猜时间）")
         tz = self.options.get("timezone", "UTC")
         default_metric = self.options.get("metric", "value")
+        used = set(cols.values())
         records = []
         for i, row in enumerate(rows, start=1):
+            extras = {k: v for k, v in row.items() if k is not None and k not in used}  # 其他列（如商品名）原样保存
             observed_at = parse_datetime(row.get(cols["observed_at"]), tz)
             if observed_at is None:
                 raise FileFormatError(f"第{i}行的时间 {row.get(cols['observed_at'])!r} 无法解析")
@@ -75,18 +77,37 @@ class ManualImportPlugin(SourcePlugin):
                 metric=str(row.get(cols["metric"]) or default_metric),
                 value=parse_number(row.get(cols["value"])),
                 observed_at=observed_at,
-                raw={"value_text": row.get(cols["value"]), "file": file.name, "sha256": digest, "row": i},
+                raw={**extras, "value_text": row.get(cols["value"]), "file": file.name, "sha256": digest, "row": i},
             ))
         return records
+
+    def _decode(self, data: bytes) -> tuple[str, str]:
+        """CSV 编码：默认先按 UTF-8；不是 UTF-8 时按中文 Excel 常见的 GBK/GB18030。
+        日文系统导出的 Shift_JIS 文件请在配置里写 encoding: cp932。"""
+        configured = self.options.get("encoding", "auto")
+        if configured != "auto":
+            try:
+                return data.decode(configured), configured
+            except UnicodeDecodeError as exc:
+                raise FileFormatError(f"文件不是配置里写的 {configured} 编码：{exc}") from exc
+        for enc in ("utf-8-sig", "gb18030"):
+            try:
+                return data.decode(enc), enc
+            except UnicodeDecodeError:
+                continue
+        raise FileFormatError("文件编码无法识别。请在 Excel 里“另存为 → CSV UTF-8（逗号分隔）”后再放进来")
 
     def _parse_file(self, file: Path) -> list[Record]:
         data = file.read_bytes()
         digest = hashlib.sha256(data).hexdigest()
         suffix = file.suffix.lower()
         if suffix == ".csv":
-            text = data.decode("utf-8-sig")
+            text, encoding = self._decode(data)
             rows = list(csv.DictReader(text.splitlines()))
-            return self._rows_to_records(rows, file, digest)
+            records = self._rows_to_records(rows, file, digest)
+            for r in records:
+                r.raw["encoding"] = encoding
+            return records
         if suffix == ".json":
             obj = json.loads(data.decode("utf-8-sig"))
             rows = obj.get("records") if isinstance(obj, dict) else obj
@@ -109,7 +130,8 @@ class ManualImportPlugin(SourcePlugin):
         self.inbox.mkdir(parents=True, exist_ok=True)
         files = sorted(p for p in self.inbox.iterdir() if p.is_file() and p.suffix.lower() in SUPPORTED)
         if not files:
-            return FetchResult(records=[], nothing_new=True, notes=[f"{self.inbox} 里没有新文件"])
+            return FetchResult(records=[], nothing_new=True,
+                               notes=[f"{self.inbox.resolve()} 里没有新文件（支持 .csv .json .html）"])
         records: list[Record] = []
         accepted_files: list[str] = []
         notes: list[str] = []

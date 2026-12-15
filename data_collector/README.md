@@ -62,20 +62,26 @@ python -m collector latest product_heat
 python -m collector status
 ```
 
-## 2. 接云端 PostgreSQL
+## 2. 接云端 PostgreSQL（Supabase）
 
-任何 PostgreSQL 都可以（Supabase、Neon、阿里云 RDS……）。在平台上复制连接串，设成环境变量：
+**Windows 用户直接看 [QUICKSTART_SUPABASE.md](QUICKSTART_SUPABASE.md)**：双击 `1_setup.bat` → `2_demo.bat` → `3_import.bat` 三步跑通。
 
-```bash
-export DATABASE_URL="postgresql://用户名:密码@主机:5432/数据库名?sslmode=require"
-```
+命令行方式：
 
 ```bash
-python -m collector init-db
+python -m collector setup-db
 ```
 
-连接串不要写进代码或提交到 git。本地可以放在 `.env` 文件里（已在 .gitignore 中）。
+向导会让你粘贴 Supabase 的连接串（Connect → URI → Session pooler），在隐藏输入框里输入密码。它会自动转义密码里的特殊字符、加上加密连接参数、测试连接，成功后才保存到 `.env` 并建表。
+程序每次启动都会自动读取 `.env`。连不上时会给出中文原因和建议。之后随时可以检查：
+
+```bash
+python -m collector check-db
+```
+
+其他 PostgreSQL（Neon、阿里云 RDS……）也一样，或者直接设置环境变量 `DATABASE_URL`。
 `init-db` 会建好 7 张表和视图 `latest_records_v`。这个视图给出每个条目最新的可信数值，并带“数据已过期”标记，可以直接接飞书多维表格、Metabase 等看板。
+在 PostgreSQL 上，所有表都会开启行级安全（RLS），这样 Supabase 自带的网页 API 读写不到这些表。
 
 ## 3. 定时运行（三选一）
 
