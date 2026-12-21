@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
+  <title id="title">首图标题改稿 · 飘带裙摆项链</title>
+  <desc id="desc">原主标题“波浪贴着锁骨”只描写意象。改用已确认的商品名“飘带裙摆项链”，单看标题也能认出品类。</desc>
+  <defs>
+    <clipPath id="edge"><rect width="640" height="424" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+    <rect width="640" height="424" fill="#f7f1e6"/>
+    <rect y="192" width="640" height="232" fill="#103c34"/>
+    <g fill="none" stroke="#e4ba78" stroke-width="2">
+      <path d="M394 -32 Q440 207 521 258 Q606 183 655 -46" stroke="#b58a4c" stroke-width="4" stroke-dasharray="5 3"/>
+      <circle cx="521" cy="265" r="9" stroke-width="4"/>
+      <path d="M521 274 Q507 321 446 337 Q510 404 590 337 Q539 328 521 274Z" stroke-width="4"/>
+      <path d="M521 274 Q487 335 463 352 M521 274 Q504 349 485 361 M521 274 Q517 344 512 367 M521 274 Q529 346 538 365 M521 274 Q545 344 565 354"/>
+      <path d="M449 338 Q466 353 483 344 T518 345 T554 345 T588 337"/>
+    </g>
+    <path fill="#f5d796" d="M587 217 Q586 236 570 238 Q586 240 587 259 Q589 240 604 238 Q589 236 587 217Z"/>
+    <g fill="#6c5642" font-size="26">
+      <text x="35" y="50" font-weight="bold">01　原主标题</text>
+      <text id="before" x="35" y="112" font-size="43">波浪贴着锁骨</text>
+      <text x="35" y="158">只看标题，卖的是什么？</text>
+    </g>
+    <text x="35" y="248" font-size="26" fill="#f5d796" font-weight="bold">02　改后主标题</text>
+    <text id="after" x="33" y="322" font-size="58" font-weight="bold" fill="#fffaf0">飘带裙摆项链</text>
+    <text x="35" y="380" font-size="26" fill="#e3eee6">保留款式名，点明品类</text>
+  </g>
+</svg>

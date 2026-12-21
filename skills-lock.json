@@ -1,0 +1,2310 @@
+{
+  "skills": {
+    "ab-test-analyzer": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "3caab95d7efcd16dbe5a30a9347ec194c48214f716b9ad792de94c0cb0b21b08",
+      "installMode": "copy",
+      "skillPath": "skills/ab-test-analyzer/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "ab-testing": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "b3de0fe49cd06e8ae4e686623300dbba55c0accfb15b2a62eb10008656ea01d3",
+      "installMode": "copy",
+      "skillPath": "skills/ab-testing/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "account-structure-review": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "0629691e81867e0ef1fe2e9e727b7c5bf529b5cccc8379958c63a51f143db2a1",
+      "installMode": "copy",
+      "skillPath": "skills/account-structure-review/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "ad-angle-multiplier": {
+      "commit": "45f4a4a1dabe24113193369b55b929b1de4ff04a",
+      "computedHash": "0d81510dc19aa45d7cacce48ecd208fda3a9f63f2dbae304b32bf10ecf6ce1e6",
+      "installMode": "copy",
+      "skillPath": "skills/operator-os/ad-angle-multiplier/SKILL.md",
+      "source": "realkimbarrett/advertising-skills",
+      "sourceType": "github"
+    },
+    "ad-copy-variant-generator": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "9f2b8ddecf22149007f3d70c9f679445e470d84c977c38e989aba6e3dae6f32a",
+      "installMode": "copy",
+      "skillPath": "skills/ad-copy-variant-generator/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "ad-creative": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "d5938e4e53e60fc935906faf8288ba17c455632efd1b4b8b95eb99fcee2a268b",
+      "installMode": "copy",
+      "skillPath": "skills/ad-creative/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "ad-spend-allocator": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "5c62a5482d05ca005fa240e85308eb8449133c210ed5911f72a8f0ff5a21a3ed",
+      "installMode": "copy",
+      "skillPath": "skills/ad-spend-allocator/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "ads": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "65bf5640f50f409358bc6f1a16faa33d00e822138b4dffd8d044833f53a35209",
+      "installMode": "copy",
+      "skillPath": "skills/ads/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "ads-amazon": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "57b249cc5bc9dec0b9cb725380f4c8b60e81747bf6f34a1049c7215cf8710b81",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-amazon/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-apple": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "2d18fda05c9b11f61bab4f8f7df76ecd03b4f892add35153f829b007e76b5a29",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-apple/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-attribution": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "05f4cb7392d8bddef3d7676fc166d40e483236a24bacb1edd163d3ac6df94dc0",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-attribution/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-audit": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "3e863917789a1c710fda7db4b59181cfc856cfba5e07c21a5c4bb9838dff9aad",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-audit/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-budget": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "742528ce13c401dbc44196a36f686553a0cbab474adb4ca52b3f8e174d7d3cda",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-budget/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-competitor": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "78de3f7c5c9ad66bb11f7bdc8c334aed1793418e69f0552e0b9f04f945461cc6",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-competitor/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-create": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "97c53de703f604064c82c184dd13dfbd6bbf35b2f7b3f1784887e1bea5cb8a62",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-create/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-creative": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "baec4c58b671622fdf8fd137a3fc143d379642059cc22183c5afcf8b3924a0f5",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-creative/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-dna": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "8de51d00b0da560e0c6f4b7f802c11ea06120f68844c66c9c26b5e525834a994",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-dna/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-generate": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "5b791fa65c25ff2326e6446068ee2df1a8f58ef3314c7728cace8dda8e5840c2",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-generate/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-google": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "bbd7baf910267669a8d5a06eb65b9a2138342c2bf1264b9c1fe36f2da9693c37",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-google/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-landing": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "719c0f5228019923ff64bc33a76755f4e58c38c110ec34c624de05963d22dd94",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-landing/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-launch": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "3f62741ab19f7916e30912a6b24601a3082fdd411d3aeffa54fb2b6cd622d556",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-launch/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-linkedin": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "518ea114f76d54911b3f8281273f01ac1764b8907f59518b5d1dab059d4a8545",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-linkedin/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-math": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "de77817922fda11208b7260bbce178cdfb9956fd54da4fb13f8b35bf6ea39d3d",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-math/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-meta": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "19665de23f76eef1c38e95ae4657947bf17183dd46096483273ae247bfa895b4",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-meta/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-microsoft": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "97c099d8d20cd133ffa689489be8aa49cf85449a6d303bfcde844e6877b7c4c3",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-microsoft/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-monitor": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "85b196ae35a8b3155d4b404e47a3d5efa905079c0214e7d6bd74eadb142d9616",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-monitor/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-optimize": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "2900fa406d57d2473aaa9e62c0ae89cb607e590206424ba97e8f98f3b971ffa4",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-optimize/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-photoshoot": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "406e5270eada5e26bae3bd3930fc078dceaecefcdbd0d1796d990e044555df7f",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-photoshoot/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-pinterest": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "c61d2d90aad847ae6a926ec41209cff51d33b154131693291a53926b53a5eaa0",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-pinterest/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-plan": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "076bf3fbb3a6f70d5b6b36903fff015a0ccbaa3dd06450a08d929de6e28d61d3",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-plan/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-reddit": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "c2475f28c6cfbef2f9101e17571b2f3056fcaf870e388562e94d314059ad1aba",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-reddit/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-report": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "3f9270ffaa06738ae74a65f4e2d5776e84f33cef41c0f672b92345088a7525bb",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-report/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-research": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "f25676ec0426683fad22a5dbf20b3760c5ffbee57b9d336be96ea735d090546c",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-research/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-server-side-tracking": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "ef909e80c23a802c817214d80bb2c4b71a5667409f475613f765e35a4eca5593",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-server-side-tracking/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-setup": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "2882b3fa6bde60a3522e2b4928c7d236c3e0986c09208f86f10a369f2fb50999",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-setup/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-snapchat": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "72a5d82734d90132a918ef33459244e80c9c4cf07dbecc5d471395a6b75c591d",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-snapchat/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-test": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "f90231052db6616aa087336a0bdca1e0ec624d42f41206857b46c2750ea02be1",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-test/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-tiktok": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "1f69f7bf6c9b792d5e68571dead881859275118f06225a820d47034a07bffa3b",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-tiktok/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-validate": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "fbf402e12f3b5ea2c5c220ef2da3d4db1e9f5e5a4d1e566e4712b10fb7646865",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-validate/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-x": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "548dbc1cda2554993939b895c02b462e0b11782e6aaf0d534e63756e0fd34768",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-x/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "ads-youtube": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "d136a1c180602aafd1af4ceff6a6d168045571c9cf4d8b86db1350ffbe27c14a",
+      "installMode": "copy",
+      "skillPath": "plugins/paid-ads/skills/ads-youtube/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "aeo": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "25f2ca71486481e869a6efc57629ccc3caa0236d6c125b0f63296813951afbc8",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/aeo/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "agent-wrapped": {
+      "commit": "909ec09101b8043c21eb94f6e38504f0fe0f2a36",
+      "computedHash": "f7dfda61e52f7bfd5da141ffe83efa83565f27c9b686bdd794fe4b7d47bcc382",
+      "installMode": "copy",
+      "skillPath": "skills/community/agent-wrapped/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "ai-decision-authority": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "ee6be472cfb5e5e2865522a8ed6d1a995e41add298344e37ff198d9d5564b310",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/ai-decision-authority/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "ai-seo": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "aef248b22656dbf33c8c08fc8eb07f735abf297b9b58fe5b190363f4d48fe024",
+      "installMode": "copy",
+      "skillPath": "skills/ai-seo/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "ai-visibility-audit": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "99989e890b7a74ae84af7268e7271b358b7bd554af4f5d5f1fa86250a50c722f",
+      "installMode": "copy",
+      "skillPath": "skills/ai-visibility-audit/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "ai-voiceover-edge-tts": {
+      "commit": "9c5363ea354c720d88762832763d94554c2afece",
+      "computedHash": "0aa841530b623265d9702833724f5fa789d893ae926df64853ccc44afb9c86cd",
+      "installMode": "copy",
+      "skillPath": "skills/ai-voiceover-edge-tts/SKILL.md",
+      "source": "xianyu110/ecommerce-video-skills",
+      "sourceType": "github"
+    },
+    "analytics": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "03520f3205d1bc19696a59ffe7f48e50e388cdfbde2edc93d2523e9b900e1f87",
+      "installMode": "copy",
+      "skillPath": "skills/analytics/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "anomaly-detection": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "cb057ce7db5cc06dd5515b03a3859e8d994eda28ef3f6da0a51ad3cbf95e3f63",
+      "installMode": "copy",
+      "skillPath": "skills/anomaly-detection/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "app-store-optimization": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "2be7a675de69197931b1efefa0538b79f2a64e7f19f01f7d51e00967f4c03f82",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/app-store-optimization/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "aso": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "2aabff32e193e20ad45d64312905e6d852df36f7e7e766883de980b209fb28fa",
+      "installMode": "copy",
+      "skillPath": "skills/aso/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "attribution": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "2860276b356f393a0db448aa6a31c1543b939722424c964070e3fec0efecf5be",
+      "installMode": "copy",
+      "skillPath": "skills/attribution/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "attribution-model-comparison": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "325213125e93976606e40ce528ced5b028be765588d81737ee4979337b5ad642",
+      "installMode": "copy",
+      "skillPath": "skills/attribution-model-comparison/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "audience-overlap-analysis": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "7a885c0670c4d78a8732fd81f2ec2c64599aa9042f64f8d9587bd204d1725c6a",
+      "installMode": "copy",
+      "skillPath": "skills/audience-overlap-analysis/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "authority-transfer": {
+      "commit": "4828df5a62e6cf8023c40f187288e8a8f0f858d2",
+      "computedHash": "61a3528559607fa7d37c913a08a6ee8df6b3589ff0813fea9b5d6c812bbbb957",
+      "installMode": "copy",
+      "skillPath": "authority-transfer/SKILL.md",
+      "source": "kangarooking/viral-copywriting-skill",
+      "sourceType": "github"
+    },
+    "avatar-extraction": {
+      "commit": "45f4a4a1dabe24113193369b55b929b1de4ff04a",
+      "computedHash": "1e5f0294dd9ce399125f15ea2d07671a18ae3c3cc3ae9b51b5be81388aaf0041",
+      "installMode": "copy",
+      "skillPath": "skills/foundations/avatar-extraction/SKILL.md",
+      "source": "realkimbarrett/advertising-skills",
+      "sourceType": "github"
+    },
+    "bid-strategy-recommendations": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "d39b59eee525db66c1e171e265f89180d2deda6117de78e8f5c335296c2376b0",
+      "installMode": "copy",
+      "skillPath": "skills/bid-strategy-recommendations/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "blue-ocean-strategy": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "c810c61585a68fea6aeef6c800121f017db0c7fb5abc5d763c717c51d8056e72",
+      "installMode": "copy",
+      "skillPath": "blue-ocean-strategy/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "brand-answer-monitoring": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "ad73c28e18b20bebfd4fe38f9951814ec00b79de8ed1f483a0e13c1ca3efc7f9",
+      "installMode": "copy",
+      "skillPath": "skills/brand-answer-monitoring/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "brand-guidelines": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "2b7f997a329982c54c8950b14f0b4f01d7b1a21708b68deec32adeb5f547ec1c",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/brand-guidelines/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "budget-scenario-planner": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "6bfcd56935790f0834b48ffb5a9631b05e397404436d64f4ed8fa3394ceb3962",
+      "installMode": "copy",
+      "skillPath": "skills/budget-scenario-planner/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "business-growth-skills": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "2315b859a0a0484cb29cfb33466dac5d8a688bac5e00a5b63e4e7183d1de50c5",
+      "installMode": "copy",
+      "skillPath": "business-growth/skills/business-growth-skills/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "business-name-fit": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "7143fc5d3e97a5fdc117d0de0373cf0556d2f49fb8a64d6576b3db98112aca07",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/business-name-fit/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "campaign-analytics": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "b1e645273a59568d72ff72f4b1cd785d03bec73b39b9c7caa9d7889ca8e933bb",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/campaign-analytics/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "campaign-naming-convention-builder": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "a53f93add77c0e8acf9790a03ef304b74f8001965a0f36a10a38d5a84b4791ab",
+      "installMode": "copy",
+      "skillPath": "skills/campaign-naming-convention-builder/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "channel-mix-optimizer": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "a0203c91566c1438060b1de24f84c95b982862002e30fc3f4cdc20f6132588d0",
+      "installMode": "copy",
+      "skillPath": "skills/channel-mix-optimizer/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "churn-prevention": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "f5d4416eade7b82e2e4061adff8a7907feb9f8b66978e5600cf142eb7b5bc60f",
+      "installMode": "copy",
+      "skillPath": "skills/churn-prevention/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "cinematic-shot-prompting": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "bf38b428b5b10943db71de47679a6b0478a8ab12d6e1a2a16a077a8cfe9600c1",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/cinematic-shot-prompting/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "citation-source-gap-finder": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "08484065c50149c840ff68bddef030ec2498438cdfc953bb23127cdaf5ef2383",
+      "installMode": "copy",
+      "skillPath": "skills/citation-source-gap-finder/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "claude-ads": {
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "computedHash": "8b2a63ff28034398b9c0c3acbccea94094169d9b9f6cd8c63233101408ddf9f5",
+      "installMode": "copy",
+      "skillName": "ads",
+      "skillPath": "plugins/paid-ads/skills/ads/SKILL.md",
+      "source": "AgriciDaniel/claude-ads",
+      "sourceType": "github"
+    },
+    "client-report-narratives": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "1fbc53bb61c09fbc2dd55292f8d38b09b80bf380166def738979d7472ec18307",
+      "installMode": "copy",
+      "skillPath": "skills/client-report-narratives/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "co-marketing": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "0d51144f2e9595dd033b44c0e84c6aeae3db4d7ccf9ab1ac7792990d8e72116f",
+      "installMode": "copy",
+      "skillPath": "skills/co-marketing/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "cognitive-contrast": {
+      "commit": "4828df5a62e6cf8023c40f187288e8a8f0f858d2",
+      "computedHash": "960916c56fb70c41d552d3820ee6f4e4d6960005ae003f3af6b6f89d45ed4a98",
+      "installMode": "copy",
+      "skillPath": "cognitive-contrast/SKILL.md",
+      "source": "kangarooking/viral-copywriting-skill",
+      "sourceType": "github"
+    },
+    "cold-email": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "c7275ab1b1dcaeffb8a0948fa1e7b63e6528cae1b30c304a8770aefb0b96138c",
+      "installMode": "copy",
+      "skillPath": "skills/cold-email/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "cold-start-problem": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "b31b6290856cb3523d6d75365cf04a4bec1fc9de63f6b03b8edb6b02d168644f",
+      "installMode": "copy",
+      "skillPath": "cold-start-problem/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "community-marketing": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "20973073c347b9aeccb6933aea1cfb6f3748f314af761673432ffd9ed6ad1e0c",
+      "installMode": "copy",
+      "skillPath": "skills/community-marketing/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "competitor-creative-analysis": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "a7a0fb9c43b1a3f20b1aa2cc214e12cdd29dd77e41cdc1c9e54dc90b741e9b2c",
+      "installMode": "copy",
+      "skillPath": "skills/competitor-creative-analysis/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "competitor-profiling": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "76efcbc21f1aedb9003897638bba2adf265c05415e57444078c57a7a1021f3c2",
+      "installMode": "copy",
+      "skillPath": "skills/competitor-profiling/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "competitor-teardown": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "592e1aa9e7da4bbc35bb544ea60eabbe7a13e018d35d2902d15aea58b3f2759d",
+      "installMode": "copy",
+      "skillPath": "skills/competitor-teardown/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "competitors": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "63cebaba6a10debb2d2675b8ed6b081cc521e2bb903ce5f1086cd33db11ad68a",
+      "installMode": "copy",
+      "skillPath": "skills/competitors/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "contagious": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "9ccfafff086d3711e604fac846cf0044a0465164dec79e04751157e7a2d61480",
+      "installMode": "copy",
+      "skillPath": "contagious/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "content-aeo-optimizer": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "f4ad5d40bdd23d0e5a50d7b340d55167a3f3a04cdee18760a76573f3bfb457a9",
+      "installMode": "copy",
+      "skillPath": "skills/content-aeo-optimizer/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "content-creator": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "bd9afca39cde72ae31bc0ece633c631ab4530dcf60d0704b8f1be8a04954b722",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/content-creator/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "content-humanizer": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "6c5d4a9f90cc4cf2d8830d937b392268bcf8a4c5877d92552557efcd9ba5a6b1",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/content-humanizer/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "content-production": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "e325bc38e64c4da5703f6c585eed0b8194c2cd0244465a18a666068664dd8ac4",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/content-production/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "content-repurposer": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "129f5cefa5d9aeebeae926cfacca8d1dad625b8ac74da7c75803ee4b4457a6b6",
+      "installMode": "copy",
+      "skillPath": "skills/content-repurposer/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "content-strategy": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "36d68269151f5cf18c122516124e9427a1034132a2eb4ba977cb96a6c5ab927c",
+      "installMode": "copy",
+      "skillPath": "skills/content-strategy/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "contract-and-proposal-writer": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "a64bd7e1acdaddff59cbd670ba7d5799b3b0a16ee98899d6ce2d2a04172d2874",
+      "installMode": "copy",
+      "skillPath": "business-growth/skills/contract-and-proposal-writer/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "conversion-optimization": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "db262d678eace5c4b26add261df2a7d72b71e9c054c11a8dc956bae8b80bb7f6",
+      "installMode": "copy",
+      "skillPath": "conversion-optimization/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "conversion-path-analysis": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "912d50c199491eb91bc0cd1006510b863ac1a0912bcb65fe17c696528a37a734",
+      "installMode": "copy",
+      "skillPath": "skills/conversion-path-analysis/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "conversion-path-builder": {
+      "commit": "45f4a4a1dabe24113193369b55b929b1de4ff04a",
+      "computedHash": "2abda3765a57797989efc332e7c2370811ef30c4495f3a07a793f1dc14ed3aa6",
+      "installMode": "copy",
+      "skillPath": "skills/operator-os/conversion-path-builder/SKILL.md",
+      "source": "realkimbarrett/advertising-skills",
+      "sourceType": "github"
+    },
+    "conversion-tracking": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "ba57892331e44c4f836461a0e5c25166c264320cc13ea6eef8e941aaa232a5da",
+      "installMode": "copy",
+      "skillPath": "skills/conversion-tracking/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "copy-editing": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "f419f842fb99de48fbc60d5b0105608c44e1f5a0cd7bff6e13785055bc1a4c30",
+      "installMode": "copy",
+      "skillPath": "skills/copy-editing/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "copywriting": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "2446a866518cae9503a96bb691c7233521bb99d0fc54b33a18d8bd8c4555609b",
+      "installMode": "copy",
+      "skillPath": "skills/copywriting/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "copywriting-four-step-system": {
+      "commit": "4828df5a62e6cf8023c40f187288e8a8f0f858d2",
+      "computedHash": "65c043b6952b5ee96f9a7da043280b5e790ca8454d2a1682b33d68877fb721ff",
+      "installMode": "copy",
+      "skillPath": "copywriting-four-step-system/SKILL.md",
+      "source": "kangarooking/viral-copywriting-skill",
+      "sourceType": "github"
+    },
+    "cost-accounting": {
+      "commit": "4828df5a62e6cf8023c40f187288e8a8f0f858d2",
+      "computedHash": "92a8811f519b03be7a4122e6716ebb7c8eace7fa166d27938f66490c29b0dcc8",
+      "installMode": "copy",
+      "skillPath": "cost-accounting/SKILL.md",
+      "source": "kangarooking/viral-copywriting-skill",
+      "sourceType": "github"
+    },
+    "cover-title-ab": {
+      "commit": "9c5363ea354c720d88762832763d94554c2afece",
+      "computedHash": "1d5c542cecf71e3b862869fd24afe9ef804e163ad71d9f415871568f43409e64",
+      "installMode": "copy",
+      "skillPath": "skills/cover-title-ab/SKILL.md",
+      "source": "xianyu110/ecommerce-video-skills",
+      "sourceType": "github"
+    },
+    "cpa-diagnostics": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "fe3a81d9c7223013f4ef222b7509837ca1c728f029500a76f7d34c9b2a167d49",
+      "installMode": "copy",
+      "skillPath": "skills/cpa-diagnostics/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "create-business": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "bdafe969d46273c6211cad05e41c4a8d85aa372bd8e91a1ea806098acb355c00",
+      "installMode": "copy",
+      "skillPath": "create-business/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "creative-fatigue-detection": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "0cc389f5d7fa6d4092cd205a8848cb888d3acc95ec8881c274fe9d58ddf0bf9d",
+      "installMode": "copy",
+      "skillPath": "skills/creative-fatigue-detection/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "cro": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "1a0bee77286904e873563a1e2a15a2a98a4f7a73c317aa2dae779bbe257fbe86",
+      "installMode": "copy",
+      "skillPath": "skills/cro/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "cro-methodology": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "c93e91f9387125fee2ec40fecc3b0a9e9cc28c66254df2b99c8ff8c943780557",
+      "installMode": "copy",
+      "skillPath": "cro-methodology/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "crossing-the-chasm": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "d86fffb37388a5e1875593bbd9a5ff068b75fe26af8b997de75a687146890e86",
+      "installMode": "copy",
+      "skillPath": "crossing-the-chasm/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "customer-research": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "8acf4898d060811ac99940b75f47293fe37b1f8da4ecdf81aa2511618587d5bb",
+      "installMode": "copy",
+      "skillPath": "skills/customer-research/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "customer-success-manager": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "cf686a3c84d63f550d87f35155e1599dc24d1c3bc7d9065c173dcf9ea6ed51eb",
+      "installMode": "copy",
+      "skillPath": "business-growth/skills/customer-success-manager/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "customer-testimonial": {
+      "commit": "4828df5a62e6cf8023c40f187288e8a8f0f858d2",
+      "computedHash": "a9bb1e07965aa4aaa181fedfc12f025f0f0f6d5e4ed05c43c1d7ec3a324f1028",
+      "installMode": "copy",
+      "skillPath": "customer-testimonial/SKILL.md",
+      "source": "kangarooking/viral-copywriting-skill",
+      "sourceType": "github"
+    },
+    "day-hour-performance-breakdown": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "bfe3730db886ca05bd07864f080926224464403867ee48dac8f8454be7025043",
+      "installMode": "copy",
+      "skillPath": "skills/day-hour-performance-breakdown/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "device-performance-split": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "261e02de46f77e8e0b298aef9339f5c9c7371da5f9b26c399100b1f4e71d8fd0",
+      "installMode": "copy",
+      "skillPath": "skills/device-performance-split/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "directory-submissions": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "68cd961fea4ec83f873f2d7eff5d3688588974b20b75443273e70ebfd916b3a4",
+      "installMode": "copy",
+      "skillPath": "skills/directory-submissions/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "ecommerce-visual-copywriting": {
+      "commit": "53a11da4542c056ee13109409bf57739389b6ed6",
+      "computedHash": "593b07597ac478c4f5686c22769ad84b15ce2cf640536d943e38f4928f184099",
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "feichanggege/ecommerce-visual-copywriting-skill",
+      "sourceType": "github"
+    },
+    "email-sequence-writer": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "8debc59082d1540c06142987f9d34472e3275052c22a9d79dcb63b587569f7dc",
+      "installMode": "copy",
+      "skillPath": "skills/email-sequence-writer/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "emails": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "7b86787d2e388c4b8c0c7ca3909d70eb0f4297cf7803df67b1f3b932ee98f916",
+      "installMode": "copy",
+      "skillPath": "skills/emails/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "events": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "d8fd2e545ef67977d055be2550f94a1dfd55ba26c102de8c52aa25f528332fd3",
+      "installMode": "copy",
+      "skillPath": "skills/events/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "factual-evidence": {
+      "commit": "4828df5a62e6cf8023c40f187288e8a8f0f858d2",
+      "computedHash": "5470a375db0954f22ef4e69344124328ca2df9266545712d4e04f6888ce7e6be",
+      "installMode": "copy",
+      "skillPath": "factual-evidence/SKILL.md",
+      "source": "kangarooking/viral-copywriting-skill",
+      "sourceType": "github"
+    },
+    "fear-appeal": {
+      "commit": "4828df5a62e6cf8023c40f187288e8a8f0f858d2",
+      "computedHash": "5af69fc2662ce080244ae3baaa60890190026d1a87ae26816b744d67d4e1e183",
+      "installMode": "copy",
+      "skillPath": "fear-appeal/SKILL.md",
+      "source": "kangarooking/viral-copywriting-skill",
+      "sourceType": "github"
+    },
+    "ffmpeg-auto-assemble": {
+      "commit": "9c5363ea354c720d88762832763d94554c2afece",
+      "computedHash": "de5d0498c5d10f4430e050ba0656fd573db91d8e6c0864e3f01c1e580ea3ef29",
+      "installMode": "copy",
+      "skillPath": "skills/ffmpeg-auto-assemble/SKILL.md",
+      "source": "xianyu110/ecommerce-video-skills",
+      "sourceType": "github"
+    },
+    "figma": {
+      "commit": "909ec09101b8043c21eb94f6e38504f0fe0f2a36",
+      "computedHash": "8b33ef0be9ae3900b94dc6ad05b592bb8be200b1ca2b70ae74b615945f4419b2",
+      "installMode": "copy",
+      "skillPath": "skills/figma/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "free-tools": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "8ac6a6881df107a32d1ed74dc0d9ae52232c7416fe4acc37ae1f281f9668e49b",
+      "installMode": "copy",
+      "skillPath": "skills/free-tools/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "frequency-cap-recommendations": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "7bbde9f0c403527e5dc953c8f846fd0cf48fdf45a2dae15e2d97aa4638d044d1",
+      "installMode": "copy",
+      "skillPath": "skills/frequency-cap-recommendations/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "friend-chat-title": {
+      "commit": "4828df5a62e6cf8023c40f187288e8a8f0f858d2",
+      "computedHash": "4df28a6db54940d9094e1298e530723d65d792b3819627f219f519cdf1c056a7",
+      "installMode": "copy",
+      "skillPath": "friend-chat-title/SKILL.md",
+      "source": "kangarooking/viral-copywriting-skill",
+      "sourceType": "github"
+    },
+    "full-funnel-campaign-orchestrator": {
+      "commit": "45f4a4a1dabe24113193369b55b929b1de4ff04a",
+      "computedHash": "692c007f8cc6ba6073142d7c4ad1494de3a4990d452dc5f29bd0aa4c44eee570",
+      "installMode": "copy",
+      "skillPath": "skills/orchestrators/full-funnel-campaign-orchestrator/SKILL.md",
+      "source": "realkimbarrett/advertising-skills",
+      "sourceType": "github"
+    },
+    "generic-language-killer": {
+      "commit": "45f4a4a1dabe24113193369b55b929b1de4ff04a",
+      "computedHash": "9d31bc05be0e69fa2e75042e46751548c3ed6bdd4fa536e380aea3b8ac93c521",
+      "installMode": "copy",
+      "skillPath": "skills/qa/generic-language-killer/SKILL.md",
+      "source": "realkimbarrett/advertising-skills",
+      "sourceType": "github"
+    },
+    "geo-performance-analysis": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "6dbc4c03ae35b12921dcc73c75e773ebc63a7ffdcfa2ced5e6ea6b784edd1101",
+      "installMode": "copy",
+      "skillPath": "skills/geo-performance-analysis/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "good-strategy-bad-strategy": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "1112a46dc2489b23230d75c03802567b8a253480dbdec9db2ef2b00a9d749bc1",
+      "installMode": "copy",
+      "skillPath": "good-strategy-bad-strategy/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "grow-business": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "f15780264c5116b273ca5c49d9ad810a552f80aef46b1c707660f0452ed5a193",
+      "installMode": "copy",
+      "skillPath": "grow-business/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "grow-website": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "436a72422461f70a88e84348b2a070fdc840b2a941bba6d100d6395ba91dc568",
+      "installMode": "copy",
+      "skillPath": "grow-website/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "guizang-social-card-skill": {
+      "commit": "64d02d435fb092d3b403455a875e842fc8f29b8b",
+      "computedHash": "2a8aa046b4e3a901b12215d53dbb71fcde2843873edae4da678b5307fc8c8db5",
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "op7418/guizang-social-card-skill",
+      "sourceType": "github"
+    },
+    "headline-matrix": {
+      "commit": "45f4a4a1dabe24113193369b55b929b1de4ff04a",
+      "computedHash": "d678a4e5550527ba661d0df1cf51cbe49343561f11e99a54a8aaf42293ac0cda",
+      "installMode": "copy",
+      "skillPath": "skills/copy-chief/headline-matrix/SKILL.md",
+      "source": "realkimbarrett/advertising-skills",
+      "sourceType": "github"
+    },
+    "hook-3s-script": {
+      "commit": "9c5363ea354c720d88762832763d94554c2afece",
+      "computedHash": "dcb0d5b2ecba36ad5c0568ff3e6e8affd1b5fb23253551b6a533e9f7c71a06c1",
+      "installMode": "copy",
+      "skillPath": "skills/hook-3s-script/SKILL.md",
+      "source": "xianyu110/ecommerce-video-skills",
+      "sourceType": "github"
+    },
+    "hooked-ux": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "9f55e584f531116042217282b73a8b515d939d91047fb7b9eacc94f9c8da7789",
+      "installMode": "copy",
+      "skillPath": "hooked-ux/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "hundred-million-offers": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "f0245fb5d2fecbbd8978719ae96b387ccb44e4a111d276f52901617fb4f8372d",
+      "installMode": "copy",
+      "skillPath": "hundred-million-offers/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "hyperframes": {
+      "commit": "909ec09101b8043c21eb94f6e38504f0fe0f2a36",
+      "computedHash": "2a713415e4d938b872f5cef8737fa58e4eb1febf3660b7d83aaec9ff44ca345b",
+      "installMode": "copy",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-cli": {
+      "commit": "909ec09101b8043c21eb94f6e38504f0fe0f2a36",
+      "computedHash": "a2752bfe572a41a599075455b1d4682b755293bc07a72ff0e0a63f550e660f0d",
+      "installMode": "copy",
+      "skillPath": "skills/hyperframes-cli/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-registry": {
+      "commit": "909ec09101b8043c21eb94f6e38504f0fe0f2a36",
+      "computedHash": "a13b092ac3a6f006eea7655ee0da05bb73518b75068d2ea2c575f6f3ffb2ae54",
+      "installMode": "copy",
+      "skillPath": "skills/hyperframes-registry/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "icp-research-assistant": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "5456789d2963e830cc070185d6f8509be067f28d24360e384ee191d3386e282d",
+      "installMode": "copy",
+      "skillPath": "skills/icp-research-assistant/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "image": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "795f89f6d18f8f5292e271f7294467d1b34fd5300e94c65ffebaf72cc2d9c3fc",
+      "installMode": "copy",
+      "skillPath": "skills/image/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "image-to-video-shots": {
+      "commit": "9c5363ea354c720d88762832763d94554c2afece",
+      "computedHash": "12f464d96f4e6ba1b569c5c475aabe59a56aea56ea7ef385651b304e9e33ba3e",
+      "installMode": "copy",
+      "skillPath": "skills/image-to-video-shots/SKILL.md",
+      "source": "xianyu110/ecommerce-video-skills",
+      "sourceType": "github"
+    },
+    "improve-business": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "fdcd4ced05aaa871b43c6444959908f33a885fe546f75eed327435993dd43918",
+      "installMode": "copy",
+      "skillPath": "improve-business/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "improve-retention": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "89c620500f4990eb82b037df65cc6ffaf26c4e76fd8d9530b48cbe867db974b8",
+      "installMode": "copy",
+      "skillPath": "improve-retention/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "influence-psychology": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "7d5b732371be72461f6bfe6194903c96d61bb9117c7bd852c141e00dfeec6a79",
+      "installMode": "copy",
+      "skillPath": "influence-psychology/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "influencer-marketing": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "6af66c88c80c4ccc4683ecbdfea454b0063259f02d610303fef43f75ffdf918a",
+      "installMode": "copy",
+      "skillPath": "skills/influencer-marketing/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "jobs-to-be-done": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "b7a45465507c0da0ebe2ce34229addc1bf6e37a871b4a27c4aee53838c556a33",
+      "installMode": "copy",
+      "skillPath": "jobs-to-be-done/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "justified-consumption": {
+      "commit": "4828df5a62e6cf8023c40f187288e8a8f0f858d2",
+      "computedHash": "3f18e1912f1dea3c1bf75bfbfafa5f8fd4e8af8e25aab62799a568186381dd01",
+      "installMode": "copy",
+      "skillPath": "justified-consumption/SKILL.md",
+      "source": "kangarooking/viral-copywriting-skill",
+      "sourceType": "github"
+    },
+    "landing": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "5bc28744a9c18ab1cfd2a4ada3e520574401040b064b7c29719c43e0cbd97bf0",
+      "installMode": "copy",
+      "skillPath": "marketing/landing/skills/landing/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "landing-page-audit": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "ae2203a6cf38da9f41fb1daf938d49575efd5a8ba01ab64e02d4bc8a35cab713",
+      "installMode": "copy",
+      "skillPath": "skills/landing-page-audit/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "launch": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "ea7699102ca69abb4fe293b02ccb7335cf9aa5a5d0151536ed4d4107b7393654",
+      "installMode": "copy",
+      "skillPath": "skills/launch/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "lead-magnets": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "d6eea3541ee5761567d7a7ea7758e1a2900a386f86b042d34c1ee6240b9b00f9",
+      "installMode": "copy",
+      "skillPath": "skills/lead-magnets/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "lean-analytics": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "8711419143856a53280af497a99489c3df1ce2d18ce0706786885868175ab538",
+      "installMode": "copy",
+      "skillPath": "lean-analytics/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "lean-startup": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "fce39233bde7eaddbd0feda7a29ce1146135826b7788fce5aa6e3e8d5703daaf",
+      "installMode": "copy",
+      "skillPath": "lean-startup/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "link-building": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "828cd35f2f0c059f42d26ab6ee9fe426bff00f4e36d7f3d228d74e550773d227",
+      "installMode": "copy",
+      "skillPath": "skills/link-building/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "linkedin-ads-audit": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "f8a882a2d60e4ca8fd2c1218bcd37cfa1202ba0c2644d87809d24d6a9139fe16",
+      "installMode": "copy",
+      "skillPath": "skills/linkedin-ads-audit/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "linkedin-analytics": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "c44c4d90851fb5b9e0555388f0d7c1dfac8cff2de7b11e9180ef57af57a9b7f9",
+      "installMode": "copy",
+      "skillPath": "marketing/linkedin/skills/linkedin-analytics/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "linkedin-content": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "63627b01b845be94e52de2b21f111097d822da60b2439ef44caa4b66ccdea85f",
+      "installMode": "copy",
+      "skillPath": "marketing/linkedin/skills/linkedin-content/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "linkedin-engagement": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "b58e6ea2be1958353c945bdf3954d3b78922174ddc58572fbdc3686ba5619365",
+      "installMode": "copy",
+      "skillPath": "marketing/linkedin/skills/linkedin-engagement/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "linkedin-profile": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "2e8793faf7c699a7f5861ab72f135ed0e5c020c0df78b0a3c8b507fee5b95382",
+      "installMode": "copy",
+      "skillPath": "marketing/linkedin/skills/linkedin-profile/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "linkedin-skills": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "d783d75f0de32606eb72b84cf44ca49716b2c4dec21bbf3a792c98781d4d8369",
+      "installMode": "copy",
+      "skillPath": "marketing/linkedin/skills/linkedin-skills/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "linkedin-strategy": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "a5440aa3b1ca7e75d33352875c286774715045a1feca514f5e5c0e77245c8ae4",
+      "installMode": "copy",
+      "skillPath": "marketing/linkedin/skills/linkedin-strategy/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "live-stream-clips": {
+      "commit": "9c5363ea354c720d88762832763d94554c2afece",
+      "computedHash": "46d0acc8e161b797a25a32a601624f20a226a1c1026cc170a9ffb7a99df8ed8c",
+      "installMode": "copy",
+      "skillPath": "skills/live-stream-clips/SKILL.md",
+      "source": "xianyu110/ecommerce-video-skills",
+      "sourceType": "github"
+    },
+    "local-seo-manager": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "9f13194c485734a2e366a789869f27acfaced4aefd91c3e9a090eae29d7026e9",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/local-seo-manager/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "made-to-stick": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "399b56e3e92c8174e01632efccca68c8872815df831f1652854886f57f6eb650",
+      "installMode": "copy",
+      "skillPath": "made-to-stick/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "marketing-context": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "0bbba507c0f96f7d861d02d72b7ba887603cf659fde7abc3c568e136c1987ae8",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/marketing-context/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "marketing-council": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "b360cfc689e2d2d1dddf626cbfd3a0a963af08c10ebea7161f267bf9fa9e4d22",
+      "installMode": "copy",
+      "skillPath": "skills/marketing-council/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "marketing-demand-acquisition": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "b6da4e363448e3145f955687670d27a50ff16f8ba4b2486e9ab267eed0d18c7e",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/marketing-demand-acquisition/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "marketing-ideas": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "98eaa42d604e487b9b39d8dd894bba95fb86d53154f5481f797ca23b8600d336",
+      "installMode": "copy",
+      "skillPath": "skills/marketing-ideas/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "marketing-loops": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "dce5fa669ac1f201cc01916d120647ff6efc8abbe685fa7d48d541be93f5e9ae",
+      "installMode": "copy",
+      "skillPath": "skills/marketing-loops/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "marketing-ops": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "f21591409b4ff0a0eed5f5d8d322f845f41fbd501faaac1c5edec27b39594d93",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/marketing-ops/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "marketing-plan": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "459dcd7d14db1148b0b0d4caebf4307a47a3508cb4a49b56892e4208442c7ca9",
+      "installMode": "copy",
+      "skillPath": "skills/marketing-plan/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "marketing-psychology": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "9542dca644cf683b8d171b962054679a51b2e740bfad0692c2edcfd85d129c9c",
+      "installMode": "copy",
+      "skillPath": "skills/marketing-psychology/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "marketing-skills": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "f862cc8605813baa903cd746ef87539cc56284997ea0cb9085abf7f36d50a32d",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/marketing-skills/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "marketing-strategy-pmm": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "831046ba7a48829d41ece3c63adb3e91f969d1eb2ed8f895960cde62105aa959",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/marketing-strategy-pmm/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "mechanism-builder": {
+      "commit": "45f4a4a1dabe24113193369b55b929b1de4ff04a",
+      "computedHash": "9e1e4cf729041d686cff2977f7c0930ad7813e91a8504c1fed0e26bbf9aee9db",
+      "installMode": "copy",
+      "skillPath": "skills/copy-chief/mechanism-builder/SKILL.md",
+      "source": "realkimbarrett/advertising-skills",
+      "sourceType": "github"
+    },
+    "media-use": {
+      "commit": "909ec09101b8043c21eb94f6e38504f0fe0f2a36",
+      "computedHash": "7c22db3e9416fbb1b5790bc3d5c38cee1905abece209688d2b0920a5f3162953",
+      "installMode": "copy",
+      "skillPath": "skills/media-use/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "meta-ads-audit": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "5996ae40bd8b96d4c870f4b11b0b6cf416b513f5f8892c22b6304e5b4bf6da54",
+      "installMode": "copy",
+      "skillPath": "skills/meta-ads-audit/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "microsoft-ads-search-audit": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "150b7a5a27516bcb75bc3486bb1fbc9336164c1d3542761e1247d23c3fa02079",
+      "installMode": "copy",
+      "skillPath": "skills/microsoft-ads-search-audit/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "mom-test": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "ab98b37deb30820d9c8486c7f5fc88db64040ccd90e2a567cca29655514a5bb7",
+      "installMode": "copy",
+      "skillPath": "mom-test/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "monetizing-innovation": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "91dc67780d41ca6faf8bced898ce5af6f85c879678fd7393cb2c521a8d68ce46",
+      "installMode": "copy",
+      "skillPath": "monetizing-innovation/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "multi-model-shot-prompts": {
+      "commit": "9c5363ea354c720d88762832763d94554c2afece",
+      "computedHash": "695dcd2b1cd410e7d7b369203c3fe4faf18bf5cad14351343e44bfeda87e57bb",
+      "installMode": "copy",
+      "skillPath": "skills/multi-model-shot-prompts/SKILL.md",
+      "source": "xianyu110/ecommerce-video-skills",
+      "sourceType": "github"
+    },
+    "multilingual-dubbing": {
+      "commit": "9c5363ea354c720d88762832763d94554c2afece",
+      "computedHash": "4122ce6bfd17187b62c76fac1cfc106315cd68035849cfbbd67494bc681b4a02",
+      "installMode": "copy",
+      "skillPath": "skills/multilingual-dubbing/SKILL.md",
+      "source": "xianyu110/ecommerce-video-skills",
+      "sourceType": "github"
+    },
+    "negotiation": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "ea21ae75dc157c52c0559f0f22257a57ebe8c619eec4c3bd38ef569193c13503",
+      "installMode": "copy",
+      "skillPath": "negotiation/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "news-editorial-title": {
+      "commit": "4828df5a62e6cf8023c40f187288e8a8f0f858d2",
+      "computedHash": "08e078730e0311b0c8469f1ebf1188b839e4968c614b3a7a9dcef42ed75c7474",
+      "installMode": "copy",
+      "skillPath": "news-editorial-title/SKILL.md",
+      "source": "kangarooking/viral-copywriting-skill",
+      "sourceType": "github"
+    },
+    "objection-crusher": {
+      "commit": "45f4a4a1dabe24113193369b55b929b1de4ff04a",
+      "computedHash": "fa3527b1ac857dd0e273cd1b0949f23024a83f8e5185a3f38cbd4d311b3161e2",
+      "installMode": "copy",
+      "skillPath": "skills/copy-chief/objection-crusher/SKILL.md",
+      "source": "realkimbarrett/advertising-skills",
+      "sourceType": "github"
+    },
+    "obviously-awesome": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "6f30c4c880bd043c82036e18380eea933458c08254cdcf4435856f678a8f425f",
+      "installMode": "copy",
+      "skillPath": "obviously-awesome/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "offer-extraction": {
+      "commit": "45f4a4a1dabe24113193369b55b929b1de4ff04a",
+      "computedHash": "6f7c0233afd30b63d6a035164252547c14c721a30e38c25a1fbac7068a16eeb6",
+      "installMode": "copy",
+      "skillPath": "skills/foundations/offer-extraction/SKILL.md",
+      "source": "realkimbarrett/advertising-skills",
+      "sourceType": "github"
+    },
+    "offers": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "3641ad9980f4cfb0e5b8810b0cfecd7f724b9e0076152930c06de8884d1ad791",
+      "installMode": "copy",
+      "skillPath": "skills/offers/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "onboarding": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "636870109a5d02e639511650b36cfd78a930d95a29665d7bcb3d6415ce7edfef",
+      "installMode": "copy",
+      "skillPath": "skills/onboarding/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "one-page-marketing": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "7462ab1df6dd7354675eb2b752f934c273e0b5c8f62a24beb911a87c27404e38",
+      "installMode": "copy",
+      "skillPath": "one-page-marketing/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "pacing-monitor": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "6773751c3a2e38e8e5309ee95dbfa6d77821161674330245579c8e673dc71f71",
+      "installMode": "copy",
+      "skillPath": "skills/pacing-monitor/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "paywalls": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "43b19f7b8ccc79b7566cebc75c96fbe8d74de5c1e183c9b6884e6e5741d2ef0e",
+      "installMode": "copy",
+      "skillPath": "skills/paywalls/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "performance-benchmarking": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "c006dee05c42ae082c978cd5a0406fdded1d5d8ecdc8d3cbf65b836cb0601250",
+      "installMode": "copy",
+      "skillPath": "skills/performance-benchmarking/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "performance-diagnosis": {
+      "commit": "45f4a4a1dabe24113193369b55b929b1de4ff04a",
+      "computedHash": "d293d6e85475c1b4d8687082782c72da623b52e5098e26602c4ec4d9dc3918b0",
+      "installMode": "copy",
+      "skillPath": "skills/operator-os/performance-diagnosis/SKILL.md",
+      "source": "realkimbarrett/advertising-skills",
+      "sourceType": "github"
+    },
+    "platform-spec-export": {
+      "commit": "9c5363ea354c720d88762832763d94554c2afece",
+      "computedHash": "6e3ebe02dfaf87354cafe1d4af54d78a1f638fa87fef6e1f83943494d8d96fcd",
+      "installMode": "copy",
+      "skillPath": "skills/platform-spec-export/SKILL.md",
+      "source": "xianyu110/ecommerce-video-skills",
+      "sourceType": "github"
+    },
+    "popups": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "c279f5d46798ad27c5a9ae04925bc22e346b04f372ced1d80b2bc5eee4459b16",
+      "installMode": "copy",
+      "skillPath": "skills/popups/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "practical-tip-title": {
+      "commit": "4828df5a62e6cf8023c40f187288e8a8f0f858d2",
+      "computedHash": "f9002e531e083fd688f4a96a7f1ef4a76019e140a8e9f49078ad61e6c107f014",
+      "installMode": "copy",
+      "skillPath": "practical-tip-title/SKILL.md",
+      "source": "kangarooking/viral-copywriting-skill",
+      "sourceType": "github"
+    },
+    "predictable-revenue": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "a22de296025f080ffe1e440b5de094e23da97025773b45c0a92979110e82751f",
+      "installMode": "copy",
+      "skillPath": "predictable-revenue/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "price-anchor": {
+      "commit": "4828df5a62e6cf8023c40f187288e8a8f0f858d2",
+      "computedHash": "38887c8a1dae698fa2d63a0fee7420e02ad8da4ef03169c1e8c93b1fb5e8b0c9",
+      "installMode": "copy",
+      "skillPath": "price-anchor/SKILL.md",
+      "source": "kangarooking/viral-copywriting-skill",
+      "sourceType": "github"
+    },
+    "pricing": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "067870b996acc8f6d52b34c35e70e76c2ceb83dcdaad3ee1e1ef22910d2cd130",
+      "installMode": "copy",
+      "skillPath": "skills/pricing/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "product-marketing": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "c1106720e3d801e9b731110ef22e7b1b055f65a4de32136762683307a74707bc",
+      "installMode": "copy",
+      "skillPath": "skills/product-marketing/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "programmatic-seo": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "f37db3caa28d6e8e7d4bc0b73e65db26cae7dfb15b53d97f58a0f2330bca545b",
+      "installMode": "copy",
+      "skillPath": "skills/programmatic-seo/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "programmatic-seo-builder": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "7dcb9abdebe698840933d2c66e3db617a2eb61cd9cda465b0c9d9019dd374bd5",
+      "installMode": "copy",
+      "skillPath": "skills/programmatic-seo-builder/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "programmatic-seo-playbook": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "8cbc5b9fe2079ca32e7fc56450949a7775d486fc63c3fc70c83a04e3beea1511",
+      "installMode": "copy",
+      "skillPath": "skills/programmatic-seo-playbook/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "prompt-engineer-toolkit": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "fc0fa5af3428445bf5ec0f37d81ac1725cfa06e865ad3a10ca45dd589293f095",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/prompt-engineer-toolkit/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "prospecting": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "0aab2afa564362a52fc2b6d5d0ea2bf68e94784ec42de2f86121cdcd74ca75bf",
+      "installMode": "copy",
+      "skillPath": "skills/prospecting/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "public-relations": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "44d621a7b18745268983151b89649bbd10d687d90a07a8fc60c60f7cca9781c0",
+      "installMode": "copy",
+      "skillPath": "skills/public-relations/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "quality-score-breakdown": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "f4e077a3bea68b817d8d956bac0c806bdac6a34b017ea17b9a17ff301c68aa5a",
+      "installMode": "copy",
+      "skillPath": "skills/quality-score-breakdown/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "reddit-ads-audit": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "4c6b08c0c31cc1db1c0123a67077fbfadc05576eb827ea390be952f34e70fba3",
+      "installMode": "copy",
+      "skillPath": "skills/reddit-ads-audit/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "referrals": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "42c702462e82f9c40063276db4c102c53b9562c4e49745f22c1520e43e89edf0",
+      "installMode": "copy",
+      "skillPath": "skills/referrals/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "remotion-best-practices": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "c19ef36c4ed94874ad98d846e01c9a16a996601e73f37ac473fd0e2e0f293b01",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-best-practices/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-captions": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "d7d5b98b7f31c10030fe8e4056bfd149632e61b126cf7f34f714a5d2add6ad51",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-captions/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-create": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "869d291c629c9a1690f87cbafee7b22ab67f58ed845a82fcaabf1553ff906139",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-create/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-docs": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "4029e1222ffd4135e68835266470b81995b0fcf4bcdf81b69e642d997f3ea93b",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-docs/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-elements": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "f337be66b60e62f681b6327aa06b80c4ed7cf634c06f05e0be8c97858346c661",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-elements/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-interactivity": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "2bd281e847de7ca65a47167852d27e4e19f2d6d7b16e4a08ea93fddba79ffb1a",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-interactivity/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-license": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "59c6f12ca0d01e60260083461ea0b89e3c47905db206fae7d08d5736b86db98f",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-license/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-maps": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "6db24416b61dac8ce649da48ca855c20cfb62588a9f89cca77b00c4858019002",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-maps/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-markup": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "20d7d176332a97bc9725db12ee05d864cefb2e002638e6a5287138f7bea243bd",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-markup/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-multimedia": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "20fe1a375bfabf381b72eda929507aa53228bbc86efef4e9ce750ea7807b2d36",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-multimedia/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-render": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "e78d162d6912c9bf8087ad642c52ee66d0b0d4efea326cf936a7774bf88e3f17",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-render/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-saas": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "3106da684231ebe87cc46d9a9fe0cffbceecb83347c63d6853a52ffee0e75172",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-saas/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-studio": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "91697e819ddc21fb3f59f065bffafc511415883f5a3d7decd6d16d352c3a7ac2",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-studio/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-to-hyperframes": {
+      "commit": "909ec09101b8043c21eb94f6e38504f0fe0f2a36",
+      "computedHash": "ea21b96d1a9a033f89585f2c4d01506f35aab91768e49c9c6b704a6eee972777",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-to-hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "remotion-upgrade": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "acd1eb727f7ff46df50422b1aeac52582d4991b5a910559dde082c43cc898a7f",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-upgrade/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "retargeting-window-analysis": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "38049eede14e4aa2c80b25ef1e662cc969fd113430b36301a97da7add4c2c85c",
+      "installMode": "copy",
+      "skillPath": "skills/retargeting-window-analysis/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "revenue-operations": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "f4a4e6fe34b771c7164148f0bdeb85480f08fea2e4a883cdec0231a40e61e711",
+      "installMode": "copy",
+      "skillPath": "business-growth/skills/revenue-operations/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "reverse-any-video": {
+      "commit": "909ec09101b8043c21eb94f6e38504f0fe0f2a36",
+      "computedHash": "7caabe833b4754547172f08c37654a237212b8fa91852f68c722c8c9aee4914b",
+      "installMode": "copy",
+      "skillPath": "skills/reverse-any-video/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "reverse-engineer-marketing": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "fefe16a4bc1c232976fb49bc03be46c9d4d566a7b9991494cfcef651c3ab8f9a",
+      "installMode": "copy",
+      "skillPath": "skills/reverse-engineer-marketing/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "revops": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "22b6c10c8ddced24867b96c1637597783a5b303cbd6967b2e8b8908052fe212e",
+      "installMode": "copy",
+      "skillPath": "skills/revops/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "roas-forecasting": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "33d61c3609b57f78814e0b3258e27084a15ce3d1f98ffbf803c627477df38963",
+      "installMode": "copy",
+      "skillPath": "skills/roas-forecasting/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "sales-enablement": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "cf09cfa3179d67287af53514cd24abee9c7e685cb122f2cd6de5750471eb932e",
+      "installMode": "copy",
+      "skillPath": "skills/sales-enablement/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "sales-engineer": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "d218b6b4372ce94b90eb6f08cfcb1583dd06bc6efa9fdf8b602c33ce134bbc75",
+      "installMode": "copy",
+      "skillPath": "business-growth/skills/sales-engineer/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "schema": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "f8704ea70fc7d7ff985b9d902e52bac2d455baa6678b803b4306c8afb99997b1",
+      "installMode": "copy",
+      "skillPath": "skills/schema/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "schwartz-awareness-mapper": {
+      "commit": "45f4a4a1dabe24113193369b55b929b1de4ff04a",
+      "computedHash": "6168f83910a196d9fbc4ab1826b45ebcc45b2ae667917865bd293f899e14bf0f",
+      "installMode": "copy",
+      "skillPath": "skills/copy-chief/schwartz-awareness-mapper/SKILL.md",
+      "source": "realkimbarrett/advertising-skills",
+      "sourceType": "github"
+    },
+    "scorecard-marketing": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "0ce8d34413b2c98f930dcbf2f298583149f3c026df246747101ebda8d875f7ed",
+      "installMode": "copy",
+      "skillPath": "scorecard-marketing/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "scroll-stopping-creative": {
+      "commit": "45f4a4a1dabe24113193369b55b929b1de4ff04a",
+      "computedHash": "6be64aee97ee8f5a78777c45aa52ae2b62ef3b75d049a205bff9622ab09549e9",
+      "installMode": "copy",
+      "skillPath": "skills/operator-os/scroll-stopping-creative/SKILL.md",
+      "source": "realkimbarrett/advertising-skills",
+      "sourceType": "github"
+    },
+    "search-term-mining": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "158b148eaee213c26ea2a598151d693e944bcf898e706041a48a7a2ad8133fd8",
+      "installMode": "copy",
+      "skillPath": "skills/search-term-mining/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "seedance-prompt-en": {
+      "commit": "516284d5bab58361bfdfed3cc96cee3e837d4c44",
+      "computedHash": "6ec2bda97b71649cb9432ac19232a0395df6628a8e6fd6c77ffe8dc411d6d0a2",
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "dexhunter/seedance2-skill",
+      "sourceType": "github"
+    },
+    "seedance-prompt-zh": {
+      "commit": "516284d5bab58361bfdfed3cc96cee3e837d4c44",
+      "computedHash": "be77920b996dc37a0a88e9791467dfd5e2a7f3c3fcc47d87df6ac0e1c1cf0a8a",
+      "installMode": "copy",
+      "skillPath": "zh/SKILL.md",
+      "source": "dexhunter/seedance2-skill",
+      "sourceType": "github"
+    },
+    "selling-point-storyboard": {
+      "commit": "9c5363ea354c720d88762832763d94554c2afece",
+      "computedHash": "0ef22ade3494ae2021faf8489b9f97cba6345ea6d2cc6704cb4c8ef4032d1a43",
+      "installMode": "copy",
+      "skillPath": "skills/selling-point-storyboard/SKILL.md",
+      "source": "xianyu110/ecommerce-video-skills",
+      "sourceType": "github"
+    },
+    "sensory-occupation": {
+      "commit": "4828df5a62e6cf8023c40f187288e8a8f0f858d2",
+      "computedHash": "e0811884cc6ffeae3a19e3336780a071cc06af9d1c3306e48b94fc588b9c6724",
+      "installMode": "copy",
+      "skillPath": "sensory-occupation/SKILL.md",
+      "source": "kangarooking/viral-copywriting-skill",
+      "sourceType": "github"
+    },
+    "seo-audit": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "387228e77445bde085ab9ed4041283af5209c412ad7e594f6b49cef4084d68ea",
+      "installMode": "copy",
+      "skillPath": "skills/seo-audit/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "signup": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "edc4256d14ebaceb0e3a9280e151af4d54cac29564194993d7eaed69f4e44f04",
+      "installMode": "copy",
+      "skillPath": "skills/signup/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "site-architecture": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "b705d5e242192822cdb1aa2efb48f3efc1fe10cdb97f444066c37a5fd629db88",
+      "installMode": "copy",
+      "skillPath": "skills/site-architecture/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "slideshow": {
+      "commit": "909ec09101b8043c21eb94f6e38504f0fe0f2a36",
+      "computedHash": "b0c3701a36602b39c169cbcbde5918e8c0f5dcadf93535d55f0578deb445f24d",
+      "installMode": "copy",
+      "skillPath": "skills/slideshow/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "sms": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "79d0a5a76437afcd2fcc8c049dbcef7392de767a7b14899037039c495939e706",
+      "installMode": "copy",
+      "skillPath": "skills/sms/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "social": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "04a090089fa5f39d2ddbe1ae1db0548a66101c8a541f8b3874769643bfcef7ad",
+      "installMode": "copy",
+      "skillPath": "skills/social/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "social-account-doctor": {
+      "commit": "fbe7c19efc396e87296df4595710ee1463fb2c15",
+      "computedHash": "9438202c6f6d53363e21b96c67e300469c7ec0000e4757f2e3b697563c39429e",
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "JuneYaooo/social-account-doctor",
+      "sourceType": "github"
+    },
+    "social-media-analyzer": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "8e5131da957591d0c0db8fe4aa02ccd640de621db8c9c60dc6736abc35719918",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/social-media-analyzer/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "social-media-manager": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "5fc71eae984a4edc9ab28982a9802be62a1d199c9a0e6f244c75c64797deeb90",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/social-media-manager/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "source-audit": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "c5dafa52d02464d3c6bb9b50c65b75aee644eadfe3604caddd9d0d2e3fa17181",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/source-audit/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "storybrand-messaging": {
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "computedHash": "85fbdaa0ca48b4c65f36a789cd4192eb6b447100edb47819a9a9e1803e31bf42",
+      "installMode": "copy",
+      "skillPath": "storybrand-messaging/SKILL.md",
+      "source": "wondelai/skills",
+      "sourceType": "github"
+    },
+    "style-sampling": {
+      "commit": "909ec09101b8043c21eb94f6e38504f0fe0f2a36",
+      "computedHash": "363a54cf4d4dc30dc50864405f97267b9d3460fcdf34638149b244d3157f928c",
+      "installMode": "copy",
+      "skillPath": "skills/style-sampling/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "subtitles-and-text-effects": {
+      "commit": "9c5363ea354c720d88762832763d94554c2afece",
+      "computedHash": "469b8d1686860a572adac20eafebf2aa3a17e69036c0ad516a69f715c9b4567c",
+      "installMode": "copy",
+      "skillPath": "skills/subtitles-and-text-effects/SKILL.md",
+      "source": "xianyu110/ecommerce-video-skills",
+      "sourceType": "github"
+    },
+    "support-ops": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "ecfb9182abab093fcc6d556a5b383589842985056f7d653dd34fbfd23cda1458",
+      "installMode": "copy",
+      "skillPath": "business-growth/skills/support-ops/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "taishang-laojun": {
+      "commit": "f50936a5d6b1f120cb6b3ca1a6ff06257cfd428b",
+      "computedHash": "70a36beb80db1878194e091b083e1307cab5dda470cc0028c64111eb30faf4e0",
+      "installMode": "copy",
+      "skillPath": "skills/taishang-laojun/SKILL.md",
+      "source": "liuhaisi2026212-maker/taishang-laojun",
+      "sourceType": "github"
+    },
+    "tiktok-ads-audit": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "94fc878f1337f5ac8be2ae83715ffa6634b66bdf56f09131bf197e31f3f080f7",
+      "installMode": "copy",
+      "skillPath": "skills/tiktok-ads-audit/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "tslj-idea": {
+      "commit": "f50936a5d6b1f120cb6b3ca1a6ff06257cfd428b",
+      "computedHash": "5cfd113f5d360ce2e8c4578bac161511842bf35184bbeef475f067f6e11d75cb",
+      "installMode": "copy",
+      "skillPath": "skills/tslj-idea/SKILL.md",
+      "source": "liuhaisi2026212-maker/taishang-laojun",
+      "sourceType": "github"
+    },
+    "tslj-monetize": {
+      "commit": "f50936a5d6b1f120cb6b3ca1a6ff06257cfd428b",
+      "computedHash": "9d3b1ee0352613e3cc2a4e4f9b283207ddccde86390ab07385fde7a94ea7d719",
+      "installMode": "copy",
+      "skillPath": "skills/tslj-monetize/SKILL.md",
+      "source": "liuhaisi2026212-maker/taishang-laojun",
+      "sourceType": "github"
+    },
+    "tslj-open": {
+      "commit": "f50936a5d6b1f120cb6b3ca1a6ff06257cfd428b",
+      "computedHash": "c8c585fceff67a4ae74fd09e5d2a4a43b4d64848f72de85b8b081e6dfbb57594",
+      "installMode": "copy",
+      "skillPath": "skills/tslj-open/SKILL.md",
+      "source": "liuhaisi2026212-maker/taishang-laojun",
+      "sourceType": "github"
+    },
+    "tslj-script": {
+      "commit": "f50936a5d6b1f120cb6b3ca1a6ff06257cfd428b",
+      "computedHash": "07d15a0409192e203a769f12b64fd9a5afae140944597cc2c9cc5e83adca1a49",
+      "installMode": "copy",
+      "skillPath": "skills/tslj-script/SKILL.md",
+      "source": "liuhaisi2026212-maker/taishang-laojun",
+      "sourceType": "github"
+    },
+    "tslj-select": {
+      "commit": "f50936a5d6b1f120cb6b3ca1a6ff06257cfd428b",
+      "computedHash": "9cc0cb294c2df94cb4d266057d002d993065bef913037d9149471e5d341d2fe0",
+      "installMode": "copy",
+      "skillPath": "skills/tslj-select/SKILL.md",
+      "source": "liuhaisi2026212-maker/taishang-laojun",
+      "sourceType": "github"
+    },
+    "tslj-series": {
+      "commit": "f50936a5d6b1f120cb6b3ca1a6ff06257cfd428b",
+      "computedHash": "3bd558c666a110538b096fdc6d8220b210071280b500331cb8fdf7183edcc2ce",
+      "installMode": "copy",
+      "skillPath": "skills/tslj-series/SKILL.md",
+      "source": "liuhaisi2026212-maker/taishang-laojun",
+      "sourceType": "github"
+    },
+    "tslj-title": {
+      "commit": "f50936a5d6b1f120cb6b3ca1a6ff06257cfd428b",
+      "computedHash": "dfd5656bbfee65a7ed441584eeaac0950589e423c1e8537ec0b7ce3addb45eac",
+      "installMode": "copy",
+      "skillPath": "skills/tslj-title/SKILL.md",
+      "source": "liuhaisi2026212-maker/taishang-laojun",
+      "sourceType": "github"
+    },
+    "unboxing-comparison-review": {
+      "commit": "9c5363ea354c720d88762832763d94554c2afece",
+      "computedHash": "ab18ec5b531c1cd5bf0f5b35fd42b9510aabdeab7e18bc26af18058c8d8ce8e9",
+      "installMode": "copy",
+      "skillPath": "skills/unboxing-comparison-review/SKILL.md",
+      "source": "xianyu110/ecommerce-video-skills",
+      "sourceType": "github"
+    },
+    "usage-scenario": {
+      "commit": "4828df5a62e6cf8023c40f187288e8a8f0f858d2",
+      "computedHash": "3bf05b12c15c9aef0aef040bf53d8de35e31bd7059e7d7366b2b1857391aa436",
+      "installMode": "copy",
+      "skillPath": "usage-scenario/SKILL.md",
+      "source": "kangarooking/viral-copywriting-skill",
+      "sourceType": "github"
+    },
+    "utm-tracking-generator": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "93425ae5597b6220d26074ec8bab3c2afee6670b86a212048280ae03ec48c3e9",
+      "installMode": "copy",
+      "skillPath": "skills/utm-tracking-generator/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "video": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "b57cfe02c3223e4cae063161021e9b9643bb9399c3989ee1228cbdfeb3a7d871",
+      "installMode": "copy",
+      "skillPath": "skills/video/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "video-animatic": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "cd9fca54a5f435206bb0e886891a43955be6456cf534493ad34cd7276cf7e777",
+      "installMode": "copy",
+      "skillPath": "video/skills/video-animatic/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "video-beat-board": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "79e9912518b6c42d1161f75fd460d39743e54858c5204d28949685dfb26e1744",
+      "installMode": "copy",
+      "skillPath": "video/skills/video-beat-board/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "video-conform": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "39a8f3728cd87d91a7ae95d414cdbd056aa805c2b7d86996f9195b230afd43f2",
+      "installMode": "copy",
+      "skillPath": "video/skills/video-conform/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "video-content-strategist": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "3afbce4ad486bacaf346d863d0f48cdb18b3cbf6a637fdf5bd855217143db0ca",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/video-content-strategist/skills/video-content-strategist/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "video-director": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "18c802b3fba402787b35a20d7668ecb0f543e4bd3ae014cd13ca3a83f551b54a",
+      "installMode": "copy",
+      "skillPath": "video/skills/video-director/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "video-shotcraft": {
+      "commit": "71d8bb7baa8c06a1bf74e2b6b6ce25169f314dc1",
+      "computedHash": "29bbbab8dd3582e1364e00d2d0267d850b06f33e00165370191449adcf99ee50",
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "Vincentwei1021/video-shotcraft",
+      "sourceType": "github"
+    },
+    "viral-remake": {
+      "commit": "9c5363ea354c720d88762832763d94554c2afece",
+      "computedHash": "8f0f669c0e9c46e000dde27506b1bb52528f684e5f20dc90e64b8f42fbcb3440",
+      "installMode": "copy",
+      "skillPath": "skills/viral-remake/SKILL.md",
+      "source": "xianyu110/ecommerce-video-skills",
+      "sourceType": "github"
+    },
+    "wasted-spend-finder": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "75d278951eda39b0b8e4500aaac69e01d12e546ee3d4f88e5dfeb611c6c5b884",
+      "installMode": "copy",
+      "skillPath": "skills/wasted-spend-finder/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "webinar-marketing": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "98abbf7c5074cfe51a18ce601a0e4acdb894cdc0b30c94500ffd35ce1caf03b7",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/webinar-marketing/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "weekly-account-summary": {
+      "commit": "07b47516f77d92e174a1069629e15297bdb07b58",
+      "computedHash": "162b0b88ee6e5f389bb78930dc0bb526c2453382ceea0be84c431dc1c7f8e0d1",
+      "installMode": "copy",
+      "skillPath": "skills/weekly-account-summary/SKILL.md",
+      "source": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "sourceType": "github"
+    },
+    "wewrite": {
+      "commit": "c3075cb8cdcd1f10104f2874891321b703a87097",
+      "computedHash": "eefc3cd5941b054a9ff2c15bc61294d07d0923f5d1b169f6c6c261c31ef4cda4",
+      "installMode": "copy",
+      "skillPath": "skills/wewrite/SKILL.md",
+      "source": "imraywang/wewrite",
+      "sourceType": "github"
+    },
+    "wewrite-learn": {
+      "commit": "c3075cb8cdcd1f10104f2874891321b703a87097",
+      "computedHash": "5ebf0d5ae7795dca32f0b909f76665bcfccc3bd62fd58308394acb887668a876",
+      "installMode": "copy",
+      "skillPath": "skills/wewrite-learn/SKILL.md",
+      "source": "imraywang/wewrite",
+      "sourceType": "github"
+    },
+    "wewrite-publish": {
+      "commit": "c3075cb8cdcd1f10104f2874891321b703a87097",
+      "computedHash": "141bd3f244eb86029bc0332a4922bf2169a0cf1f28ce6bbf4d37e8aabcf86cea",
+      "installMode": "copy",
+      "skillPath": "skills/wewrite-publish/SKILL.md",
+      "source": "imraywang/wewrite",
+      "sourceType": "github"
+    },
+    "wewrite-review": {
+      "commit": "c3075cb8cdcd1f10104f2874891321b703a87097",
+      "computedHash": "69a943fc3af61426eaa1a22eeb6fba8b935f617e992fd293fa9d8714928b52b7",
+      "installMode": "copy",
+      "skillPath": "skills/wewrite-review/SKILL.md",
+      "source": "imraywang/wewrite",
+      "sourceType": "github"
+    },
+    "wewrite-rewrite": {
+      "commit": "c3075cb8cdcd1f10104f2874891321b703a87097",
+      "computedHash": "6f091000f1cfb596f4541f49cd0e67bb5cbb3eca8eb534a5c68adc2fb256fdc1",
+      "installMode": "copy",
+      "skillPath": "skills/wewrite-rewrite/SKILL.md",
+      "source": "imraywang/wewrite",
+      "sourceType": "github"
+    },
+    "wewrite-stats": {
+      "commit": "c3075cb8cdcd1f10104f2874891321b703a87097",
+      "computedHash": "9dee95e46e0f9ef67bc56ef47a0de0b76bb66f9a4151323611b9284fc670e24a",
+      "installMode": "copy",
+      "skillPath": "skills/wewrite-stats/SKILL.md",
+      "source": "imraywang/wewrite",
+      "sourceType": "github"
+    },
+    "wewrite-style": {
+      "commit": "c3075cb8cdcd1f10104f2874891321b703a87097",
+      "computedHash": "90586fd0ca877f05427633234e66cead8bc13b636c381b3ad776626e17ee9655",
+      "installMode": "copy",
+      "skillPath": "skills/wewrite-style/SKILL.md",
+      "source": "imraywang/wewrite",
+      "sourceType": "github"
+    },
+    "wewrite-topic": {
+      "commit": "c3075cb8cdcd1f10104f2874891321b703a87097",
+      "computedHash": "fc895877abbde2cf59596f302a10a2ca96f9916f18b383cff7270bbbeda54ec7",
+      "installMode": "copy",
+      "skillPath": "skills/wewrite-topic/SKILL.md",
+      "source": "imraywang/wewrite",
+      "sourceType": "github"
+    },
+    "wewrite-visual": {
+      "commit": "c3075cb8cdcd1f10104f2874891321b703a87097",
+      "computedHash": "351ed938eaf8715efb4fb833b810fde63c0b11379143f83fe3be8ea36a53fe9b",
+      "installMode": "copy",
+      "skillPath": "skills/wewrite-visual/SKILL.md",
+      "source": "imraywang/wewrite",
+      "sourceType": "github"
+    },
+    "wewrite-write": {
+      "commit": "c3075cb8cdcd1f10104f2874891321b703a87097",
+      "computedHash": "be3c8075cdc85c0a9e9e819deaf1c1ecb2876cee00017a5c87101863a21e1bce",
+      "installMode": "copy",
+      "skillPath": "skills/wewrite-write/SKILL.md",
+      "source": "imraywang/wewrite",
+      "sourceType": "github"
+    },
+    "x-twitter-growth": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "0129a994622c4e36fa81e20a8aa927eb9e71869322bbdf640a83234956ae7b02",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/x-twitter-growth/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    },
+    "xiaohongshu-ops": {
+      "commit": "5b0b80b7261396955de0494df18182f2401cabc4",
+      "computedHash": "684fa38859863b6d1e9ff8a86866ed42c4f53ac61ff4b79611708387d0b0b40b",
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "Xiangyu-CAS/xiaohongshu-ops-skill",
+      "sourceType": "github"
+    },
+    "youtube-full": {
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "computedHash": "1210c804b8a7c20be52cff5d5c51309813dc1eaee86d9b60e737b3830a8ef68b",
+      "installMode": "copy",
+      "skillPath": "marketing-skill/skills/youtube-full/SKILL.md",
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
