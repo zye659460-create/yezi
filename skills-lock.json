@@ -1393,6 +1393,14 @@
       "source": "Ryze-AI-Adgent/marketing-engineering-skills",
       "sourceType": "github"
     },
+    "minimax-multimodal-toolkit": {
+      "commit": "02853d885acb1abc157477ce00c4d98a8ed14a71",
+      "computedHash": "21fa441924f3966c61e53bb3d16026c989a11bcae43a6d541eaeb56b18f1bf15",
+      "installMode": "copy",
+      "skillPath": "skills/minimax-multimodal-toolkit/SKILL.md",
+      "source": "MiniMax-AI/skills",
+      "sourceType": "github"
+    },
     "mom-test": {
       "commit": "a060189f9381540537d899f44761ed08e5e7fa53",
       "computedHash": "ab98b37deb30820d9c8486c7f5fc88db64040ccd90e2a567cca29655514a5bb7",
