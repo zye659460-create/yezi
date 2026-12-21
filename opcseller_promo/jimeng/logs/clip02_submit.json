@@ -1,0 +1,6 @@
+{
+  "submit_id": "9a9bc2f1-542c-42ec-87ed-0d1cad62aa9b",
+  "prompt": "手持摄影的真实纪实质感。镜头从美工的右后方快速向前推进，越过他的肩膀，推向显示器右上角那张黄色便利贴，最后便利贴和屏幕占满大半个画面。美工戴着耳机，一直背对镜头，不回头，右手在数位板上快速移动，偶尔敲几下键盘。屏幕上的任务列表缓慢向上滚动。便利贴上手写的“等图”两个字保持清晰不变。声音：密集的键盘敲击声、鼠标点击声、接连不断的消息提示音、办公室环境底噪。不要背景音乐，不要字幕，不要新增任何文字。",
+  "gen_status": "fail",
+  "fail_reason": "upload resource \"/home/user/yezi/opcseller_promo/jimeng/frames/镜02_美工工位_首帧.png\": upload image: apply phase, ApplyImageUpload: do request, Get \"http://imagex.bytedanceapi.com/?Action=ApplyImageUpload&NeedFallback=true&ServiceId=tb4s082cfz&UploadNum=1&Version=2018-08-01\": dial tcp: lookup imagex.bytedanceapi.com on 203.0.113.53:53: no such host"
+}

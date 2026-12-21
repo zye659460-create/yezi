@@ -1,0 +1,23 @@
+{
+  "submit_id": "fa9d6e7e-3a40-4e51-acbd-2393249e83d3",
+  "gen_status": "success",
+  "result_json": {
+    "images": [
+      {
+        "item_id": "7721636050006789401",
+        "image_url": "https://p26-dreamina-sign.byteimg.com/tos-cn-i-tb4s082cfz/aa9f4a90c0434cb9ac939866799163f7~tplv-tb4s082cfz-aigc_resize_mark:0:0.png?lk3s=7c3bb0db&x-expires=1797840000&x-signature=1zpzhmecm0DwzC0aP4vsblCdwhw%3D&format=.png",
+        "width": 2560,
+        "height": 1440
+      }
+    ],
+    "videos": []
+  },
+  "credit_count": 3,
+  "queue_info": {
+    "queue_idx": 0,
+    "priority": 2,
+    "queue_status": "Finish",
+    "queue_length": 0,
+    "debug_info": "{\"have_no_dreamina_queue_name\":true,\"dreamina_matrix_queue_name\":\"\",\"dreamina_matrix_req_key\":\"\",\"dreamina_matrix_second_req_key\":\"\",\"have_no_queue_name\":false,\"queue_name\":\"high_aes_general_v50\",\"matrix_req_key\":\"Submit:high_aes_general_v50\",\"matrix_second_req_key\":\"\"}"
+  }
+}

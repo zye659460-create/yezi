@@ -1,0 +1,13 @@
+{
+  "submit_id": "f78a3f9f-9e45-464b-9d66-a04a44e383e3",
+  "logid": "202612210615381920000020023723C47",
+  "gen_status": "querying",
+  "credit_count": 32,
+  "queue_info": {
+    "queue_idx": 3521,
+    "priority": 2,
+    "queue_status": "Queueing",
+    "queue_length": 228793
+  },
+  "estimated_remaining_seconds": 28439
+}

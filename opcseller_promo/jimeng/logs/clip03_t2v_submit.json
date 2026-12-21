@@ -1,0 +1,14 @@
+{
+  "submit_id": "8a6f0508-aead-463c-9921-d28c4166be4c",
+  "logid": "20261221061642192000002002973A1D3",
+  "gen_status": "querying",
+  "credit_count": 120,
+  "queue_info": {
+    "queue_idx": 0,
+    "priority": 2,
+    "queue_status": "Generating",
+    "queue_length": 0,
+    "debug_info": "{\"have_no_dreamina_queue_name\":false,\"dreamina_matrix_queue_name\":\"dreamina_fusion_video45_pro\",\"dreamina_matrix_req_key\":\"DreaminaFusion:Video45_base\",\"dreamina_matrix_second_req_key\":\"\",\"have_no_queue_name\":true,\"queue_name\":\"\",\"matrix_req_key\":\"\",\"matrix_second_req_key\":\"\"}"
+  },
+  "estimated_remaining_seconds": 193
+}
