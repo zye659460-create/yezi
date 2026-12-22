@@ -1,10 +1,10 @@
 {
  "schema": "scene.v1",
  "meta": {
-  "title": "OPC Seller 实测：两张原图到一整套图",
+  "title": "OPC Seller 实测：一套亚马逊商品图，只改了第三张",
   "aspect": "9:16",
   "fps": 30,
-  "target_duration": 55.3,
+  "target_duration": 43.8,
   "mode": "greybox",
   "captions": false
  },
@@ -19,13 +19,13 @@
  "shots": [
   {
    "id": "s1",
-   "duration": 3.2,
+   "duration": 3.7,
    "transition": "cut",
-   "vo": "这一整套图，原图只有这两张。",
-   "beat": "两张原图在画面中央，随即展开成七张主图和 A+ 的九宫格",
+   "vo": "这套亚马逊商品图，我只改了第三张。",
+   "beat": "成品图从第一帧就铺满画面，快切四张；随后七张全部出现，第三张被单独放大",
    "camera": {
     "move": "push-in",
-    "amount": 0.04,
+    "amount": 0.03,
     "ease": "ease-in-out"
    },
    "layers": [
@@ -51,180 +51,184 @@
      "anim": "none"
     },
     {
-     "type": "text",
-     "text": "2 张原图 → 一整套图",
-     "style": "title",
+     "type": "image",
+     "src": "assets/main_04_livingroom.jpg",
+     "label": "04 客厅场景",
      "x": 0.5,
-     "y": 0.1938,
-     "size": 0.0741,
-     "anim": "none"
-    },
-    {
-     "type": "image",
-     "src": "assets/src_01.webp",
-     "label": "原图 1",
-     "x": 0.2685,
-     "y": 0.4688,
-     "w": 0.4352,
-     "h": 0.2448,
+     "y": 0.4437,
+     "w": 0.9815,
+     "h": 0.5521,
      "anim": "none",
-     "out": 1.05
-    },
-    {
-     "type": "text",
-     "text": "原图 ①",
-     "style": "caption",
-     "x": 0.1306,
-     "y": 0.3693,
-     "size": 0.0315,
-     "box": true,
-     "weight": 700,
-     "anim": "none",
-     "out": 1.05
-    },
-    {
-     "type": "image",
-     "src": "assets/src_02.webp",
-     "label": "原图 2",
-     "x": 0.7315,
-     "y": 0.4688,
-     "w": 0.4352,
-     "h": 0.2448,
-     "anim": "none",
-     "out": 1.05
-    },
-    {
-     "type": "text",
-     "text": "原图 ②",
-     "style": "caption",
-     "x": 0.5935,
-     "y": 0.3693,
-     "size": 0.0315,
-     "box": true,
-     "weight": 700,
-     "anim": "none",
-     "out": 1.05
-    },
-    {
-     "type": "image",
-     "src": "assets/main_01_white.jpg",
-     "label": "01 白底主图",
-     "x": 0.2111,
-     "y": 0.3219,
-     "w": 0.2778,
-     "h": 0.1562,
-     "anim": "scale",
-     "dur": 0.45,
-     "ease": "back-out",
-     "in": 1.05
+     "in": 0.0,
+     "out": 2.067
     },
     {
      "type": "image",
      "src": "assets/main_02_twoinone.jpg",
      "label": "02 一物两用",
      "x": 0.5,
-     "y": 0.3219,
-     "w": 0.2778,
-     "h": 0.1562,
-     "anim": "scale",
-     "dur": 0.45,
-     "ease": "back-out",
-     "in": 1.12
-    },
-    {
-     "type": "image",
-     "src": "assets/main_03_closeup.jpg",
-     "label": "03 猫窝特写",
-     "x": 0.7889,
-     "y": 0.3219,
-     "w": 0.2778,
-     "h": 0.1562,
-     "anim": "scale",
-     "dur": 0.45,
-     "ease": "back-out",
-     "in": 1.19
-    },
-    {
-     "type": "image",
-     "src": "assets/main_04_livingroom.jpg",
-     "label": "04 客厅场景",
-     "x": 0.2111,
-     "y": 0.4844,
-     "w": 0.2778,
-     "h": 0.1562,
-     "anim": "scale",
-     "dur": 0.45,
-     "ease": "back-out",
-     "in": 1.26
-    },
-    {
-     "type": "image",
-     "src": "assets/main_05_material.jpg",
-     "label": "05 材质细节",
-     "x": 0.5,
-     "y": 0.4844,
-     "w": 0.2778,
-     "h": 0.1562,
-     "anim": "scale",
-     "dur": 0.45,
-     "ease": "back-out",
-     "in": 1.33
+     "y": 0.4437,
+     "w": 0.9815,
+     "h": 0.5521,
+     "anim": "none",
+     "in": 0.45,
+     "out": 2.067
     },
     {
      "type": "image",
      "src": "assets/main_06_scale.jpg",
      "label": "06 居家比例",
-     "x": 0.7889,
-     "y": 0.4844,
-     "w": 0.2778,
-     "h": 0.1562,
-     "anim": "scale",
-     "dur": 0.45,
-     "ease": "back-out",
-     "in": 1.4
+     "x": 0.5,
+     "y": 0.4437,
+     "w": 0.9815,
+     "h": 0.5521,
+     "anim": "none",
+     "in": 0.9,
+     "out": 2.067
     },
     {
      "type": "image",
      "src": "assets/main_07_twouses.jpg",
      "label": "07 两种用法",
-     "x": 0.2111,
-     "y": 0.6469,
-     "w": 0.2778,
-     "h": 0.1562,
-     "anim": "scale",
-     "dur": 0.45,
-     "ease": "back-out",
-     "in": 1.47
-    },
-    {
-     "type": "image",
-     "src": "assets/aplus_01_mobile.jpg",
-     "label": "A+ 模块 1",
      "x": 0.5,
-     "y": 0.6469,
-     "w": 0.2778,
-     "h": 0.1562,
-     "anim": "scale",
-     "dur": 0.45,
-     "ease": "back-out",
-     "in": 1.54
+     "y": 0.4437,
+     "w": 0.9815,
+     "h": 0.5521,
+     "anim": "none",
+     "in": 1.35,
+     "out": 2.067
     },
     {
      "type": "image",
-     "src": "assets/aplus_03_mobile.jpg",
-     "label": "A+ 模块 3",
-     "x": 0.7889,
-     "y": 0.6469,
-     "w": 0.2778,
-     "h": 0.1562,
+     "src": "assets/main_01_white.jpg",
+     "label": "01 白底主图",
+     "x": 0.2986,
+     "y": 0.2721,
+     "w": 0.3935,
+     "h": 0.2214,
      "anim": "scale",
-     "dur": 0.45,
+     "dur": 0.3,
      "ease": "back-out",
-     "in": 1.61
+     "in": 1.867
+    },
+    {
+     "type": "image",
+     "src": "assets/main_02_twoinone.jpg",
+     "label": "02 一物两用",
+     "x": 0.7014,
+     "y": 0.2721,
+     "w": 0.3935,
+     "h": 0.2214,
+     "anim": "scale",
+     "dur": 0.3,
+     "ease": "back-out",
+     "in": 1.897
+    },
+    {
+     "type": "image",
+     "src": "assets/main_04_livingroom.jpg",
+     "label": "04 客厅场景",
+     "x": 0.2315,
+     "y": 0.4609,
+     "w": 0.2593,
+     "h": 0.1458,
+     "anim": "scale",
+     "dur": 0.3,
+     "ease": "back-out",
+     "in": 1.927
+    },
+    {
+     "type": "image",
+     "src": "assets/main_03_closeup.jpg",
+     "label": "03 猫窝特写",
+     "x": 0.5,
+     "y": 0.4609,
+     "w": 0.2593,
+     "h": 0.1458,
+     "anim": "scale",
+     "dur": 0.3,
+     "ease": "back-out",
+     "in": 1.957
+    },
+    {
+     "type": "image",
+     "src": "assets/main_05_material.jpg",
+     "label": "05 材质细节",
+     "x": 0.7685,
+     "y": 0.4609,
+     "w": 0.2593,
+     "h": 0.1458,
+     "anim": "scale",
+     "dur": 0.3,
+     "ease": "back-out",
+     "in": 1.987
+    },
+    {
+     "type": "image",
+     "src": "assets/main_06_scale.jpg",
+     "label": "06 居家比例",
+     "x": 0.2986,
+     "y": 0.6497,
+     "w": 0.3935,
+     "h": 0.2214,
+     "anim": "scale",
+     "dur": 0.3,
+     "ease": "back-out",
+     "in": 2.017
+    },
+    {
+     "type": "image",
+     "src": "assets/main_07_twouses.jpg",
+     "label": "07 两种用法",
+     "x": 0.7014,
+     "y": 0.6497,
+     "w": 0.3935,
+     "h": 0.2214,
+     "anim": "scale",
+     "dur": 0.3,
+     "ease": "back-out",
+     "in": 2.047
+    },
+    {
+     "type": "shape",
+     "x": 0.5,
+     "y": 0.4609,
+     "w": 0.8333,
+     "h": 0.6198,
+     "color": "rgba(10,10,10,0.62)",
+     "anim": "fade",
+     "dur": 0.25,
+     "in": 2.667
+    },
+    {
+     "type": "image",
+     "src": "assets/main_03_closeup.jpg",
+     "label": "03 猫窝特写",
+     "x": 0.5,
+     "y": 0.4609,
+     "w": 0.5556,
+     "h": 0.3125,
+     "anim": "scale",
+     "dur": 0.35,
+     "ease": "back-out",
+     "in": 2.667
     },
     {
      "type": "text",
-     "text": "这一整套图，原图只有这两张",
+     "text": "只改了这一张 · 第 3 张",
+     "style": "caption",
+     "x": 0.5,
+     "y": 0.6453,
+     "size": 0.0315,
+     "color": "accent",
+     "box": true,
+     "weight": 700,
+     "anim": "fade",
+     "in": 2.817
+    },
+    {
+     "type": "text",
+     "text": "这套亚马逊商品图",
      "style": "caption",
      "x": 0.5,
      "y": 0.775,
@@ -235,7 +239,22 @@
      "cue": true,
      "hard": true,
      "in": 0.15,
-     "out": 2.65
+     "out": 1.9
+    },
+    {
+     "type": "text",
+     "text": "我只改了第三张",
+     "style": "caption",
+     "x": 0.5,
+     "y": 0.775,
+     "size": 0.0426,
+     "box": true,
+     "fixed": true,
+     "anim": "none",
+     "cue": true,
+     "hard": true,
+     "in": 1.96,
+     "out": 3.37
     }
    ]
   },
@@ -244,7 +263,7 @@
    "duration": 3.6,
    "transition": "cut",
    "vo": "做亚马逊精铺，最怕货到了，图还在排期。",
-   "beat": "催图的消息一条条弹出来",
+   "beat": "三条催图消息依次弹出，每条带提示音（情景演绎，不是实测数据）",
    "camera": {
     "move": "drift",
     "amount": 0.03,
@@ -274,78 +293,78 @@
     },
     {
      "type": "shape",
-     "x": 0.3704,
+     "x": 0.3333,
      "y": 0.2917,
-     "w": 0.5926,
+     "w": 0.5185,
      "h": 0.0563,
      "color": "#1F2221",
      "anim": "scale",
-     "dur": 0.35,
+     "dur": 0.3,
      "ease": "back-out",
-     "in": 0.05,
+     "in": 0.1,
      "radius": 0.0278
     },
     {
      "type": "text",
-     "text": "这批新品，什么时候上？",
+     "text": "这批新品今天能上吗？",
      "style": "body",
-     "x": 0.3704,
+     "x": 0.3333,
      "y": 0.2917,
      "size": 0.0407,
      "weight": 500,
      "anim": "fade",
-     "dur": 0.3,
-     "in": 0.13
+     "dur": 0.25,
+     "in": 0.16
     },
     {
      "type": "shape",
-     "x": 0.6481,
+     "x": 0.6852,
      "y": 0.3646,
-     "w": 0.5185,
+     "w": 0.4815,
      "h": 0.0563,
      "color": "#12381F",
      "anim": "scale",
-     "dur": 0.35,
+     "dur": 0.3,
      "ease": "back-out",
-     "in": 0.38,
+     "in": 0.7,
      "radius": 0.0278
     },
     {
      "type": "text",
-     "text": "链接都好了，就等图。",
+     "text": "美工那边还在排队。",
      "style": "body",
-     "x": 0.6481,
+     "x": 0.6852,
      "y": 0.3646,
      "size": 0.0407,
      "weight": 500,
      "anim": "fade",
-     "dur": 0.3,
-     "in": 0.46
+     "dur": 0.25,
+     "in": 0.76
     },
     {
      "type": "shape",
-     "x": 0.2037,
+     "x": 0.3148,
      "y": 0.4375,
-     "w": 0.2407,
+     "w": 0.4815,
      "h": 0.0563,
      "color": "#1F2221",
      "anim": "scale",
-     "dur": 0.35,
+     "dur": 0.3,
      "ease": "back-out",
-     "in": 0.71,
+     "in": 1.3,
      "radius": 0.0278
     },
     {
      "type": "text",
-     "text": "图呢？",
+     "text": "那昨天让改的图呢？",
      "style": "body",
-     "x": 0.2037,
+     "x": 0.3148,
      "y": 0.4375,
      "size": 0.0407,
      "weight": 500,
      "anim": "fade",
-     "dur": 0.3,
-     "in": 0.79
+     "dur": 0.25,
+     "in": 1.36
     },
     {
      "type": "text",
@@ -355,7 +374,7 @@
      "y": 0.5938,
      "size": 0.1074,
      "anim": "rise",
-     "in": 1.1,
+     "in": 1.4,
      "dur": 0.45
     },
     {
@@ -392,10 +411,10 @@
   },
   {
    "id": "s3",
-   "duration": 3.8,
+   "duration": 3.5,
    "transition": "cut",
-   "vo": "这款猫窝边几，用 OPC Seller 实测一遍。",
-   "beat": "录屏：主图页，两张原图已上传，填产品信息，底部是「生成主图方案」",
+   "vo": "原图就这两张，传进 OPC Seller。",
+   "beat": "两张原图大图；切到录屏：主图页里同样两张已上传，正在填产品资料",
    "camera": {
     "move": "static",
     "ease": "ease-in-out"
@@ -424,36 +443,81 @@
     },
     {
      "type": "text",
-     "text": "实测一款：藤编猫窝边几",
+     "text": "原图只有这 2 张",
      "style": "title",
      "x": 0.5,
      "y": 0.1917,
-     "size": 0.0667,
-     "anim": "rise",
-     "dur": 0.5
+     "size": 0.0704,
+     "anim": "none"
+    },
+    {
+     "type": "image",
+     "src": "assets/src_01.webp",
+     "label": "原图 1",
+     "x": 0.2639,
+     "y": 0.4698,
+     "w": 0.4537,
+     "h": 0.2552,
+     "anim": "none",
+     "out": 1.767
     },
     {
      "type": "text",
-     "text": "Amazon 美国站 · 原图只有这 2 张",
+     "text": "原图 ①",
+     "style": "caption",
+     "x": 0.1167,
+     "y": 0.3651,
+     "size": 0.0315,
+     "box": true,
+     "weight": 700,
+     "anim": "none",
+     "out": 1.4667
+    },
+    {
+     "type": "image",
+     "src": "assets/src_02.webp",
+     "label": "原图 2",
+     "x": 0.7361,
+     "y": 0.4698,
+     "w": 0.4537,
+     "h": 0.2552,
+     "anim": "none",
+     "out": 1.767
+    },
+    {
+     "type": "text",
+     "text": "原图 ②",
+     "style": "caption",
+     "x": 0.5889,
+     "y": 0.3651,
+     "size": 0.0315,
+     "box": true,
+     "weight": 700,
+     "anim": "none",
+     "out": 1.4667
+    },
+    {
+     "type": "text",
+     "text": "传进 OPC Seller · 填产品资料",
      "style": "caption",
      "x": 0.5,
      "y": 0.7276,
      "size": 0.0296,
-     "color": "muted",
+     "color": "fg",
      "w": 0.9259,
      "anim": "fade",
-     "in": 0.4
+     "in": 0.3
     },
     {
      "type": "image",
      "src": "clips/c3.webm",
-     "label": "录屏 c3 · 主图页：两张原图已上传，填产品信息，底部是「生成主图方案」",
+     "label": "录屏 c3 · 主图页：两张原图已上传，产品名称已填，正在填产品信息和卖点",
      "x": 0.5,
      "y": 0.4698,
      "w": 0.9259,
      "h": 0.4688,
-     "in": -0.0167,
-     "out": 3.8,
+     "in": 1.45,
+     "out": 3.5,
      "anim": "none",
      "crop": [
       800,
@@ -465,20 +529,14 @@
       [
        0,
        86,
-       152,
+       330,
        800
       ],
       [
-       1.22,
-       86,
-       152,
-       800
-      ],
-      [
-       2.52,
-       86,
-       600,
-       800
+       2.0333,
+       96,
+       348,
+       780
       ]
      ],
      "marks": [
@@ -488,27 +546,16 @@
        "y": 388,
        "w": 335,
        "h": 160,
-       "in": 0.25,
-       "out": 1.3699999999999999,
+       "in": 0.1,
+       "out": 1.1,
        "pad": 8,
-       "hard": false
-      },
-      {
-       "kind": "box",
-       "x": 105,
-       "y": 1230,
-       "w": 755,
-       "h": 75,
-       "in": 2.67,
-       "out": 4.3,
-       "pad": 5,
        "hard": false
       }
      ]
     },
     {
      "type": "text",
-     "text": "这款猫窝边几",
+     "text": "原图就这两张",
      "style": "caption",
      "x": 0.5,
      "y": 0.775,
@@ -523,7 +570,7 @@
     },
     {
      "type": "text",
-     "text": "用 OPC Seller 实测一遍",
+     "text": "传进 OPC Seller",
      "style": "caption",
      "x": 0.5,
      "y": 0.775,
@@ -534,16 +581,16 @@
      "cue": true,
      "hard": true,
      "in": 1.57,
-     "out": 3.53
+     "out": 3.21
     }
    ]
   },
   {
    "id": "s4",
-   "duration": 19.8,
+   "duration": 3.3,
    "transition": "cut",
-   "vo": "先让它在后台拆美国站同类：九十六个有效样本，三十一个属性。入口设计、通风、支撑结构，每个属性都先定义清楚。比如套装件数：六十九个是单件，占七成。哪个属性卖得多，哪个有溢价，表里都有。样本太少的，也会标出来。",
-   "beat": "录屏：分析指令 → 步骤在后台跑 → 结果里的「96 个有效样本、31 个标准属性」→ 属性说明页（31 个属性逐条定义） → 属性分析页的套装件数一组（1 件：69 个，71.9%）→ 分析表全屏，向右滚到销量、价格差、溢价率、市场信号，再到样本等级和风险提示；画面注明分析在后台运行约 30 分钟",
+   "vo": "同类分析放后台跑，我们先做图。",
+   "beat": "录屏：属性分析进度 3/12 在跑；切到主图正在制作。画面注明后台分析 96 个同类样本、全程约 30 分钟",
    "camera": {
     "move": "static",
     "ease": "ease-in-out"
@@ -572,87 +619,30 @@
     },
     {
      "type": "text",
-     "text": "先在后台拆美国站同类",
+     "text": "同类分析，放后台跑",
      "style": "title",
      "x": 0.5,
      "y": 0.1917,
-     "size": 0.0667,
+     "size": 0.063,
      "anim": "rise",
-     "dur": 0.5,
-     "out": 2.7
+     "dur": 0.35,
+     "out": 2.0333
     },
     {
      "type": "text",
-     "text": "96 个有效样本 · 31 个标准属性",
+     "text": "先做图",
      "style": "title",
      "x": 0.5,
      "y": 0.1917,
-     "size": 0.0537,
+     "size": 0.0852,
      "color": "accent",
-     "w": 0.963,
      "anim": "rise",
-     "dur": 0.4,
-     "in": 2.7,
-     "out": 5.7333
+     "dur": 0.3,
+     "in": 2.0333
     },
     {
      "type": "text",
-     "text": "31 个属性 · 逐条定义",
-     "style": "title",
-     "x": 0.5,
-     "y": 0.1917,
-     "size": 0.0593,
-     "color": "accent",
-     "w": 0.963,
-     "anim": "rise",
-     "dur": 0.4,
-     "in": 5.7333,
-     "out": 9.6667
-    },
-    {
-     "type": "text",
-     "text": "套装件数：69 个是单件 · 占 71.9%",
-     "style": "title",
-     "x": 0.5,
-     "y": 0.1917,
-     "size": 0.05,
-     "color": "accent",
-     "w": 0.963,
-     "anim": "rise",
-     "dur": 0.4,
-     "in": 9.6667,
-     "out": 13.2
-    },
-    {
-     "type": "text",
-     "text": "每个属性的销量 · 价格 · 溢价率",
-     "style": "title",
-     "x": 0.5,
-     "y": 0.1917,
-     "size": 0.0537,
-     "color": "accent",
-     "w": 0.963,
-     "anim": "rise",
-     "dur": 0.4,
-     "in": 13.2,
-     "out": 17.3667
-    },
-    {
-     "type": "text",
-     "text": "样本太少的，标出风险",
-     "style": "title",
-     "x": 0.5,
-     "y": 0.1917,
-     "size": 0.0593,
-     "color": "accent",
-     "w": 0.963,
-     "anim": "rise",
-     "dur": 0.4,
-     "in": 17.3667
-    },
-    {
-     "type": "text",
-     "text": "分析在后台运行约 30 分钟",
+     "text": "后台在分析 96 个同类样本 · 全程约 30 分钟",
      "style": "caption",
      "x": 0.5,
      "y": 0.7276,
@@ -660,52 +650,7 @@
      "color": "fg",
      "w": 0.9259,
      "anim": "fade",
-     "in": 1.3
-    },
-    {
-     "type": "image",
-     "src": "clips/c4a.webm",
-     "label": "录屏 c4a · 属性分析：输入框里的分析指令",
-     "x": 0.5,
-     "y": 0.4698,
-     "w": 0.9259,
-     "h": 0.4688,
-     "in": -0.0167,
-     "out": 1.5833,
-     "anim": "none",
-     "crop": [
-      1000,
-      838,
-      440,
-      482
-     ],
-     "view": [
-      [
-       0,
-       440,
-       483,
-       900
-      ],
-      [
-       1.3,
-       450,
-       606,
-       780
-      ]
-     ],
-     "marks": [
-      {
-       "kind": "box",
-       "x": 462,
-       "y": 1064,
-       "w": 726,
-       "h": 46,
-       "in": 0.2,
-       "out": 1.5,
-       "pad": 8,
-       "hard": false
-      }
-     ]
+     "in": 0.3
     },
     {
      "type": "image",
@@ -715,8 +660,8 @@
      "y": 0.4698,
      "w": 0.9259,
      "h": 0.4688,
-     "in": 1.2833,
-     "out": 2.9833,
+     "in": -0.0167,
+     "out": 2.3167,
      "anim": "none",
      "crop": [
       1000,
@@ -732,7 +677,7 @@
        900
       ],
       [
-       1.4000000000000001,
+       2.0333,
        440,
        500,
        810
@@ -746,7 +691,7 @@
        "w": 520,
        "h": 48,
        "in": 0.2,
-       "out": 1.6,
+       "out": 2.2333000000000003,
        "pad": 8,
        "hard": false
       }
@@ -754,294 +699,40 @@
     },
     {
      "type": "image",
-     "src": "clips/c4c.webm",
-     "label": "录屏 c4c · 分析完成：对话里的「96 个有效样本、31 个标准属性」（分析表打开之前）",
+     "src": "clips/c5a.webm",
+     "label": "录屏 c5a · 主图生成中：各张图「正在制作」",
      "x": 0.5,
      "y": 0.4698,
      "w": 0.9259,
      "h": 0.4688,
-     "in": 2.6833,
-     "out": 6.0167,
+     "in": 2.0167,
+     "out": 3.3,
      "anim": "none",
      "crop": [
-      1200,
-      1000,
-      240,
-      0
+      1116,
+      1030,
+      936,
+      290
      ],
      "view": [
       [
        0,
-       240,
-       140,
-       900
+       944,
+       297,
+       1100
       ],
       [
-       3.0332999999999997,
-       285,
-       250,
-       780
-      ]
-     ],
-     "marks": [
-      {
-       "kind": "box",
-       "x": 592,
-       "y": 574,
-       "w": 444,
-       "h": 44,
-       "in": 0.2,
-       "out": 3.2333,
-       "pad": 8,
-       "hard": false
-      }
-     ]
-    },
-    {
-     "type": "image",
-     "src": "clips/c4f.webm",
-     "label": "录屏 c4f · 分析表 02 产品属性说明：顶级分类、属性名称、属性说明，页签上是 31（没有 ASIN 和链接）",
-     "x": 0.5,
-     "y": 0.4698,
-     "w": 0.9259,
-     "h": 0.4688,
-     "in": 5.7167,
-     "out": 9.95,
-     "anim": "none",
-     "crop": [
-      1262,
-      1320,
-      790,
-      0
-     ],
-     "view": [
-      [
-       0,
-       800,
-       150,
-       1250
-      ],
-      [
-       3.9334000000000007,
-       830,
-       250,
-       1180
-      ]
-     ],
-     "marks": [
-      {
-       "kind": "box",
-       "x": 1447,
-       "y": 180,
-       "w": 52,
-       "h": 40,
-       "in": 0.1,
-       "out": 1.0,
-       "pad": 6,
-       "hard": false
-      },
-      {
-       "kind": "box",
-       "x": 1093,
-       "y": 560,
-       "w": 160,
-       "h": 44,
-       "in": 0.15,
-       "out": 4.133400000000001,
-       "pad": 6,
-       "hard": false
-      },
-      {
-       "kind": "box",
-       "x": 1093,
-       "y": 773,
-       "w": 214,
-       "h": 44,
-       "in": 0.9,
-       "out": 4.133400000000001,
-       "pad": 6,
-       "hard": false
-      },
-      {
-       "kind": "box",
-       "x": 1093,
-       "y": 878,
-       "w": 240,
-       "h": 44,
-       "in": 1.35,
-       "out": 4.133400000000001,
-       "pad": 6,
-       "hard": false
-      }
-     ]
-    },
-    {
-     "type": "image",
-     "src": "clips/c4d.webm",
-     "label": "录屏 c4d · 分析表 03 产品属性分析（分屏）：套装件数一组，1 件 / ASIN 数 69 / 提及率 71.9%；页签上是 96 / 31（没有 ASIN 和链接）",
-     "x": 0.5,
-     "y": 0.4698,
-     "w": 0.9259,
-     "h": 0.4688,
-     "in": 9.65,
-     "out": 13.4833,
-     "anim": "none",
-     "crop": [
-      1262,
-      1320,
-      790,
-      0
-     ],
-     "view": [
-      [
-       0,
-       796,
-       134,
-       958
-      ],
-      [
-       0.9,
-       800,
+       1.2666999999999997,
+       964,
        330,
-       900
-      ],
-      [
-       3.5332999999999988,
-       806,
-       340,
-       888
+       1060
       ]
      ],
-     "marks": [
-      {
-       "kind": "box",
-       "x": 840,
-       "y": 462,
-       "w": 300,
-       "h": 40,
-       "in": 0.45,
-       "out": 3.733299999999999,
-       "pad": 6,
-       "hard": false
-      },
-      {
-       "kind": "box",
-       "x": 1262,
-       "y": 594,
-       "w": 300,
-       "h": 74,
-       "in": 1.7,
-       "out": 3.733299999999999,
-       "pad": 2,
-       "hard": false
-      }
-     ]
-    },
-    {
-     "type": "image",
-     "src": "clips/c4e.webm",
-     "label": "录屏 c4e · 分析表 03 全屏：向右滚到 销量 / 价格差 / 溢价率 / 属性角色 / 市场信号 / 样本等级 / 风险提示，再向下滚；只有属性值和汇总数字，没有 ASIN 和链接",
-     "x": 0.5,
-     "y": 0.4698,
-     "w": 0.9259,
-     "h": 0.4688,
-     "in": 13.1833,
-     "out": 19.8,
-     "anim": "none",
-     "crop": [
-      2052,
-      1320,
-      0,
-      0
-     ],
-     "view": [
-      [
-       0,
-       0,
-       300,
-       1000
-      ],
-      [
-       1.6333,
-       30,
-       310,
-       980
-      ],
-      [
-       1.6333,
-       860,
-       370,
-       900
-      ],
-      [
-       4.166700000000002,
-       880,
-       385,
-       870
-      ],
-      [
-       4.766700000000002,
-       1150,
-       385,
-       890
-      ],
-      [
-       6.600000000000001,
-       1155,
-       390,
-       880
-      ]
-     ],
-     "marks": [
-      {
-       "kind": "box",
-       "x": 1052,
-       "y": 392,
-       "w": 86,
-       "h": 36,
-       "in": 2.7,
-       "out": 4.167,
-       "pad": 8,
-       "hard": false
-      },
-      {
-       "kind": "box",
-       "x": 1362,
-       "y": 392,
-       "w": 92,
-       "h": 36,
-       "in": 2.9,
-       "out": 4.167,
-       "pad": 8,
-       "hard": false
-      },
-      {
-       "kind": "box",
-       "x": 1600,
-       "y": 392,
-       "w": 84,
-       "h": 36,
-       "in": 4.617,
-       "out": 19.8,
-       "pad": 8,
-       "hard": false
-      },
-      {
-       "kind": "box",
-       "x": 1764,
-       "y": 392,
-       "w": 84,
-       "h": 36,
-       "in": 4.917,
-       "out": 19.8,
-       "pad": 8,
-       "hard": false
-      }
-     ]
+     "marks": []
     },
     {
      "type": "text",
-     "text": "先让它在后台拆美国站同类",
+     "text": "同类分析放后台跑",
      "style": "caption",
      "x": 0.5,
      "y": 0.775,
@@ -1052,11 +743,11 @@
      "cue": true,
      "hard": true,
      "in": 0.15,
-     "out": 2.63
+     "out": 1.82
     },
     {
      "type": "text",
-     "text": "九十六个有效样本，三十一个属性",
+     "text": "我们先做图",
      "style": "caption",
      "x": 0.5,
      "y": 0.775,
@@ -1066,122 +757,17 @@
      "anim": "none",
      "cue": true,
      "hard": true,
-     "in": 2.69,
-     "out": 5.22
-    },
-    {
-     "type": "text",
-     "text": "入口设计、通风、支撑结构",
-     "style": "caption",
-     "x": 0.5,
-     "y": 0.775,
-     "size": 0.0426,
-     "box": true,
-     "fixed": true,
-     "anim": "none",
-     "cue": true,
-     "hard": true,
-     "in": 5.75,
-     "out": 7.85
-    },
-    {
-     "type": "text",
-     "text": "每个属性都先定义清楚",
-     "style": "caption",
-     "x": 0.5,
-     "y": 0.775,
-     "size": 0.0426,
-     "box": true,
-     "fixed": true,
-     "anim": "none",
-     "cue": true,
-     "hard": true,
-     "in": 7.91,
-     "out": 9.83
-    },
-    {
-     "type": "text",
-     "text": "比如套装件数",
-     "style": "caption",
-     "x": 0.5,
-     "y": 0.775,
-     "size": 0.0426,
-     "box": true,
-     "fixed": true,
-     "anim": "none",
-     "cue": true,
-     "hard": true,
-     "in": 10.23,
-     "out": 11.3
-    },
-    {
-     "type": "text",
-     "text": "六十九个是单件，占七成",
-     "style": "caption",
-     "x": 0.5,
-     "y": 0.775,
-     "size": 0.0426,
-     "box": true,
-     "fixed": true,
-     "anim": "none",
-     "cue": true,
-     "hard": true,
-     "in": 11.36,
-     "out": 13.41
-    },
-    {
-     "type": "text",
-     "text": "哪个属性卖得多，哪个有溢价",
-     "style": "caption",
-     "x": 0.5,
-     "y": 0.775,
-     "size": 0.0426,
-     "box": true,
-     "fixed": true,
-     "anim": "none",
-     "cue": true,
-     "hard": true,
-     "in": 13.91,
-     "out": 15.78
-    },
-    {
-     "type": "text",
-     "text": "表里都有",
-     "style": "caption",
-     "x": 0.5,
-     "y": 0.775,
-     "size": 0.0426,
-     "box": true,
-     "fixed": true,
-     "anim": "none",
-     "cue": true,
-     "hard": true,
-     "in": 15.84,
-     "out": 16.86
-    },
-    {
-     "type": "text",
-     "text": "样本太少的，也会标出来",
-     "style": "caption",
-     "x": 0.5,
-     "y": 0.775,
-     "size": 0.0426,
-     "box": true,
-     "fixed": true,
-     "anim": "none",
-     "cue": true,
-     "hard": true,
-     "in": 17.36,
-     "out": 19.52
+     "in": 1.88,
+     "out": 2.98
     }
    ]
   },
   {
    "id": "s5",
-   "duration": 3.6,
+   "duration": 2.7,
    "transition": "cut",
-   "vo": "传上两张原图，七张主图一次出齐。",
-   "beat": "录屏：各张图「正在制作」→（剪掉等待）结果页一排成品，再满幅放第 1 张白底主图",
+   "vo": "七张主图，一次出齐。",
+   "beat": "录屏：主图结果页「生成完成」，沿着图横移（等待已剪掉）",
    "camera": {
     "move": "static",
     "ease": "ease-in-out"
@@ -1219,47 +805,14 @@
     },
     {
      "type": "image",
-     "src": "clips/c5a.webm",
-     "label": "录屏 c5a · 主图生成中：各张图「正在制作」",
-     "x": 0.5,
-     "y": 0.4698,
-     "w": 0.9259,
-     "h": 0.4688,
-     "in": -0.0167,
-     "out": 1.3833,
-     "anim": "none",
-     "crop": [
-      1116,
-      1030,
-      936,
-      290
-     ],
-     "view": [
-      [
-       0,
-       944,
-       297,
-       1100
-      ],
-      [
-       1.1,
-       964,
-       330,
-       1060
-      ]
-     ],
-     "marks": []
-    },
-    {
-     "type": "image",
      "src": "clips/c5b.webm",
      "label": "录屏 c5b · 主图结果页：生成完成，第 1 到 4 张",
      "x": 0.5,
      "y": 0.4698,
      "w": 0.9259,
      "h": 0.4688,
-     "in": 1.0833,
-     "out": 2.7833,
+     "in": -0.0167,
+     "out": 2.7,
      "anim": "none",
      "crop": [
       1900,
@@ -1275,7 +828,7 @@
        930
       ],
       [
-       1.4,
+       2.7,
        1115,
        470,
        930
@@ -1294,36 +847,12 @@
      "box": true,
      "weight": 700,
      "anim": "none",
-     "in": 1.0833,
-     "out": 2.5
-    },
-    {
-     "type": "image",
-     "src": "assets/main_01_white.jpg",
-     "label": "01 白底主图",
-     "x": 0.5,
-     "y": 0.4698,
-     "w": 0.8704,
-     "h": 0.4896,
-     "anim": "fade",
-     "dur": 0.3,
-     "in": 2.5
+     "in": -0.0167,
+     "out": 2.7
     },
     {
      "type": "text",
-     "text": "第 1 张 · 白底主图",
-     "style": "caption",
-     "x": 0.7593,
-     "y": 0.6865,
-     "size": 0.0315,
-     "box": true,
-     "weight": 700,
-     "anim": "fade",
-     "in": 2.6
-    },
-    {
-     "type": "text",
-     "text": "传上两张原图，七张主图一次出齐",
+     "text": "七张主图，一次出齐",
      "style": "caption",
      "x": 0.5,
      "y": 0.775,
@@ -1334,19 +863,19 @@
      "cue": true,
      "hard": true,
      "in": 0.15,
-     "out": 3.38
+     "out": 2.25
     }
    ]
   },
   {
    "id": "s6",
-   "duration": 3.1,
+   "duration": 5.8,
    "transition": "cut",
-   "vo": "白底、场景、细节、对比，都有。",
-   "beat": "主图 04 到 07 四张成品 2×2",
+   "vo": "白底主图、客厅场景、材质细节、尺寸比例、两种用法。",
+   "beat": "五张主图铺满画面，念到哪张切到哪张",
    "camera": {
     "move": "push-in",
-    "amount": 0.025,
+    "amount": 0.03,
     "ease": "ease-in-out"
    },
    "layers": [
@@ -1372,69 +901,137 @@
      "anim": "none"
     },
     {
-     "type": "text",
-     "text": "白底 · 场景 · 细节 · 对比",
-     "style": "title",
+     "type": "image",
+     "src": "assets/main_01_white.jpg",
+     "label": "01 白底主图",
      "x": 0.5,
-     "y": 0.1938,
-     "size": 0.063,
-     "anim": "none"
+     "y": 0.4437,
+     "w": 0.9815,
+     "h": 0.5521,
+     "anim": "none",
+     "dur": 0.12,
+     "in": 0.0
+    },
+    {
+     "type": "text",
+     "text": "01 白底主图",
+     "style": "caption",
+     "x": 0.1389,
+     "y": 0.6937,
+     "size": 0.0315,
+     "box": true,
+     "weight": 700,
+     "anim": "fade",
+     "dur": 0.15,
+     "in": 0.0,
+     "out": 1.1667
     },
     {
      "type": "image",
      "src": "assets/main_04_livingroom.jpg",
      "label": "04 客厅场景",
-     "x": 0.2759,
-     "y": 0.3583,
-     "w": 0.4352,
-     "h": 0.2448,
-     "anim": "none",
-     "dur": 0.4,
-     "ease": "back-out",
-     "in": 0.0
+     "x": 0.5,
+     "y": 0.4437,
+     "w": 0.9815,
+     "h": 0.5521,
+     "anim": "fade",
+     "dur": 0.12,
+     "in": 1.1667
+    },
+    {
+     "type": "text",
+     "text": "04 客厅场景",
+     "style": "caption",
+     "x": 0.1389,
+     "y": 0.6937,
+     "size": 0.0315,
+     "box": true,
+     "weight": 700,
+     "anim": "fade",
+     "dur": 0.15,
+     "in": 1.1667,
+     "out": 2.3333
     },
     {
      "type": "image",
      "src": "assets/main_05_material.jpg",
      "label": "05 材质细节",
-     "x": 0.7241,
-     "y": 0.3583,
-     "w": 0.4352,
-     "h": 0.2448,
-     "anim": "scale",
-     "dur": 0.4,
-     "ease": "back-out",
-     "in": 0.14
+     "x": 0.5,
+     "y": 0.4437,
+     "w": 0.9815,
+     "h": 0.5521,
+     "anim": "fade",
+     "dur": 0.12,
+     "in": 2.3333
+    },
+    {
+     "type": "text",
+     "text": "05 材质细节",
+     "style": "caption",
+     "x": 0.1389,
+     "y": 0.6937,
+     "size": 0.0315,
+     "box": true,
+     "weight": 700,
+     "anim": "fade",
+     "dur": 0.15,
+     "in": 2.3333,
+     "out": 3.4333
     },
     {
      "type": "image",
      "src": "assets/main_06_scale.jpg",
-     "label": "06 居家比例",
-     "x": 0.2759,
-     "y": 0.6104,
-     "w": 0.4352,
-     "h": 0.2448,
-     "anim": "scale",
-     "dur": 0.4,
-     "ease": "back-out",
-     "in": 0.28
+     "label": "06 尺寸比例",
+     "x": 0.5,
+     "y": 0.4437,
+     "w": 0.9815,
+     "h": 0.5521,
+     "anim": "fade",
+     "dur": 0.12,
+     "in": 3.4333
+    },
+    {
+     "type": "text",
+     "text": "06 尺寸比例",
+     "style": "caption",
+     "x": 0.1389,
+     "y": 0.6937,
+     "size": 0.0315,
+     "box": true,
+     "weight": 700,
+     "anim": "fade",
+     "dur": 0.15,
+     "in": 3.4333,
+     "out": 4.2333
     },
     {
      "type": "image",
      "src": "assets/main_07_twouses.jpg",
      "label": "07 两种用法",
-     "x": 0.7241,
-     "y": 0.6104,
-     "w": 0.4352,
-     "h": 0.2448,
-     "anim": "scale",
-     "dur": 0.4,
-     "ease": "back-out",
-     "in": 0.42
+     "x": 0.5,
+     "y": 0.4437,
+     "w": 0.9815,
+     "h": 0.5521,
+     "anim": "fade",
+     "dur": 0.12,
+     "in": 4.2333
     },
     {
      "type": "text",
-     "text": "白底、场景、细节、对比，都有",
+     "text": "07 两种用法",
+     "style": "caption",
+     "x": 0.1389,
+     "y": 0.6937,
+     "size": 0.0315,
+     "box": true,
+     "weight": 700,
+     "anim": "fade",
+     "dur": 0.15,
+     "in": 4.2333
+    },
+    {
+     "type": "text",
+     "text": "白底主图",
      "style": "caption",
      "x": 0.5,
      "y": 0.775,
@@ -1445,18 +1042,79 @@
      "cue": true,
      "hard": true,
      "in": 0.15,
-     "out": 2.89
+     "out": 1.16
+    },
+    {
+     "type": "text",
+     "text": "客厅场景",
+     "style": "caption",
+     "x": 0.5,
+     "y": 0.775,
+     "size": 0.0426,
+     "box": true,
+     "fixed": true,
+     "anim": "none",
+     "cue": true,
+     "hard": true,
+     "in": 1.22,
+     "out": 2.35
+    },
+    {
+     "type": "text",
+     "text": "材质细节",
+     "style": "caption",
+     "x": 0.5,
+     "y": 0.775,
+     "size": 0.0426,
+     "box": true,
+     "fixed": true,
+     "anim": "none",
+     "cue": true,
+     "hard": true,
+     "in": 2.41,
+     "out": 3.44
+    },
+    {
+     "type": "text",
+     "text": "尺寸比例",
+     "style": "caption",
+     "x": 0.5,
+     "y": 0.775,
+     "size": 0.0426,
+     "box": true,
+     "fixed": true,
+     "anim": "none",
+     "cue": true,
+     "hard": true,
+     "in": 3.5,
+     "out": 4.24
+    },
+    {
+     "type": "text",
+     "text": "两种用法",
+     "style": "caption",
+     "x": 0.5,
+     "y": 0.775,
+     "size": 0.0426,
+     "box": true,
+     "fixed": true,
+     "anim": "none",
+     "cue": true,
+     "hard": true,
+     "in": 4.3,
+     "out": 5.37
     }
    ]
   },
   {
    "id": "s7",
-   "duration": 3.9,
+   "duration": 4.2,
    "transition": "cut",
    "vo": "A+ 页面，电脑端、手机端各一套，也一起出。",
-   "beat": "录屏：A+ 最后一张「正在生成」→（剪掉等待）生成完成，PC 端预览切到 App 预览",
+   "beat": "A+ 模块的电脑端图和手机端图同屏放大，两个模块先后出现",
    "camera": {
-    "move": "static",
+    "move": "push-in",
+    "amount": 0.02,
     "ease": "ease-in-out"
    },
    "layers": [
@@ -1487,9 +1145,9 @@
      "style": "title",
      "x": 0.5,
      "y": 0.1917,
-     "size": 0.0593,
+     "size": 0.0556,
      "anim": "rise",
-     "dur": 0.4
+     "dur": 0.35
     },
     {
      "type": "text",
@@ -1501,128 +1159,75 @@
      "color": "muted",
      "w": 0.9259,
      "anim": "fade",
-     "in": 0.967
+     "in": 0.3
     },
     {
      "type": "image",
-     "src": "clips/c7a.webm",
-     "label": "录屏 c7a · A+ 生成中：前面的图已出，最后一张「正在生成」",
+     "src": "assets/aplus_01_desktop.jpg",
+     "label": "A+ 模块 1 电脑端",
      "x": 0.5,
-     "y": 0.4698,
-     "w": 0.9259,
-     "h": 0.4688,
-     "in": -0.0167,
-     "out": 1.05,
-     "anim": "none",
-     "crop": [
-      1112,
-      1064,
-      940,
-      256
-     ],
-     "view": [
-      [
-       0,
-       946,
-       262,
-       1106
-      ],
-      [
-       0.7666,
-       955,
-       280,
-       1076
-      ]
-     ],
-     "marks": []
+     "y": 0.3333,
+     "w": 0.963,
+     "h": 0.2219,
+     "anim": "none"
     },
     {
      "type": "image",
-     "src": "clips/c7b.webm",
-     "label": "录屏 c7b · A+ 生成完成：PC 端预览，点到 App 预览",
+     "src": "assets/aplus_01_mobile.jpg",
+     "label": "A+ 模块 1 手机端",
      "x": 0.5,
-     "y": 0.4698,
-     "w": 0.9259,
-     "h": 0.4688,
-     "in": 0.75,
-     "out": 3.9,
-     "anim": "none",
-     "crop": [
-      1112,
-      1064,
-      940,
-      256
-     ],
-     "view": [
-      [
-       0,
-       946,
-       262,
-       1106
-      ],
-      [
-       1.4,
-       958,
-       275,
-       1080
-      ],
-      [
-       1.4667,
-       958,
-       275,
-       1080
-      ],
-      [
-       1.4667,
-       1064,
-       425,
-       900
-      ],
-      [
-       3.1334,
-       1090,
-       440,
-       850
-      ]
-     ],
-     "marks": [
-      {
-       "kind": "box",
-       "x": 968,
-       "y": 442,
-       "w": 148,
-       "h": 64,
-       "in": 0.2,
-       "out": 1.4667,
-       "pad": 3,
-       "hard": true
-      },
-      {
-       "kind": "box",
-       "x": 1130,
-       "y": 442,
-       "w": 135,
-       "h": 64,
-       "in": 1.4667,
-       "out": 3.9,
-       "pad": 3,
-       "hard": false
-      }
-     ]
+     "y": 0.5792,
+     "w": 0.6111,
+     "h": 0.2578,
+     "anim": "none"
+    },
+    {
+     "type": "image",
+     "src": "assets/aplus_03_desktop.jpg",
+     "label": "A+ 模块 3 电脑端",
+     "x": 0.5,
+     "y": 0.3333,
+     "w": 0.963,
+     "h": 0.2219,
+     "anim": "fade",
+     "dur": 0.2,
+     "in": 2.3333
+    },
+    {
+     "type": "image",
+     "src": "assets/aplus_03_mobile.jpg",
+     "label": "A+ 模块 3 手机端",
+     "x": 0.5,
+     "y": 0.5792,
+     "w": 0.6111,
+     "h": 0.2578,
+     "anim": "fade",
+     "dur": 0.2,
+     "in": 2.3333
     },
     {
      "type": "text",
-     "text": "等待已剪掉",
+     "text": "电脑端",
      "style": "caption",
-     "x": 0.5,
-     "y": 0.2354,
-     "size": 0.0259,
-     "color": "accent",
+     "x": 0.9074,
+     "y": 0.4234,
+     "size": 0.0315,
      "box": true,
      "weight": 700,
-     "anim": "none",
-     "in": 0.75,
-     "out": 2.2333
+     "anim": "fade",
+     "in": 0.2
+    },
+    {
+     "type": "text",
+     "text": "手机端",
+     "style": "caption",
+     "x": 0.7315,
+     "y": 0.687,
+     "size": 0.0315,
+     "box": true,
+     "weight": 700,
+     "anim": "fade",
+     "in": 0.2
     },
     {
      "type": "text",
@@ -1661,7 +1266,7 @@
    "duration": 5.6,
    "transition": "cut",
    "vo": "第三张左下角这个放大圈，我不想要。只重画这一张，别的不动。",
-   "beat": "录屏：第 3 张左下角的放大圈 → 重绘对话框里的提示词 → 只有第 3 张在重新生成 →（剪掉等待）重绘后的第 3 张",
+   "beat": "录屏：第 3 张的放大圈 → 重绘对话框和改过的提示词 → 只有第 3 张在重新生成 → 重绘完成",
    "camera": {
     "move": "static",
     "ease": "ease-in-out"
@@ -1953,10 +1558,128 @@
   },
   {
    "id": "s9",
-   "duration": 4.5,
+   "duration": 2.4,
+   "transition": "cut",
+   "vo": "好，这回对了。",
+   "beat": "第 3 张重画前后同屏对比，圈出放大圈原来的位置",
+   "camera": {
+    "move": "static",
+    "ease": "ease-in-out"
+   },
+   "layers": [
+    {
+     "type": "shape",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "color": "radial-gradient(ellipse 95% 60% at 50% 45%, #171B18 0%, #0A0A0A 78%)",
+     "anim": "none"
+    },
+    {
+     "type": "text",
+     "text": "OPC Seller 实测",
+     "style": "caption",
+     "x": 0.5,
+     "y": 0.1417,
+     "size": 0.0278,
+     "color": "accent",
+     "weight": 700,
+     "fixed": true,
+     "anim": "none"
+    },
+    {
+     "type": "image",
+     "src": "assets/cmp_before.jpg",
+     "label": "第 3 张 · 重画前",
+     "x": 0.5,
+     "y": 0.3203,
+     "w": 0.5,
+     "h": 0.2812,
+     "anim": "none"
+    },
+    {
+     "type": "image",
+     "src": "assets/cmp_after.jpg",
+     "label": "第 3 张 · 重画后",
+     "x": 0.5,
+     "y": 0.612,
+     "w": 0.5,
+     "h": 0.2812,
+     "anim": "scale",
+     "dur": 0.3,
+     "ease": "back-out",
+     "in": 0.2
+    },
+    {
+     "type": "shape",
+     "x": 0.355,
+     "y": 0.3878,
+     "w": 0.19,
+     "h": 0.1069,
+     "color": "radial-gradient(circle closest-side, transparent 84%, #FF6B5A 86%, #FF6B5A 98%, transparent 100%)",
+     "anim": "fade",
+     "dur": 0.2,
+     "in": 0.3
+    },
+    {
+     "type": "shape",
+     "x": 0.355,
+     "y": 0.6795,
+     "w": 0.19,
+     "h": 0.1069,
+     "color": "radial-gradient(circle closest-side, transparent 84%, #1CC460 86%, #1CC460 98%, transparent 100%)",
+     "anim": "fade",
+     "dur": 0.2,
+     "in": 0.75
+    },
+    {
+     "type": "text",
+     "text": "重画前",
+     "style": "caption",
+     "x": 0.6667,
+     "y": 0.2036,
+     "size": 0.0315,
+     "box": true,
+     "weight": 700,
+     "anim": "none"
+    },
+    {
+     "type": "text",
+     "text": "重画后",
+     "style": "caption",
+     "x": 0.6667,
+     "y": 0.4953,
+     "size": 0.0315,
+     "color": "accent",
+     "box": true,
+     "weight": 700,
+     "anim": "fade",
+     "in": 0.35
+    },
+    {
+     "type": "text",
+     "text": "好，这回对了",
+     "style": "caption",
+     "x": 0.5,
+     "y": 0.775,
+     "size": 0.0426,
+     "box": true,
+     "fixed": true,
+     "anim": "none",
+     "cue": true,
+     "hard": true,
+     "in": 0.15,
+     "out": 1.86
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "duration": 4.8,
    "transition": "cut",
    "vo": "从出图到改完，一共六分三十八秒。",
-   "beat": "大字时间；1,508 积分和主图、A+、重绘三根柱子只在画面上出现，不念",
+   "beat": "时间大字；积分合计和明细（7 张主图 538、A+ 双端 898、重绘 72）；注明不含后台属性分析和前期准备",
    "camera": {
     "move": "static",
     "ease": "ease-in-out"
@@ -2138,9 +1861,9 @@
      "type": "chart",
      "kind": "bar",
      "x": 0.5,
-     "y": 0.5781,
+     "y": 0.5729,
      "w": 0.7963,
-     "h": 0.2188,
+     "h": 0.2083,
      "data": [
       [
        "7 张主图",
@@ -2163,12 +1886,13 @@
     },
     {
      "type": "text",
-     "text": "按平台积分流水 · 不含属性分析与前期准备",
+     "text": "只算出图到改完 · 不含后台属性分析和前期准备",
      "style": "caption",
      "x": 0.5,
      "y": 0.7214,
-     "size": 0.0278,
-     "color": "muted",
+     "size": 0.0352,
+     "weight": 700,
+     "box": true,
      "anim": "fade",
      "in": 0.5
     },
@@ -2190,11 +1914,11 @@
    ]
   },
   {
-   "id": "s10",
+   "id": "s11",
    "duration": 4.2,
    "transition": "dip",
    "vo": "拿你正在等图的那一款，自己跑一遍。",
-   "beat": "品牌字标、口号、行动按钮、域名",
+   "beat": "品牌、行动按钮、网址；一行写片中演示过的三件事",
    "camera": {
     "move": "static",
     "ease": "ease-in-out"
@@ -2282,7 +2006,7 @@
     },
     {
      "type": "text",
-     "text": "亚马逊主图套图 · A+ 页面 · 产品属性分析",
+     "text": "整套一次出 · 单张可重画 · 积分消耗可查",
      "style": "caption",
      "x": 0.5,
      "y": 0.6328,
@@ -2293,7 +2017,7 @@
     },
     {
      "type": "text",
-     "text": "除两张原图外，片中商品图均由 OPC Seller 生成 · 录屏为原速，等待处已剪掉\n数据取自 2026-12-20 实测的积分流水",
+     "text": "除两张原图外，片中商品图均由 OPC Seller 生成 · 录屏为原速，等待处已剪掉\n数据取自 2026-12-20 实测的积分流水 · 配音为 AI 合成",
      "style": "caption",
      "x": 0.5,
      "y": 0.7125,

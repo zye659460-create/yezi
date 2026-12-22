@@ -4,14 +4,19 @@
   {
    "shot": "s1",
    "wav": "vo_s1.wav",
-   "say": "这一整套图，原图只有这两张。",
-   "speech_dur": 2.25,
-   "target_shot_s": 3.2,
+   "say": "这套亚马逊商品图，我只改了第三张。",
+   "speech_dur": 2.97,
+   "target_shot_s": 3.6,
    "phrases": [
     {
-     "text": "这一整套图，原图只有这两张",
+     "text": "这套亚马逊商品图",
      "rel_start": 0.0,
-     "rel_end": 2.5
+     "rel_end": 1.75
+    },
+    {
+     "text": "我只改了第三张",
+     "rel_start": 1.81,
+     "rel_end": 3.22
     }
    ]
   },
@@ -37,101 +42,86 @@
   {
    "shot": "s3",
    "wav": "vo_s3.wav",
-   "say": "这款猫窝边几，用 OPC Seller 实测一遍。",
-   "speech_dur": 3.13,
-   "target_shot_s": 3.8,
+   "say": "原图就这两张，传进 OPC Seller。",
+   "speech_dur": 2.81,
+   "target_shot_s": 3.4,
    "phrases": [
     {
-     "text": "这款猫窝边几",
+     "text": "原图就这两张",
      "rel_start": 0.0,
      "rel_end": 1.36
     },
     {
-     "text": "用 OPC Seller 实测一遍",
+     "text": "传进 OPC Seller",
      "rel_start": 1.42,
-     "rel_end": 3.38
+     "rel_end": 3.06
     }
    ]
   },
   {
    "shot": "s4",
    "wav": "vo_s4.wav",
-   "say": "先让它在后台拆美国站同类：九十六个有效样本，三十一个属性。入口设计、通风、支撑结构，每个属性都先定义清楚。比如套装件数：六十九个是单件，占七成。哪个属性卖得多，哪个有溢价，表里都有。样本太少的，也会标出来。",
-   "speech_dur": 19.12,
-   "target_shot_s": 19.9,
+   "say": "同类分析放后台跑，我们先做图。",
+   "speech_dur": 2.58,
+   "target_shot_s": 3.2,
    "phrases": [
     {
-     "text": "先让它在后台拆美国站同类",
+     "text": "同类分析放后台跑",
      "rel_start": 0.0,
-     "rel_end": 2.48
+     "rel_end": 1.67
     },
     {
-     "text": "九十六个有效样本，三十一个属性",
-     "rel_start": 2.54,
-     "rel_end": 5.07
-    },
-    {
-     "text": "入口设计、通风、支撑结构",
-     "rel_start": 5.6,
-     "rel_end": 7.7
-    },
-    {
-     "text": "每个属性都先定义清楚",
-     "rel_start": 7.76,
-     "rel_end": 9.68
-    },
-    {
-     "text": "比如套装件数",
-     "rel_start": 10.08,
-     "rel_end": 11.15
-    },
-    {
-     "text": "六十九个是单件，占七成",
-     "rel_start": 11.21,
-     "rel_end": 13.26
-    },
-    {
-     "text": "哪个属性卖得多，哪个有溢价",
-     "rel_start": 13.76,
-     "rel_end": 15.63
-    },
-    {
-     "text": "表里都有",
-     "rel_start": 15.69,
-     "rel_end": 16.71
-    },
-    {
-     "text": "样本太少的，也会标出来",
-     "rel_start": 17.21,
-     "rel_end": 19.37
+     "text": "我们先做图",
+     "rel_start": 1.73,
+     "rel_end": 2.83
     }
    ]
   },
   {
    "shot": "s5",
    "wav": "vo_s5.wav",
-   "say": "传上两张原图，七张主图一次出齐。",
-   "speech_dur": 2.98,
-   "target_shot_s": 3.6,
+   "say": "七张主图，一次出齐。",
+   "speech_dur": 1.85,
+   "target_shot_s": 2.6,
    "phrases": [
     {
-     "text": "传上两张原图，七张主图一次出齐",
+     "text": "七张主图，一次出齐",
      "rel_start": 0.0,
-     "rel_end": 3.23
+     "rel_end": 2.1
     }
    ]
   },
   {
    "shot": "s6",
    "wav": "vo_s6.wav",
-   "say": "白底、场景、细节、对比，都有。",
-   "speech_dur": 2.49,
-   "target_shot_s": 3.0,
+   "say": "白底主图、客厅场景、材质细节、尺寸比例、两种用法。",
+   "speech_dur": 4.97,
+   "target_shot_s": 5.7,
    "phrases": [
     {
-     "text": "白底、场景、细节、对比，都有",
+     "text": "白底主图",
      "rel_start": 0.0,
-     "rel_end": 2.74
+     "rel_end": 1.01
+    },
+    {
+     "text": "客厅场景",
+     "rel_start": 1.07,
+     "rel_end": 2.2
+    },
+    {
+     "text": "材质细节",
+     "rel_start": 2.26,
+     "rel_end": 3.29
+    },
+    {
+     "text": "尺寸比例",
+     "rel_start": 3.35,
+     "rel_end": 4.09
+    },
+    {
+     "text": "两种用法",
+     "rel_start": 4.15,
+     "rel_end": 5.22
     }
    ]
   },
@@ -181,6 +171,20 @@
   {
    "shot": "s9",
    "wav": "vo_s9.wav",
+   "say": "好，这回对了。",
+   "speech_dur": 1.46,
+   "target_shot_s": 2.3,
+   "phrases": [
+    {
+     "text": "好，这回对了",
+     "rel_start": 0.0,
+     "rel_end": 1.71
+    }
+   ]
+  },
+  {
+   "shot": "s10",
+   "wav": "vo_s10.wav",
    "say": "从出图到改完，一共六分三十八秒。",
    "speech_dur": 2.5,
    "target_shot_s": 4.2,
@@ -193,8 +197,8 @@
    ]
   },
   {
-   "shot": "s10",
-   "wav": "vo_s10.wav",
+   "shot": "s11",
+   "wav": "vo_s11.wav",
    "say": "拿你正在等图的那一款，自己跑一遍。",
    "speech_dur": 2.49,
    "target_shot_s": 3.9,
