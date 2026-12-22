@@ -282,34 +282,47 @@ def s_intro(c, d):
 
 
 def s_analysis(c, d):
-    """Real screen: the typed request, the steps running in the background, the result line, the analysis table."""
+    """Real screen: the typed request, the steps running, the result line, the analysis table, then the table full screen."""
     L = [hud(c)]
     a = 1.3                         # the typed request -> the steps running
     b = snap(spoken("s4", 1))       # "九十六个有效样本…" -> the result line in the chat
     g = snap(b + 1.3)               # "…三十一个属性" -> the analysis table (no sample rows: no ASINs, no links)
+    h = snap(spoken("s4", 2))       # "哪个属性卖得多…" -> the table full screen, its sales columns scrolling past
+    cut = frame(28)                 # c4e: "哪个有溢价" -> over to where the premium-rate column scrolls in
     if c.portrait:
         L.append(c.text("先在后台拆美国站同类", 540, 368, size=72, style="title", anim="rise", dur=0.5, out=b))
         L.append(c.text(f"{FACTS['samples']} 个有效样本 · {FACTS['attributes']} 个标准属性", 540, 368, size=58,
-                        style="title", color="accent", w=1040, anim="rise", dur=0.4, **{"in": b}))
+                        style="title", color="accent", w=1040, anim="rise", dur=0.4, **{"in": b, "out": h}))
+        L.append(c.text("每个属性的销量 · 价格 · 溢价率", 540, 368, size=58, style="title", color="accent", w=1040,
+                        anim="rise", dur=0.4, **{"in": h}))
         v1 = [(0, 440, 483, 900), (a, 450, 606, 780)]
         v2 = [(0, 440, 460, 900), (b - a, 440, 500, 810)]
         v3 = [(0, 240, 140, 900), (g - b, 285, 250, 780)]
-        v4 = [(0, 796, 134, 958), (d - g, 802, 142, 946)]
+        v4 = [(0, 796, 134, 958), (h - g, 802, 142, 946)]
+        v5 = [(0, 0, 300, 1000), (cut, 30, 310, 980), (cut, 860, 370, 900), (d - h, 880, 385, 870)]
     else:
         L.append(c.text("先在后台\n拆美国站同类", c.col, 400, size=88, style="title", anim="rise", dur=0.5, out=b))
         L.append(c.text(f"{FACTS['samples']} 个有效样本\n{FACTS['attributes']} 个标准属性", c.col, 400, size=80,
-                        style="title", color="accent", anim="rise", dur=0.4, **{"in": b}))
+                        style="title", color="accent", anim="rise", dur=0.4, **{"in": b, "out": h}))
+        L.append(c.text("每个属性的\n销量 · 价格\n溢价率", c.col, 390, size=80, style="title", color="accent",
+                        anim="rise", dur=0.4, **{"in": h}))
         v1 = [(0, 440, 482, 1000), (a, 455, 640, 880)]
         v2 = [(0, 440, 460, 1000), (b - a, 440, 520, 900)]
         v3 = [(0, 240, 130, 1100), (g - b, 262, 230, 980)]
-        v4 = [(0, 796, 28, 1250), (d - g, 806, 34, 1232)]
-    L.append(note(c, f"分析在后台运行{FACTS['analysis_run']}", a, 600, color="fg"))
+        v4 = [(0, 796, 28, 1250), (h - g, 806, 34, 1232)]
+        v5 = [(0, 0, 250, 1400), (cut, 20, 258, 1380), (cut, 860, 370, 1180), (d - h, 875, 380, 1150)]
+    L.append(note(c, f"分析在后台运行{FACTS['analysis_run']}", a, 640 if not c.portrait else 600, color="fg"))
     L.append(c.clip("c4a", 0.0, a, d, v1, [mark(462, 1064, 726, 46, 0.2, a + 0.2)]))
     L.append(c.clip("c4b", a, b, d, v2, [mark(470, 938, 520, 48, 0.2, b - a + 0.2)]))
     L.append(c.clip("c4c", b, g, d, v3, [mark(592, 574, 444, 44, 0.2, g - b + 0.2)]))   # V1 包含 96 个有效样本、31 个标准属性
-    L.append(c.clip("c4d", g, d, d, v4, [
-        mark(1146, 187, 28, 25, 0.15, d, pad=11),       # tab 01 · 96
-        mark(1461, 187, 25, 25, 0.45, d, pad=11),       # tab 02 · 31
+    L.append(c.clip("c4d", g, h, d, v4, [
+        mark(1146, 187, 28, 25, 0.15, h - g + 0.2, pad=11),     # tab 01 · 96
+        mark(1461, 187, 25, 25, 0.45, h - g + 0.2, pad=11),     # tab 02 · 31
+    ]))
+    # the full table: attribute values and totals per attribute only (no ASINs, no links)
+    L.append(c.clip("c4e", h, d, d, v5, [
+        mark(1052, 392, 86, 36, 2.0, d, pad=8),                 # 溢价率
+        mark(1362, 392, 92, 36, 2.2, d, pad=8),                 # 市场信号
     ]))
     return {"camera": {"move": "static"}, "layers": L}
 
