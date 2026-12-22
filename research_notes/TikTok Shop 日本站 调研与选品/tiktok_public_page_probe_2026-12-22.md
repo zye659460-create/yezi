@@ -29,9 +29,15 @@ FAQ 原文：TikTok Shop 的入口是「In-App: Open TikTok and tap the "Shop" t
 
 规则原文：出现验证码、人机验证就熔断；不使用打码平台、反检测浏览器或代理池绕过。另外，TikTok 服务条款也禁止自动采集。
 
-## 替代路线（待用户选择）
+## 替代路线
 
 1. 用户免费注册 Kalodata、FastMoss 或 TikTok Business（Creative Center Top Products），自己导出 CSV，走采集器的 `manual_import` 导入。
 2. 乐天官方 API（免费 App ID），代替被拒的 ranking.rakuten.co.jp。
+
+**2026-12-22 用户决定：两条都不做，不再拉外部数据**（用户原话：「算了 不拉了 api要钱」）。
+
+- 查到的资料都说乐天 API 免费，没找到收费的说法，已告诉用户。
+- 选品依据维持现状：日本流行趋势、乐天价格和评价、用户的售价表、乐天差评。
+- TikTok 日本站本身的需求，改为用首批小批量测款（每款 30–60 件）的实际销售来验证。
 
 原始页面（诊断样本）保存在会话临时目录，没有入库。
