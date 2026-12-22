@@ -1,6 +1,6 @@
 {
  "note": "One recorded narration line per shot, placed at start (0.15 s after the shot starts). speech_dur and the phrase times were measured on the final takes (vo_timing.json); end is when the line's last caption leaves. The burned-in captions and captions.srt use the same phrase times. The credit total is on screen only and is not spoken.",
- "total_s": 50.0,
+ "total_s": 55.3,
  "cues": [
   {
    "shot": "s1",
@@ -69,13 +69,13 @@
   {
    "shot": "s4",
    "shot_start": 10.6,
-   "shot_end": 25.1,
+   "shot_end": 30.4,
    "start": 10.75,
-   "end": 23.88,
-   "speech_dur": 12.88,
-   "speech_end": 23.63,
-   "text": "先让它在后台拆美国站同类：九十六个有效样本，三十一个属性。入口设计、通风、支撑结构，每个属性都先定义清楚。哪个属性卖得多，哪个有溢价，表里都有。",
-   "say": "先让它在后台拆美国站同类：九十六个有效样本，三十一个属性。入口设计、通风、支撑结构，每个属性都先定义清楚。哪个属性卖得多，哪个有溢价，表里都有。",
+   "end": 30.12,
+   "speech_dur": 19.12,
+   "speech_end": 29.87,
+   "text": "先让它在后台拆美国站同类：九十六个有效样本，三十一个属性。入口设计、通风、支撑结构，每个属性都先定义清楚。比如套装件数：六十九个是单件，占七成。哪个属性卖得多，哪个有溢价，表里都有。样本太少的，也会标出来。",
+   "say": "先让它在后台拆美国站同类：九十六个有效样本，三十一个属性。入口设计、通风、支撑结构，每个属性都先定义清楚。比如套装件数：六十九个是单件，占七成。哪个属性卖得多，哪个有溢价，表里都有。样本太少的，也会标出来。",
    "phrases": [
     {
      "text": "先让它在后台拆美国站同类",
@@ -98,142 +98,157 @@
      "end": 20.43
     },
     {
+     "text": "比如套装件数",
+     "start": 20.83,
+     "end": 21.9
+    },
+    {
+     "text": "六十九个是单件，占七成",
+     "start": 21.96,
+     "end": 24.01
+    },
+    {
      "text": "哪个属性卖得多，哪个有溢价",
-     "start": 20.93,
-     "end": 22.8
+     "start": 24.51,
+     "end": 26.38
     },
     {
      "text": "表里都有",
-     "start": 22.86,
-     "end": 23.88
+     "start": 26.44,
+     "end": 27.46
+    },
+    {
+     "text": "样本太少的，也会标出来",
+     "start": 27.96,
+     "end": 30.12
     }
    ]
   },
   {
    "shot": "s5",
-   "shot_start": 25.1,
-   "shot_end": 28.7,
-   "start": 25.25,
-   "end": 28.48,
+   "shot_start": 30.4,
+   "shot_end": 34.0,
+   "start": 30.55,
+   "end": 33.78,
    "speech_dur": 2.98,
-   "speech_end": 28.23,
+   "speech_end": 33.53,
    "text": "传上两张原图，七张主图一次出齐。",
    "say": "传上两张原图，七张主图一次出齐。",
    "phrases": [
     {
      "text": "传上两张原图，七张主图一次出齐",
-     "start": 25.25,
-     "end": 28.48
+     "start": 30.55,
+     "end": 33.78
     }
    ]
   },
   {
    "shot": "s6",
-   "shot_start": 28.7,
-   "shot_end": 31.8,
-   "start": 28.85,
-   "end": 31.59,
+   "shot_start": 34.0,
+   "shot_end": 37.1,
+   "start": 34.15,
+   "end": 36.89,
    "speech_dur": 2.49,
-   "speech_end": 31.34,
+   "speech_end": 36.64,
    "text": "白底、场景、细节、对比，都有。",
    "say": "白底、场景、细节、对比，都有。",
    "phrases": [
     {
      "text": "白底、场景、细节、对比，都有",
-     "start": 28.85,
-     "end": 31.59
+     "start": 34.15,
+     "end": 36.89
     }
    ]
   },
   {
    "shot": "s7",
-   "shot_start": 31.8,
-   "shot_end": 35.7,
-   "start": 31.95,
-   "end": 35.25,
+   "shot_start": 37.1,
+   "shot_end": 41.0,
+   "start": 37.25,
+   "end": 40.55,
    "speech_dur": 3.05,
-   "speech_end": 35.0,
+   "speech_end": 40.3,
    "text": "A+ 页面，电脑端、手机端各一套，也一起出。",
    "say": "A 加页面，电脑端、手机端各一套，也一起出。",
    "phrases": [
     {
      "text": "A+ 页面，电脑端、手机端各一套",
-     "start": 31.95,
-     "end": 33.96
+     "start": 37.25,
+     "end": 39.26
     },
     {
      "text": "也一起出",
-     "start": 34.02,
-     "end": 35.25
+     "start": 39.32,
+     "end": 40.55
     }
    ]
   },
   {
    "shot": "s8",
-   "shot_start": 35.7,
-   "shot_end": 41.3,
-   "start": 35.85,
-   "end": 40.83,
+   "shot_start": 41.0,
+   "shot_end": 46.6,
+   "start": 41.15,
+   "end": 46.13,
    "speech_dur": 4.73,
-   "speech_end": 40.58,
+   "speech_end": 45.88,
    "text": "第三张左下角这个放大圈，我不想要。只重画这一张，别的不动。",
    "say": "第三张左下角这个放大圈，我不想要。只重画这一张，别的不动。",
    "phrases": [
     {
      "text": "第三张左下角这个放大圈",
-     "start": 35.85,
-     "end": 37.87
+     "start": 41.15,
+     "end": 43.17
     },
     {
      "text": "我不想要",
-     "start": 37.93,
-     "end": 38.76
+     "start": 43.23,
+     "end": 44.06
     },
     {
      "text": "只重画这一张，别的不动",
-     "start": 38.82,
-     "end": 40.83
+     "start": 44.12,
+     "end": 46.13
     }
    ]
   },
   {
    "shot": "s9",
-   "shot_start": 41.3,
-   "shot_end": 45.8,
-   "start": 41.45,
-   "end": 44.2,
+   "shot_start": 46.6,
+   "shot_end": 51.1,
+   "start": 46.75,
+   "end": 49.5,
    "speech_dur": 2.5,
-   "speech_end": 43.95,
+   "speech_end": 49.25,
    "text": "从出图到改完，一共六分三十八秒。",
    "say": "从出图到改完，一共六分三十八秒。",
    "phrases": [
     {
      "text": "从出图到改完，一共六分三十八秒",
-     "start": 41.45,
-     "end": 44.2
+     "start": 46.75,
+     "end": 49.5
     }
    ]
   },
   {
    "shot": "s10",
-   "shot_start": 45.8,
-   "shot_end": 50.0,
-   "start": 45.95,
-   "end": 48.69,
+   "shot_start": 51.1,
+   "shot_end": 55.3,
+   "start": 51.25,
+   "end": 53.99,
    "speech_dur": 2.49,
-   "speech_end": 48.44,
+   "speech_end": 53.74,
    "text": "拿你正在等图的那一款，自己跑一遍。",
    "say": "拿你正在等图的那一款，自己跑一遍。",
    "phrases": [
     {
      "text": "拿你正在等图的那一款",
-     "start": 45.95,
-     "end": 47.87
+     "start": 51.25,
+     "end": 53.17
     },
     {
      "text": "自己跑一遍",
-     "start": 47.93,
-     "end": 48.69
+     "start": 53.23,
+     "end": 53.99
     }
    ]
   }
