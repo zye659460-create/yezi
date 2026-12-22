@@ -1,17 +1,21 @@
 {
  "note": "Shot lengths conformed to the recorded narration (v8, the 50-second cut): each is the line's speech plus a lead of 0.15 s and at least 0.4 s after it; shots that let pictures be read run longer.",
  "durations": {
-  "s1": 3.7,
-  "s2": 3.6,
-  "s3": 3.5,
-  "s4": 3.3,
-  "s5": 2.7,
-  "s6": 5.8,
-  "s7": 4.2,
-  "s8": 5.6,
-  "s9": 2.4,
-  "s10": 4.4,
-  "s11": 7.0,
-  "s12": 4.2
+  "s1": 3.5,
+  "s2": 3.5333,
+  "s3": 3.8,
+  "s4": 4.7333,
+  "s5": 2.6667,
+  "s6": 5.7333,
+  "s7": 4.2333,
+  "s8": 5.6667,
+  "s9": 2.1,
+  "s10": 3.6333,
+  "s11": 8.3,
+  "s12": 4.5
+ },
+ "openings": {
+  "a": 4.5333,
+  "b": 3.8
  }
 }

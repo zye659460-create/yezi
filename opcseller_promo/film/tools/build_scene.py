@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""build_scene.py — lay the OPC Seller film out on the timed beats (v8: the 50-second cut about making the images).
+"""build_scene.py — lay the OPC Seller film out on the timed beats (v9: one body, three openings).
 
 beat_board.py supplies the narration text and the transitions. Shot lengths
 come from timing_lock.json. This script puts the real layout on those shots:
@@ -7,14 +7,18 @@ pieces of the screen recording inside a window card, product images, figures,
 captions. It writes a scene.v1 file for one aspect; run it once for 9:16 and
 once for 16:9.
 
-This is the main film: the image set, the redraw of one image, the time, the
-credits and what those credits cost on the monthly plan. The attribute analysis gets one line here; the 55-second cut
-that walks through the analysis table is the state of this folder at commit
-d2cd1ac.
+This is the main film: the plan that comes back before any image is made, the
+image set, the redraw of one image, the time, the credits and what they cost
+on the monthly plan. --hook picks one of three openings (openings.json); only
+shot 1 changes, so the three can be tested against each other. The 55-second
+cut that walks through the attribute analysis is the state of this folder at
+commit d2cd1ac.
 
 Narration. vo_timing.json holds what was measured on the recorded takes: how
 long each line is and when each caption phrase starts and ends, counted from
 the moment the line starts playing. A line starts LEAD seconds into its shot.
+The narration is read in connected passages and cut at its own pauses, so a
+shot is as long as its line plus the pause the speaker made after it.
 Captions use those measured times, and the cuts inside a shot that belong to
 a spoken phrase (each product image as it is named, the redraw dialog, the
 regenerating tile) are placed on the phrase, on the nearest frame.
@@ -27,7 +31,8 @@ a track. The sounds follow the layout, so they cannot drift from the picture.
 Screen recording. clips.json lists every piece of the recording that is used
 (source in/out, crop, speed). A clip layer here adds a `view`: keyframes
 [t, x, y, w] in seconds from the clip's start and in pixels of the original
-recording, which tools/compile.py turns into slow moves inside the card.
+recording, which tools/compile.py turns into slow moves inside the card, or
+inside the whole frame when the clip is given `card=c.wide`.
 `marks` are highlight boxes pinned to a place in the recording. Every view is
 checked against the clip's crop, so the card can never show what the crop
 left out (browser bar, account, the image-model field).
@@ -50,9 +55,12 @@ from cjk_run import HAN  # noqa: E402
 
 FILM = Path(__file__).resolve().parents[1]
 CLIPS = json.loads((FILM / "clips.json").read_text(encoding="utf-8"))["clips"]
-VO = {line["shot"]: line for line in json.loads((FILM / "vo_timing.json").read_text(encoding="utf-8"))["lines"]}
+TIMING = json.loads((FILM / "vo_timing.json").read_text(encoding="utf-8"))
+VO = {line["shot"]: line for line in TIMING["lines"]}
+OPENINGS = TIMING.get("openings", {})       # the first line of the other two versions
 LEAD = 0.15                  # a narration line starts this long after its shot starts
-TAIL = 0.4                   # picture left after a line has ended, at least
+TAIL = 0.1                   # picture left after a line has ended, at least: the pauses are the speaker's own
+HOOK = "c"                   # which opening is being built (--hook); everything after shot 1 is the same in all three
 
 FACTS = {
     # checked against data/credit_ledger_410.csv (the platform's credit ledger, 410 rows)
@@ -104,6 +112,8 @@ class Canvas:
         # 16:9: the window is 1220 of 1920 px wide (64%); the text sits in a 650 px column to its left
         self.card = (540, 902, 1000, 900) if self.portrait else (1260, 480, 1220, 850)
         self.col = 540 if self.portrait else 325      # centre of the text column beside the window
+        # the recording at full width: a wide band in 9:16, the whole frame in 16:9
+        self.wide = (540, 880, 1080, 1010) if self.portrait else (960, 540, 1920, 1080)
 
     def text(self, text, cx, cy, size=None, style="body", color=None, w=None, **kw):
         L = {"type": "text", "text": text, "style": style, "x": round(cx / self.W, 4), "y": round(cy / self.H, 4)}
@@ -131,7 +141,7 @@ class Canvas:
         return {"type": "counter", "from": 0, "to": to, "x": round(cx / self.W, 4), "y": round(cy / self.H, 4),
                 "size": round(size / 1080, 4), "style": "title", **kw}
 
-    def clip(self, name, t_in, t_out, shot_dur, view, marks=()):
+    def clip(self, name, t_in, t_out, shot_dur, view, marks=(), card=None):
         """A piece of the screen recording in the window card, from t_in to t_out of the shot.
 
         A clip that ends before the shot does is followed at once by the next
@@ -140,7 +150,7 @@ class Canvas:
         """
         spec = CLIPS[name]
         cw, ch, cx, cy = spec["crop"]
-        kx, ky, kw_, kh = self.card
+        kx, ky, kw_, kh = card or self.card
         length = (spec["out"] - spec["in"]) / spec["speed"]
         if t_out - t_in > length + 1e-6:
             raise ValueError(f"{name}: on screen for {t_out - t_in:.2f}s but the clip is {length:.2f}s long")
@@ -245,6 +255,21 @@ def cut_tag(c: Canvas, t_in, t_out) -> dict:
                   color="accent", anim="none", **{"in": half_frame_early(t_in), "out": t_out})
 
 
+def over(c: Canvas, text, t_in, color="fg", **kw) -> dict:
+    """The one line that goes with a full-width recording: above it in 9:16, on the darkened top edge in 16:9."""
+    if c.portrait:
+        return c.text(text, 540, 318, size=64, style="title", color=color, anim="none", **{"in": t_in, **kw})
+    return c.text(text, 960, 84, size=60, style="title", color=color, fixed=True, anim="none", **{"in": t_in, **kw})
+
+
+def shade(c: Canvas, **kw) -> list:
+    """16:9 only: darkens the top edge of a full-frame recording for the title, and the bottom a little for the captions."""
+    if c.portrait:
+        return []
+    return [c.shape(960, 115, 1920, 230, "linear-gradient(to bottom, #0A0A0A 58%, rgba(10,10,10,0) 100%)", anim="none", **kw),
+            c.shape(960, 990, 1920, 180, "linear-gradient(to top, rgba(10,10,10,0.7) 0%, rgba(10,10,10,0) 100%)", anim="none", **kw)]
+
+
 def note(c: Canvas, text, t_in, y_land, color="muted", **kw) -> dict:
     """One small line outside the card: under it in 9:16, under the title in 16:9."""
     if c.portrait:
@@ -255,7 +280,7 @@ def note(c: Canvas, text, t_in, y_land, color="muted", **kw) -> dict:
 
 # ---------------------------------------------------------------- shots
 
-def s_hook(c, d):
+def s_hook_c(c, d):
     """The finished images fill the frame from the first frame; then all seven, and the one that was changed."""
     tm = snap(spoken("s1", 1) - 0.1)        # all seven come up as "我只改了第三张" starts
     tr = round(tm + 0.8, 3)                 # then the third comes forward
@@ -295,6 +320,66 @@ def s_hook(c, d):
     return {"camera": {"move": "push-in", "amount": 0.03}, "layers": L}
 
 
+def s_hook_a(c, d):
+    """Cost first: the finished set fills the frame, then the money it came to."""
+    ta = snap(spoken("s1", 1) + 0.15)       # the figure lands on "二十一块五"
+    cuts = (0.0, 0.4, 0.8, 1.2)
+    L = []
+    if c.portrait:
+        for t, m in zip(cuts, (MAIN[5], MAIN[3], MAIN[1])):
+            L.append(c.image(m[0], m[1], *FULL, anim="none", **{"in": t}))
+        L.append(c.shape(540, 852, 1080, 1100, "#0A0A0A", anim="none", **{"in": cuts[3]}))
+        L.append(c.image("aplus_01_desktop.jpg", "A+ 模块 1 电脑端", 540, 560, 1060, 434, anim="none", **{"in": cuts[3]}))
+        L.append(c.image("aplus_03_desktop.jpg", "A+ 模块 3 电脑端", 540, 1010, 1060, 434, anim="none", **{"in": cuts[3]}))
+        veil, y, big = (540, 860, 1080, 1120), (236, 840, 1010), 164
+    else:
+        left, right = (505, 570, 800, 800), (1415, 570, 800, 800)       # clear of the title
+        for t, slot, m in ((0.0, left, MAIN[5]), (0.0, right, MAIN[0]), (cuts[1], right, MAIN[3]), (cuts[2], left, MAIN[1])):
+            L.append(c.image(m[0], m[1], *slot, anim="none", **{"in": t}))
+        L.append(c.shape(960, 540, 1920, 1080, "#0A0A0A", anim="none", **{"in": cuts[3]}))
+        L.append(c.image("aplus_01_desktop.jpg", "A+ 模块 1 电脑端", 495, 570, 890, 365, anim="none", **{"in": cuts[3]}))
+        L.append(c.image("aplus_03_desktop.jpg", "A+ 模块 3 电脑端", 1425, 570, 890, 365, anim="none", **{"in": cuts[3]}))
+        veil, y, big = (960, 540, 1920, 1080), (84, 540, 740), 240
+    L.append(c.shape(*veil, "rgba(10,10,10,0.78)", anim="fade", dur=0.25, **{"in": round(ta - 0.35, 3)}))
+    L.append(c.text("一套主图 + A+", c.W / 2, y[0], size=64, style="title", fixed=True, anim="none", **{"in": 0.0}))
+    L.append(c.text(f"约 {SET_YUAN} 元", c.W / 2, y[1], size=big, style="title", color="accent", anim="scale", dur=0.4,
+                    ease="back-out", **{"in": ta}))
+    L.append(chip(c, "只算出图 · 含重画 1 次", c.W / 2, y[2], anim="fade", dur=0.2, **{"in": round(ta - 0.25, 3)}))
+    for t in cuts[1:]:
+        sfx(t, "tick")
+    sfx(ta, "thud")
+    return {"camera": {"move": "push-in", "amount": 0.03}, "layers": L}
+
+
+def s_hook_b(c, d):
+    """The owner's pain: a wall of listings with no pictures yet; then one of them gets its pictures."""
+    L = []
+    cols, rows = (3, 5) if c.portrait else (6, 3)
+    s, g = (330, 24) if c.portrait else (286, 24)
+    y0 = 852 if c.portrait else 500
+    n = cols * rows
+    mid = 7 if c.portrait else 8
+    tf = snap(spoken("s1", 1) - 0.05)
+    for k in range(n):
+        x = c.W / 2 + (k % cols - (cols - 1) / 2) * (s + g)
+        y = y0 + (k // cols - (rows - 1) / 2) * (s - 60 + g)
+        t_in = 0.0 if k < cols * 2 else round(0.1 + (k - cols * 2) * 0.06, 3)
+        L.append(c.shape(x, y, s, s - 60, "#1B1E1D", radius=18, anim="none" if t_in == 0 else "scale", dur=0.2, **{"in": t_in}))
+        L.append(c.shape(x, y - 24, 86, 66, "linear-gradient(135deg, #2C312F 0%, #242827 100%)", radius=10, anim="none", **{"in": t_in}))
+        L.append(c.text("等图中", x, y + 62, size=32, style="caption", color="muted", weight=700, anim="none", **{"in": t_in}))
+        if t_in and k % 3 == 0:
+            sfx(t_in, "tick", 0.8)
+    L.append(c.shape(c.W / 2, y0, c.W, 1500 if c.portrait else 1080, "rgba(10,10,10,0.6)", anim="fade", dur=0.2, **{"in": tf}))
+    L.append(c.text("都卡在\n等图上" if c.portrait else "都卡在等图上", c.W / 2, y0, size=140 if c.portrait else 150,
+                    style="title", anim="scale", dur=0.35, ease="back-out", **{"in": round(tf + 0.05, 3)}))
+    sfx(tf, "thud")
+    return {"camera": {"move": "push-in", "amount": 0.04}, "layers": L}
+
+
+def s_hook(c, d):
+    return {"a": s_hook_a, "b": s_hook_b, "c": s_hook_c}[HOOK](c, d)
+
+
 def s_pain(c, d):
     """A staged exchange (not a figure from the test): three messages arrive, each with its sound."""
     L = [hud(c)]
@@ -310,7 +395,7 @@ def s_pain(c, d):
         L.append(c.shape(x, y, w, 108, col, radius=30, anim="scale", dur=0.3, ease="back-out", **{"in": t_in}))
         L.append(c.text(t, x, y, size=44, style="body", weight=500, anim="fade", dur=0.25, **{"in": round(t_in + 0.06, 3)}))
         sfx(t_in, "ding", 1.0 if k == 0 else 0.85)
-    head["in"] = round(LEAD + 1.25, 3)      # after the third message; "最怕货到了" is being said
+    head["in"] = round(max(1.35, spoken("s2", 0) + 0.7), 3)      # after the third message; "最怕货到了" is being said
     head["dur"] = 0.45
     L.append(head)
     return {"camera": {"move": "drift", "amount": 0.03}, "layers": L}
@@ -318,61 +403,64 @@ def s_pain(c, d):
 
 def s_upload(c, d):
     """The two source photos at full size, then the real screen: the same two loaded, the product text going in."""
-    L = [hud(c)]
     t1 = snap(spoken("s3", 1) - 0.1)        # "传进 OPC Seller" -> the main-image page
+    L = []
     if c.portrait:
-        L.append(c.text("原图只有这 2 张", 540, 368, size=76, style="title", anim="none"))
-        src = [(285, 902, 490), (795, 902, 490)]      # inside the card that replaces them
-        view = [(0, 86, 330, 800), (d - t1, 96, 348, 780)]
+        L.append(over(c, "原图只有这 2 张", 0.0, out=t1))
+        src = [(270, 880, 530), (810, 880, 530)]
+        view = [(0, 86, 330, 800), (d - t1, 90, 372, 790)]
     else:
-        L.append(c.text("原图只有\n这 2 张", c.col, 420, size=100, style="title", anim="none"))
-        src = [(955, 480, 590), (1565, 480, 590)]
-        view = [(0, 86, 360, 800), (d - t1, 86, 470, 800)]
+        L.append(over(c, "原图只有这 2 张", 0.0, out=t1))
+        src = [(505, 560, 800), (1415, 560, 800)]
+        view = [(0, 86, 350, 800), (d - t1, 90, 540, 790)]
     for k, (x, y, s) in enumerate(src):
         L.append(c.image(f"src_0{k + 1}.webp", f"原图 {k + 1}", x, y, s, s, anim="none", out=round(t1 + 0.3, 3)))
         L.append(chip(c, f"原图 {'①②'[k]}", x - s / 2 + 86, y - s / 2 + 44, anim="none", out=t1))
-    L.append(note(c, "传进 OPC Seller · 填产品资料", 0.3, 640, color="fg"))
-    L.append(c.clip("c3", t1, d, d, view, [mark(138, 388, 335, 160, 0.1, 1.1)]))    # the two source photos, loaded
+    L.append(c.clip("c3", t1, d, d, view, card=c.wide))
+    L += shade(c, **{"in": t1})
+    L.append(over(c, "填产品资料", t1))
     sfx(t1, "click")
-    sfx(t1 + 0.25, "keys", dur=round(min(1.3, d - t1 - 0.6), 2))
+    sfx(t1 + 0.2, "keys", dur=round(max(0.4, min(1.3, d - t1 - 0.4)), 2))
     return {"camera": {"move": "static"}, "layers": L}
 
 
-def s_start(c, d):
-    """Real screen: the analysis steps running in the background, then the main images being made."""
-    L = [hud(c)]
-    t1 = snap(max(spoken("s4", 1) - 0.05, d - 1.28))    # c5a is 1.3 s long and runs to the end of the shot
+def s_plan(c, d):
+    """Real screen, A+ page: the whole plan comes back as text first (scenes, copy per module); then 确认并生成 is clicked."""
+    t1 = snap(max(spoken("s4", 2) - 0.05, d - 1.3))     # "我看完了再生成" -> the confirm button
     if c.portrait:
-        L.append(c.text("同类分析，放后台跑", 540, 368, size=68, style="title", anim="rise", dur=0.35, out=t1))
-        L.append(c.text("先做图", 540, 368, size=92, style="title", color="accent", anim="rise", dur=0.3,
-                        **{"in": t1}))
-        v1 = [(0, 440, 460, 900), (t1, 440, 500, 810)]
-        v2 = [(0, 944, 297, 1100), (d - t1, 964, 330, 1060)]
+        v1 = [(0, 936, 290, 1090), (2.1, 936, 290, 1090)]
+        v1b = [(0, 936, 290, 1090), (0.14, 936, 290, 1090), (0.9, 946, 568, 800), (2.1, 946, 568, 792)]
+        v2 = [(0, 86, 560, 800), (d - t1, 86, 572, 800)]
     else:
-        L.append(c.text("同类分析\n放后台跑", c.col, 400, size=92, style="title", anim="rise", dur=0.35, out=t1))
-        L.append(c.text("先做图", c.col, 400, size=124, style="title", color="accent", anim="rise", dur=0.3,
-                        **{"in": t1}))
-        v1 = [(0, 440, 460, 1000), (t1, 440, 520, 900)]
-        v2 = [(0, 944, 297, 1100), (d - t1, 960, 320, 1070)]
-    L.append(note(c, f"后台在分析 {FACTS['samples']} 个同类样本 · 全程{FACTS['analysis_run']}", 0.3, 640, color="fg"))
-    L.append(c.clip("c4b", 0.0, t1, d, v1, [mark(470, 938, 520, 48, 0.2, t1 + 0.2)]))   # step 4 of 12, running
-    L.append(c.clip("c5a", t1, d, d, v2))
-    sfx(t1, "click")
+        v1 = [(0, 936, 290, 1116), (2.1, 936, 290, 1116)]
+        v1b = [(0, 936, 290, 1116), (0.14, 936, 290, 1116), (0.9, 946, 575, 960), (2.1, 946, 575, 950)]
+        v2 = [(0, 86, 860, 800), (d - t1, 86, 870, 800)]
+    t0 = 2.1                                            # c4p runs out here; c4r goes on from the same picture
+    L = [c.clip("c4p", 0.0, t0, d, v1, card=c.wide), c.clip("c4r", t0, t1, d, v1b, card=c.wide)      # moves in on image 1: 画面主题 / 利益点 / 图内文案
+         ]
+    L.append(c.clip("c4q", t1, d, d, v2, [mark(110, 1180, 746, 50, 0.0, d - t1, pad=6)], card=c.wide))
+    L += shade(c)
+    L.append(over(c, "先出整套方案，看过再生成", 0.0))
+    sfx(t1 + 0.65, "click")                # where the button is pressed in the recording
     return {"camera": {"move": "static"}, "layers": L}
 
 
 def s_main_a(c, d):
-    """Real screen: the finished results page, moving along its tiles (the wait before it was cut out)."""
-    L = [hud(c)]
+    """Real screen: the images arriving one by one, then the finished results page (the wait between was cut out)."""
+    t1 = snap(d * 0.5)
     if c.portrait:
-        L.append(c.text("7 张主图 · 一次出齐", 540, 368, size=68, style="title", anim="none"))
-        v = [(0, 160, 470, 930), (d, 1115, 470, 930)]
+        v1 = [(0, 936, 330, 1050), (t1, 936, 330, 1050)]
+        v2 = [(0, 160, 470, 900), (d - t1, 1115, 470, 900)]
     else:
-        L.append(c.text("7 张主图\n一次出齐", c.col, 420, size=100, style="title", anim="none"))
-        v = [(0, 150, 350, 1240), (d, 810, 350, 1240)]
-    L.append(c.clip("c5b", 0.0, d, d, v))
-    L.append(cut_tag(c, 0.0, d))
-    sfx(0.08, "chime")
+        v1 = [(0, 936, 690, 1116), (t1, 936, 690, 1116)]          # row two, where image 4 arrives
+        v2 = [(0, 150, 610, 1240), (d - t1, 810, 610, 1240)]
+    L = [c.clip("c5c", 0.0, t1, d, v1, card=c.wide), c.clip("c5b", t1, d, d, v2, card=c.wide)]
+    L += shade(c)
+    L.append(over(c, "7 张主图 · 一次出齐", 0.0))
+    L.append(c.text(CUT_TAG, *((540, 1420) if c.portrait else (1770, 84)), size=28, style="caption", box=True, weight=700,
+                    color="accent", anim="none", **{"in": half_frame_early(t1), "out": d}))
+    sfx(0.63, "pop", 0.8)                  # image 4 arrives in the recording
+    sfx(t1, "chime")
     return {"camera": {"move": "static"}, "layers": L}
 
 
@@ -430,7 +518,7 @@ def s_redraw(c, d):
     L = [hud(c)]
     t1 = snap(spoken("s8", 1))          # "我不想要" -> the redraw dialog and its prompt
     t2 = snap(spoken("s8", 2))          # "只重画这一张" -> only tile 3 regenerating
-    t3 = 4.5                            # the redrawn tile, as "别的不动" ends
+    t3 = snap(max(d - 1.55, min(t2 + 1.1, d - 1.2)))     # the redrawn tile, as "别的不动" is said
     if c.portrait:
         L.append(c.text("第 3 张：这个放大圈不要", 540, 368, size=66, style="title", anim="rise", dur=0.4, out=t2))
         L.append(c.text("只重画这一张", 540, 368, size=84, style="title", color="accent", anim="rise", dur=0.4,
@@ -534,13 +622,16 @@ def s_proof(c, d):
 def s_cost(c, d):
     """What the credits come to in money on the monthly plan. Images only; the analysis is priced beside it."""
     L = [hud(c)]
-    t_a = round(spoken("s11", 0) + 1.45, 3)     # the figure lands on "二十一块五" (said from 1.5 s into the line)
+    p0 = VO["s11"]["phrases"][0]
+    t_a = round(LEAD + p0["rel_end"] - 1.05, 3)  # the figure lands on "二十一块五", the last second of the phrase
     t_b = round(spoken("s11", 1), 3)            # "两千块月费"
     t_c = round(spoken("s11", 2) + 0.2, 3)      # "光出图能做九十多套"
     what = f"{FACTS['credits_total']:,} 积分 = 7 张主图 + A+ 双端 + 重绘 1 次"
     plan = f"月费 {FACTS['price_month']} 元 = {FACTS['quota_month'] // 10000} 万积分"
     sets = f"只出图：约 {SETS_MONTH} 套 / 月"
-    fine = f"属性分析另计 · 本次 {FACTS['credits_analysis']:,} 积分，约 {ANALYSIS_YUAN} 元"
+    t_d = round(spoken("s11", 3), 3)            # "属性分析要用再开，另外算"
+    # in the recording the images were finished while the analysis was still collecting its samples
+    fine = "出图不用先做属性分析 · 分析是单独功能，按需开、另计积分"
     if c.portrait:
         x1 = x2 = 540
         y = (400, 610, 790, 1000, 1150, 1385)
@@ -549,15 +640,23 @@ def s_cost(c, d):
         x1, x2 = 500, 1400
         y = (270, 450, 620, 330, 480, 680)
         big = 170
+    # the set being priced, on screen until the plan takes its place
+    sx, sy, w = (540, 1040, 124) if c.portrait else (1400, 330, 124)
+    for k, (f, lab) in enumerate(MAIN):
+        L.append(c.image(f, lab, sx - 3 * w + k * w, sy, w - 12, w - 12, anim="none", out=t_b))
+    for k, n in enumerate((1, 3)):
+        L.append(c.image(f"aplus_0{n}_desktop.jpg", f"A+ 模块 {n}", sx - 216 + k * 432, sy + 160, 424, 174, anim="none", out=t_b))
     L.append(c.text("这一套图，折成钱", x1, y[0], size=58, style="subtitle", anim="rise", dur=0.4))
     L.append(c.text(f"约 {SET_YUAN} 元", x1, y[1], size=big, style="title", color="accent", anim="scale", dur=0.5,
                     ease="back-out", **{"in": t_a}))
     L.append(c.text(what, x1, y[2], size=34, style="caption", color="muted", w=900, anim="fade", **{"in": 0.4}))
     L.append(c.text(plan, x2, y[3], size=60, style="subtitle", anim="rise", dur=0.4, **{"in": t_b}))
     L.append(c.text(sets, x2, y[4], size=92, style="title", anim="rise", dur=0.4, **{"in": t_c}))
-    L.append(c.text(fine, x2, y[5], size=36, style="caption", weight=700, box=True, w=900, anim="fade", **{"in": 0.5}))
+    L.append(c.text(fine if c.portrait else fine.replace(" · ", "\n"), x2, y[5], size=36, style="caption", weight=700, box=True,
+                    w=1000 if c.portrait else 860, anim="fade", **{"in": t_b}))
     sfx(t_a, "thud")
     sfx(t_c, "tick")
+    sfx(t_d, "tick", 0.7)
     return {"camera": {"move": "static"}, "layers": L}
 
 
@@ -573,7 +672,7 @@ def s_cta(c, d):
                dur=0.3, **{"in": 1.05}),
         c.text(FACTS["domain"], cx, y[3], size=54, style="subtitle", weight=700, anim="fade", **{"in": 1.3}),
         # the three things the film showed, in the order it showed them
-        c.text(f"整套一次出 · 单张可重画 · 一套图约 {SET_YUAN} 元", cx, y[4], size=36, style="caption", color="muted",
+        c.text(f"先看方案再出图 · 单张可重画 · 一套图约 {SET_YUAN} 元", cx, y[4], size=36, style="caption", color="muted",
                anim="fade", **{"in": 1.5}),
         c.text("除两张原图外，片中商品图均由 OPC Seller 生成 · 录屏为原速，等待处已剪掉\n"
                f"数据取自 {FACTS['test_date']} 实测的积分流水 · 配音为 AI 合成", cx, y[5], size=26, style="caption",
@@ -582,7 +681,7 @@ def s_cta(c, d):
     return {"camera": {"move": "static"}, "layers": L}
 
 
-BUILDERS = [s_hook, s_pain, s_upload, s_start, s_main_a, s_main_b, s_aplus, s_redraw, s_compare, s_proof, s_cost,
+BUILDERS = [s_hook, s_pain, s_upload, s_plan, s_main_a, s_main_b, s_aplus, s_redraw, s_compare, s_proof, s_cost,
             s_cta]
 
 
@@ -592,10 +691,21 @@ def main() -> int:
     ap.add_argument("--lock", required=True, help="timing_lock.json: the fixed length of every shot.")
     ap.add_argument("--aspect", choices=sorted(CANVAS), default="9:16")
     ap.add_argument("--out", required=True)
+    ap.add_argument("--hook", choices="abc", default="c", help="Which opening to build: a cost, b the owner's pain, c the one image that changed.")
     ap.add_argument("--cues", help="Also write the narration lines with their start and end times (for the voice track).")
     args = ap.parse_args()
+    global HOOK
+    HOOK = args.hook
     base = json.loads(Path(args.beats_scene).read_text(encoding="utf-8"))
-    lock = json.loads(Path(args.lock).read_text(encoding="utf-8"))["durations"]
+    locked = json.loads(Path(args.lock).read_text(encoding="utf-8"))
+    base["meta"]["target_duration"] = json.loads((FILM / "brief.json").read_text(encoding="utf-8"))["duration_s"]
+    lock = locked["durations"]
+    if HOOK != "c":                                       # swap the first shot; nothing after it changes
+        first = base["shots"][0]
+        first["vo"] = json.loads((FILM / "openings.json").read_text(encoding="utf-8"))[HOOK]["vo"]
+        base["meta"]["target_duration"] = round(base["meta"]["target_duration"] - lock["s1"] + locked["openings"][HOOK], 4)
+        lock["s1"] = locked["openings"][HOOK]
+        VO["s1"] = OPENINGS[HOOK]
     if len(base["shots"]) != len(BUILDERS):
         print(f"error: {len(base['shots'])} beats but {len(BUILDERS)} layouts; keep them in step", file=sys.stderr)
         return 2
@@ -646,7 +756,7 @@ def main() -> int:
                                               ensure_ascii=False, indent=1), encoding="utf-8")
         note_ = ("Interface sounds, placed by the shot layouts in tools/build_scene.py (film time in seconds). "
                  "tools/sfx.py synthesises the track from this list.")
-        Path(args.cues).with_name("sfx_cues.json").write_text(json.dumps(
+        Path(args.cues).with_name(Path(args.cues).name.replace("vo_cues", "sfx_cues")).write_text(json.dumps(
             {"note": note_, "total_s": round(t, 3), "cues": sounds}, ensure_ascii=False, indent=1), encoding="utf-8")
     used = sum(L["out"] - L["in"] - (0.3 if L["out"] < s["duration"] else 0) for s in shots for L in s["layers"]
                if str(L.get("src", "")).startswith("clips/"))

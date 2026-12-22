@@ -1,0 +1,302 @@
+{
+ "note": "One recorded narration line per shot, placed at start (0.15 s after the shot starts). speech_dur and the phrase times were measured on the final takes (vo_timing.json); end is when the line's last caption leaves. The burned-in captions and captions.srt use the same phrase times. The credit total is on screen only and is not spoken.",
+ "total_s": 52.7,
+ "cues": [
+  {
+   "shot": "s1",
+   "shot_start": 0.0,
+   "shot_end": 3.8,
+   "start": 0.15,
+   "end": 3.41,
+   "speech_dur": 3.06,
+   "speech_end": 3.21,
+   "text": "这个月几十个新品，都卡在等图上。",
+   "say": "这个月几十个新品，都卡在等图上。",
+   "phrases": [
+    {
+     "text": "这个月几十个新品",
+     "start": 0.15,
+     "end": 2.05
+    },
+    {
+     "text": "都卡在等图上",
+     "start": 2.18,
+     "end": 3.41
+    }
+   ]
+  },
+  {
+   "shot": "s2",
+   "shot_start": 3.8,
+   "shot_end": 7.333,
+   "start": 3.95,
+   "end": 7.25,
+   "speech_dur": 3.1,
+   "speech_end": 7.05,
+   "text": "以前上新，最怕货到了，图还在排期。",
+   "say": "以前上新，最怕货到了，图还在排期。",
+   "phrases": [
+    {
+     "text": "以前上新，最怕货到了",
+     "start": 3.95,
+     "end": 5.73
+    },
+    {
+     "text": "图还在排期",
+     "start": 6.17,
+     "end": 7.25
+    }
+   ]
+  },
+  {
+   "shot": "s3",
+   "shot_start": 7.333,
+   "shot_end": 11.133,
+   "start": 7.483,
+   "end": 11.063,
+   "speech_dur": 3.38,
+   "speech_end": 10.863,
+   "text": "现在就这两张原图，传进 OPC Seller。",
+   "say": "现在就这两张原图，传进 OPC Seller。",
+   "phrases": [
+    {
+     "text": "现在就这两张原图",
+     "start": 7.483,
+     "end": 9.573
+    },
+    {
+     "text": "传进 OPC Seller",
+     "start": 9.813,
+     "end": 11.063
+    }
+   ]
+  },
+  {
+   "shot": "s4",
+   "shot_start": 11.133,
+   "shot_end": 15.867,
+   "start": 11.283,
+   "end": 15.543,
+   "speech_dur": 4.07,
+   "speech_end": 15.353,
+   "text": "它先给我整套方案，画什么、写什么，我看完了再生成。",
+   "say": "它先给我整套方案，画什么、写什么，我看完了再生成。",
+   "phrases": [
+    {
+     "text": "它先给我整套方案",
+     "start": 11.283,
+     "end": 12.623
+    },
+    {
+     "text": "画什么、写什么",
+     "start": 13.013,
+     "end": 14.313
+    },
+    {
+     "text": "我看完了再生成",
+     "start": 14.683,
+     "end": 15.543
+    }
+   ]
+  },
+  {
+   "shot": "s5",
+   "shot_start": 15.867,
+   "shot_end": 18.533,
+   "start": 16.017,
+   "end": 18.417,
+   "speech_dur": 2.2,
+   "speech_end": 18.217,
+   "text": "七张主图，一次出齐。",
+   "say": "七张主图，一次出齐。",
+   "phrases": [
+    {
+     "text": "七张主图，一次出齐",
+     "start": 16.017,
+     "end": 18.417
+    }
+   ]
+  },
+  {
+   "shot": "s6",
+   "shot_start": 18.533,
+   "shot_end": 24.267,
+   "start": 18.683,
+   "end": 24.193,
+   "speech_dur": 5.31,
+   "speech_end": 23.993,
+   "text": "白底主图、客厅场景、材质细节、尺寸比例、两种用法。",
+   "say": "白底主图、客厅场景、材质细节、尺寸比例、两种用法。",
+   "phrases": [
+    {
+     "text": "白底主图",
+     "start": 18.683,
+     "end": 19.403
+    },
+    {
+     "text": "客厅场景",
+     "start": 19.533,
+     "end": 20.993
+    },
+    {
+     "text": "材质细节",
+     "start": 21.133,
+     "end": 22.383
+    },
+    {
+     "text": "尺寸比例",
+     "start": 22.453,
+     "end": 23.263
+    },
+    {
+     "text": "两种用法",
+     "start": 23.343,
+     "end": 24.193
+    }
+   ]
+  },
+  {
+   "shot": "s7",
+   "shot_start": 24.267,
+   "shot_end": 28.5,
+   "start": 24.417,
+   "end": 28.447,
+   "speech_dur": 3.83,
+   "speech_end": 28.247,
+   "text": "A+ 页面，电脑端、手机端各一套，也一起出。",
+   "say": "A+ 页面，电脑端、手机端各一套，也一起出。",
+   "phrases": [
+    {
+     "text": "A+ 页面，电脑端、手机端各一套",
+     "start": 24.417,
+     "end": 27.267
+    },
+    {
+     "text": "也一起出",
+     "start": 27.577,
+     "end": 28.447
+    }
+   ]
+  },
+  {
+   "shot": "s8",
+   "shot_start": 28.5,
+   "shot_end": 34.167,
+   "start": 28.65,
+   "end": 33.88,
+   "speech_dur": 5.03,
+   "speech_end": 33.68,
+   "text": "第三张左下角这个放大圈，我不想要。只重画这一张，别的不动。",
+   "say": "第三张左下角这个放大圈，我不想要。只重画这一张，别的不动。",
+   "phrases": [
+    {
+     "text": "第三张左下角这个放大圈",
+     "start": 28.65,
+     "end": 30.72
+    },
+    {
+     "text": "我不想要",
+     "start": 31.02,
+     "end": 31.71
+    },
+    {
+     "text": "只重画这一张，别的不动",
+     "start": 31.97,
+     "end": 33.88
+    }
+   ]
+  },
+  {
+   "shot": "s9",
+   "shot_start": 34.167,
+   "shot_end": 36.267,
+   "start": 34.317,
+   "end": 35.577,
+   "speech_dur": 1.06,
+   "speech_end": 35.377,
+   "text": "好，这回对了。",
+   "say": "好，这回对了。",
+   "phrases": [
+    {
+     "text": "好，这回对了",
+     "start": 34.317,
+     "end": 35.577
+    }
+   ]
+  },
+  {
+   "shot": "s10",
+   "shot_start": 36.267,
+   "shot_end": 39.9,
+   "start": 36.417,
+   "end": 39.227,
+   "speech_dur": 2.61,
+   "speech_end": 39.027,
+   "text": "从出图到改完，一共六分三十八秒。",
+   "say": "从出图到改完，一共六分三十八秒。",
+   "phrases": [
+    {
+     "text": "从出图到改完，一共六分三十八秒",
+     "start": 36.417,
+     "end": 39.227
+    }
+   ]
+  },
+  {
+   "shot": "s11",
+   "shot_start": 39.9,
+   "shot_end": 48.2,
+   "start": 40.05,
+   "end": 48.12,
+   "speech_dur": 7.87,
+   "speech_end": 47.92,
+   "text": "算下来，一套图二十一块五。两千块月费，光出图能做九十多套。属性分析要用再开，另外算。",
+   "say": "算下来，一套图二十一块五。两千块月费，光出图能做九十多套。属性分析要用再开，另外算。",
+   "phrases": [
+    {
+     "text": "算下来，一套图二十一块五",
+     "start": 40.05,
+     "end": 42.04
+    },
+    {
+     "text": "两千块月费",
+     "start": 42.42,
+     "end": 43.51
+    },
+    {
+     "text": "光出图能做九十多套",
+     "start": 43.79,
+     "end": 45.48
+    },
+    {
+     "text": "属性分析要用再开，另外算",
+     "start": 45.85,
+     "end": 48.12
+    }
+   ]
+  },
+  {
+   "shot": "s12",
+   "shot_start": 48.2,
+   "shot_end": 52.7,
+   "start": 48.35,
+   "end": 51.39,
+   "speech_dur": 2.84,
+   "speech_end": 51.19,
+   "text": "拿你正在等图的那一款，自己跑一遍。",
+   "say": "拿你正在等图的那一款，自己跑一遍。",
+   "phrases": [
+    {
+     "text": "拿你正在等图的那一款",
+     "start": 48.35,
+     "end": 50.07
+    },
+    {
+     "text": "自己跑一遍",
+     "start": 50.42,
+     "end": 51.39
+    }
+   ]
+  }
+ ]
+}

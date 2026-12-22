@@ -1,0 +1,163 @@
+{
+ "note": "Interface sounds, placed by the shot layouts in tools/build_scene.py (film time in seconds). tools/sfx.py synthesises the track from this list.",
+ "total_s": 52.7,
+ "cues": [
+  {
+   "t": 0.1,
+   "kind": "tick",
+   "gain": 0.8,
+   "shot": "s1"
+  },
+  {
+   "t": 0.28,
+   "kind": "tick",
+   "gain": 0.8,
+   "shot": "s1"
+  },
+  {
+   "t": 0.46,
+   "kind": "tick",
+   "gain": 0.8,
+   "shot": "s1"
+  },
+  {
+   "t": 2.133,
+   "kind": "thud",
+   "gain": 1.0,
+   "shot": "s1"
+  },
+  {
+   "t": 3.9,
+   "kind": "ding",
+   "gain": 1.0,
+   "shot": "s2"
+  },
+  {
+   "t": 4.5,
+   "kind": "ding",
+   "gain": 0.85,
+   "shot": "s2"
+  },
+  {
+   "t": 5.1,
+   "kind": "ding",
+   "gain": 0.85,
+   "shot": "s2"
+  },
+  {
+   "t": 9.7,
+   "kind": "click",
+   "gain": 1.0,
+   "shot": "s3"
+  },
+  {
+   "t": 9.9,
+   "kind": "keys",
+   "gain": 1.0,
+   "dur": 1.03,
+   "shot": "s3"
+  },
+  {
+   "t": 15.283,
+   "kind": "click",
+   "gain": 1.0,
+   "shot": "s4"
+  },
+  {
+   "t": 16.497,
+   "kind": "pop",
+   "gain": 0.8,
+   "shot": "s5"
+  },
+  {
+   "t": 17.2,
+   "kind": "chime",
+   "gain": 1.0,
+   "shot": "s5"
+  },
+  {
+   "t": 19.466,
+   "kind": "tick",
+   "gain": 1.0,
+   "shot": "s6"
+  },
+  {
+   "t": 21.066,
+   "kind": "tick",
+   "gain": 1.0,
+   "shot": "s6"
+  },
+  {
+   "t": 22.4,
+   "kind": "tick",
+   "gain": 1.0,
+   "shot": "s6"
+  },
+  {
+   "t": 23.3,
+   "kind": "tick",
+   "gain": 1.0,
+   "shot": "s6"
+  },
+  {
+   "t": 27.667,
+   "kind": "tick",
+   "gain": 1.0,
+   "shot": "s7"
+  },
+  {
+   "t": 31.033,
+   "kind": "click",
+   "gain": 1.0,
+   "shot": "s8"
+  },
+  {
+   "t": 31.967,
+   "kind": "click",
+   "gain": 1.0,
+   "shot": "s8"
+  },
+  {
+   "t": 32.967,
+   "kind": "chime",
+   "gain": 1.0,
+   "shot": "s8"
+  },
+  {
+   "t": 34.367,
+   "kind": "pop",
+   "gain": 1.0,
+   "shot": "s9"
+  },
+  {
+   "t": 37.467,
+   "kind": "thud",
+   "gain": 1.0,
+   "shot": "s10"
+  },
+  {
+   "t": 38.367,
+   "kind": "tick",
+   "gain": 1.0,
+   "shot": "s10"
+  },
+  {
+   "t": 40.99,
+   "kind": "thud",
+   "gain": 1.0,
+   "shot": "s11"
+  },
+  {
+   "t": 43.99,
+   "kind": "tick",
+   "gain": 1.0,
+   "shot": "s11"
+  },
+  {
+   "t": 45.85,
+   "kind": "tick",
+   "gain": 0.7,
+   "shot": "s11"
+  }
+ ]
+}

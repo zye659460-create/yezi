@@ -1,0 +1,18 @@
+{
+ "note": "Three openings for the same film. Only shot 1 differs; every later shot, line and sound is identical, so a difference in results can be put down to the opening.",
+ "a": {
+  "name": "成本型",
+  "vo": "亚马逊一套主图加 A+，花了二十一块五。",
+  "on_screen": "一套主图 + A+ · 约 21.5 元 · 只算出图，含重画 1 次"
+ },
+ "b": {
+  "name": "老板痛点型",
+  "vo": "这个月几十个新品，都卡在等图上。",
+  "on_screen": "都卡在等图上"
+ },
+ "c": {
+  "name": "悬念型",
+  "vo": "这套亚马逊商品图，我只改了第三张。",
+  "on_screen": "只改了这一张 · 第 3 张"
+ }
+}

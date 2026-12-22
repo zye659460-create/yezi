@@ -3,241 +3,277 @@
  "lines": [
   {
    "shot": "s1",
-   "wav": "vo_s1.wav",
+   "wav": "line_s1.wav",
    "say": "这套亚马逊商品图，我只改了第三张。",
-   "speech_dur": 2.97,
-   "target_shot_s": 3.6,
+   "speech_dur": 3.05,
    "phrases": [
     {
      "text": "这套亚马逊商品图",
      "rel_start": 0.0,
-     "rel_end": 1.75
+     "rel_end": 1.69
     },
     {
      "text": "我只改了第三张",
-     "rel_start": 1.81,
-     "rel_end": 3.22
+     "rel_start": 1.91,
+     "rel_end": 3.25
     }
    ]
   },
   {
    "shot": "s2",
-   "wav": "vo_s2.wav",
-   "say": "做亚马逊精铺，最怕货到了，图还在排期。",
-   "speech_dur": 2.73,
-   "target_shot_s": 3.5,
+   "wav": "line_s2.wav",
+   "say": "以前上新，最怕货到了，图还在排期。",
+   "speech_dur": 3.1,
    "phrases": [
     {
-     "text": "做亚马逊精铺，最怕货到了",
+     "text": "以前上新，最怕货到了",
      "rel_start": 0.0,
-     "rel_end": 1.81
+     "rel_end": 1.78
     },
     {
      "text": "图还在排期",
-     "rel_start": 1.87,
-     "rel_end": 2.98
-    }
-   ]
-  },
-  {
-   "shot": "s3",
-   "wav": "vo_s3.wav",
-   "say": "原图就这两张，传进 OPC Seller。",
-   "speech_dur": 2.81,
-   "target_shot_s": 3.4,
-   "phrases": [
-    {
-     "text": "原图就这两张",
-     "rel_start": 0.0,
-     "rel_end": 1.36
-    },
-    {
-     "text": "传进 OPC Seller",
-     "rel_start": 1.42,
-     "rel_end": 3.06
-    }
-   ]
-  },
-  {
-   "shot": "s4",
-   "wav": "vo_s4.wav",
-   "say": "同类分析放后台跑，我们先做图。",
-   "speech_dur": 2.58,
-   "target_shot_s": 3.2,
-   "phrases": [
-    {
-     "text": "同类分析放后台跑",
-     "rel_start": 0.0,
-     "rel_end": 1.67
-    },
-    {
-     "text": "我们先做图",
-     "rel_start": 1.73,
-     "rel_end": 2.83
-    }
-   ]
-  },
-  {
-   "shot": "s5",
-   "wav": "vo_s5.wav",
-   "say": "七张主图，一次出齐。",
-   "speech_dur": 1.85,
-   "target_shot_s": 2.6,
-   "phrases": [
-    {
-     "text": "七张主图，一次出齐",
-     "rel_start": 0.0,
-     "rel_end": 2.1
-    }
-   ]
-  },
-  {
-   "shot": "s6",
-   "wav": "vo_s6.wav",
-   "say": "白底主图、客厅场景、材质细节、尺寸比例、两种用法。",
-   "speech_dur": 4.97,
-   "target_shot_s": 5.7,
-   "phrases": [
-    {
-     "text": "白底主图",
-     "rel_start": 0.0,
-     "rel_end": 1.01
-    },
-    {
-     "text": "客厅场景",
-     "rel_start": 1.07,
-     "rel_end": 2.2
-    },
-    {
-     "text": "材质细节",
-     "rel_start": 2.26,
-     "rel_end": 3.29
-    },
-    {
-     "text": "尺寸比例",
-     "rel_start": 3.35,
-     "rel_end": 4.09
-    },
-    {
-     "text": "两种用法",
-     "rel_start": 4.15,
-     "rel_end": 5.22
-    }
-   ]
-  },
-  {
-   "shot": "s7",
-   "wav": "vo_s7.wav",
-   "say": "A 加页面，电脑端、手机端各一套，也一起出。",
-   "speech_dur": 3.05,
-   "target_shot_s": 3.9,
-   "phrases": [
-    {
-     "text": "A+ 页面，电脑端、手机端各一套",
-     "rel_start": 0.0,
-     "rel_end": 2.01
-    },
-    {
-     "text": "也一起出",
-     "rel_start": 2.07,
+     "rel_start": 2.22,
      "rel_end": 3.3
     }
    ]
   },
   {
+   "shot": "s3",
+   "wav": "line_s3.wav",
+   "say": "现在就这两张原图，传进 OPC Seller。",
+   "speech_dur": 3.38,
+   "phrases": [
+    {
+     "text": "现在就这两张原图",
+     "rel_start": 0.0,
+     "rel_end": 2.09
+    },
+    {
+     "text": "传进 OPC Seller",
+     "rel_start": 2.33,
+     "rel_end": 3.58
+    }
+   ]
+  },
+  {
+   "shot": "s4",
+   "wav": "line_s4.wav",
+   "say": "它先给我整套方案，画什么、写什么，我看完了再生成。",
+   "speech_dur": 4.07,
+   "phrases": [
+    {
+     "text": "它先给我整套方案",
+     "rel_start": 0.0,
+     "rel_end": 1.34
+    },
+    {
+     "text": "画什么、写什么",
+     "rel_start": 1.73,
+     "rel_end": 3.03
+    },
+    {
+     "text": "我看完了再生成",
+     "rel_start": 3.4,
+     "rel_end": 4.26
+    }
+   ]
+  },
+  {
+   "shot": "s5",
+   "wav": "line_s5.wav",
+   "say": "七张主图，一次出齐。",
+   "speech_dur": 2.2,
+   "phrases": [
+    {
+     "text": "七张主图，一次出齐",
+     "rel_start": 0.0,
+     "rel_end": 2.4
+    }
+   ]
+  },
+  {
+   "shot": "s6",
+   "wav": "line_s6.wav",
+   "say": "白底主图、客厅场景、材质细节、尺寸比例、两种用法。",
+   "speech_dur": 5.31,
+   "phrases": [
+    {
+     "text": "白底主图",
+     "rel_start": 0.0,
+     "rel_end": 0.72
+    },
+    {
+     "text": "客厅场景",
+     "rel_start": 0.85,
+     "rel_end": 2.31
+    },
+    {
+     "text": "材质细节",
+     "rel_start": 2.45,
+     "rel_end": 3.7
+    },
+    {
+     "text": "尺寸比例",
+     "rel_start": 3.77,
+     "rel_end": 4.58
+    },
+    {
+     "text": "两种用法",
+     "rel_start": 4.66,
+     "rel_end": 5.51
+    }
+   ]
+  },
+  {
+   "shot": "s7",
+   "wav": "line_s7.wav",
+   "say": "A+ 页面，电脑端、手机端各一套，也一起出。",
+   "speech_dur": 3.83,
+   "phrases": [
+    {
+     "text": "A+ 页面，电脑端、手机端各一套",
+     "rel_start": 0.0,
+     "rel_end": 2.85
+    },
+    {
+     "text": "也一起出",
+     "rel_start": 3.16,
+     "rel_end": 4.03
+    }
+   ]
+  },
+  {
    "shot": "s8",
-   "wav": "vo_s8.wav",
+   "wav": "line_s8.wav",
    "say": "第三张左下角这个放大圈，我不想要。只重画这一张，别的不动。",
-   "speech_dur": 4.73,
-   "target_shot_s": 5.6,
+   "speech_dur": 5.03,
    "phrases": [
     {
      "text": "第三张左下角这个放大圈",
      "rel_start": 0.0,
-     "rel_end": 2.02
+     "rel_end": 2.07
     },
     {
      "text": "我不想要",
-     "rel_start": 2.08,
-     "rel_end": 2.91
+     "rel_start": 2.37,
+     "rel_end": 3.06
     },
     {
      "text": "只重画这一张，别的不动",
-     "rel_start": 2.97,
-     "rel_end": 4.98
+     "rel_start": 3.32,
+     "rel_end": 5.23
     }
    ]
   },
   {
    "shot": "s9",
-   "wav": "vo_s9.wav",
+   "wav": "line_s9.wav",
    "say": "好，这回对了。",
-   "speech_dur": 1.46,
-   "target_shot_s": 2.3,
+   "speech_dur": 1.06,
    "phrases": [
     {
      "text": "好，这回对了",
      "rel_start": 0.0,
-     "rel_end": 1.71
+     "rel_end": 1.26
     }
    ]
   },
   {
    "shot": "s10",
-   "wav": "vo_s10.wav",
+   "wav": "line_s10.wav",
    "say": "从出图到改完，一共六分三十八秒。",
-   "speech_dur": 2.5,
-   "target_shot_s": 4.2,
+   "speech_dur": 2.61,
    "phrases": [
     {
      "text": "从出图到改完，一共六分三十八秒",
      "rel_start": 0.0,
-     "rel_end": 2.75
+     "rel_end": 2.81
     }
    ]
   },
   {
    "shot": "s11",
-   "wav": "vo_s11.wav",
-   "say": "算下来，一套图二十一块五。两千块月费，光出图能做九十多套。",
-   "speech_dur": 5.86,
-   "target_shot_s": 6.7,
+   "wav": "line_s11.wav",
+   "say": "算下来，一套图二十一块五。两千块月费，光出图能做九十多套。属性分析要用再开，另外算。",
+   "speech_dur": 7.87,
    "phrases": [
     {
      "text": "算下来，一套图二十一块五",
      "rel_start": 0.0,
-     "rel_end": 2.79
+     "rel_end": 1.99
     },
     {
      "text": "两千块月费",
-     "rel_start": 2.85,
-     "rel_end": 4.19
+     "rel_start": 2.37,
+     "rel_end": 3.46
     },
     {
      "text": "光出图能做九十多套",
-     "rel_start": 4.25,
-     "rel_end": 6.11
+     "rel_start": 3.74,
+     "rel_end": 5.43
+    },
+    {
+     "text": "属性分析要用再开，另外算",
+     "rel_start": 5.8,
+     "rel_end": 8.07
     }
    ]
   },
   {
    "shot": "s12",
-   "wav": "vo_s12.wav",
+   "wav": "line_s12.wav",
    "say": "拿你正在等图的那一款，自己跑一遍。",
-   "speech_dur": 2.49,
-   "target_shot_s": 3.9,
+   "speech_dur": 2.84,
    "phrases": [
     {
      "text": "拿你正在等图的那一款",
      "rel_start": 0.0,
-     "rel_end": 1.92
+     "rel_end": 1.72
     },
     {
      "text": "自己跑一遍",
-     "rel_start": 1.98,
-     "rel_end": 2.74
+     "rel_start": 2.07,
+     "rel_end": 3.04
     }
    ]
   }
- ]
+ ],
+ "openings": {
+  "a": {
+   "shot": "s1",
+   "wav": "line_s1.wav",
+   "say": "亚马逊一套主图加 A+，花了二十一块五。",
+   "speech_dur": 3.89,
+   "phrases": [
+    {
+     "text": "亚马逊一套主图加 A+",
+     "rel_start": 0.0,
+     "rel_end": 2.6
+    },
+    {
+     "text": "花了二十一块五",
+     "rel_start": 2.96,
+     "rel_end": 4.09
+    }
+   ]
+  },
+  "b": {
+   "shot": "s1",
+   "wav": "line_s1.wav",
+   "say": "这个月几十个新品，都卡在等图上。",
+   "speech_dur": 3.06,
+   "phrases": [
+    {
+     "text": "这个月几十个新品",
+     "rel_start": 0.0,
+     "rel_end": 1.9
+    },
+    {
+     "text": "都卡在等图上",
+     "rel_start": 2.03,
+     "rel_end": 3.26
+    }
+   ]
+  }
+ }
 }
