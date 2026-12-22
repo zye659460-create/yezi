@@ -67,7 +67,8 @@ FACTS = {
     # the recording's address bar
     "domain": "opcseller.com",
     # ledger: the analysis task that evening, 6 + 13,434 credits in 385 charges (18:51:57 to 19:21:55).
-    # Another 1,557 credits under the same task name the next day (00:57 to 01:06) are not counted here.
+    # Another 1,557 credits under the same task name the next day (00:57 to 01:06) are not counted: the owner
+    # confirmed on 2026-12-22 that they do not belong to this analysis.
     "credits_analysis": 13440,
     # the plan: price as the owner stated it; the monthly credit quota as the owner confirmed it on 2026-12-22
     "price_month": 2000, "quota_month": 140000,
