@@ -4,7 +4,7 @@
     "title": "OPC Seller \u5b9e\u6d4b\uff1a\u4e00\u5957\u4e9a\u9a6c\u900a\u5546\u54c1\u56fe\uff0c\u53ea\u6539\u4e86\u7b2c\u4e09\u5f20",
     "aspect": "9:16",
     "fps": 30,
-    "target_duration": 43.8,
+    "target_duration": 50.4,
     "mode": "greybox",
     "captions": false
   },
@@ -19,7 +19,7 @@
   "shots": [
     {
       "id": "s1",
-      "duration": 3.6333,
+      "duration": 3.7,
       "transition": "cut",
       "camera": {
         "move": "push-in",
@@ -42,7 +42,7 @@
     },
     {
       "id": "s2",
-      "duration": 3.8667,
+      "duration": 3.9333,
       "transition": "cut",
       "camera": {
         "move": "drift",
@@ -65,7 +65,7 @@
     },
     {
       "id": "s3",
-      "duration": 2.9,
+      "duration": 2.9333,
       "transition": "cut",
       "camera": {
         "move": "static",
@@ -88,7 +88,7 @@
     },
     {
       "id": "s4",
-      "duration": 3.4,
+      "duration": 3.4667,
       "transition": "cut",
       "camera": {
         "move": "pull-out",
@@ -111,7 +111,7 @@
     },
     {
       "id": "s5",
-      "duration": 2.4333,
+      "duration": 2.4667,
       "transition": "cut",
       "camera": {
         "move": "push-in",
@@ -134,7 +134,7 @@
     },
     {
       "id": "s6",
-      "duration": 7.5333,
+      "duration": 7.6333,
       "transition": "cut",
       "camera": {
         "move": "drift",
@@ -157,7 +157,7 @@
     },
     {
       "id": "s7",
-      "duration": 4.0667,
+      "duration": 4.1,
       "transition": "cut",
       "camera": {
         "move": "static",
@@ -180,7 +180,7 @@
     },
     {
       "id": "s8",
-      "duration": 5.8667,
+      "duration": 5.9667,
       "transition": "cut",
       "camera": {
         "move": "pull-out",
@@ -203,7 +203,7 @@
     },
     {
       "id": "s9",
-      "duration": 2.2667,
+      "duration": 2.3,
       "transition": "cut",
       "camera": {
         "move": "push-in",
@@ -226,7 +226,7 @@
     },
     {
       "id": "s10",
-      "duration": 4.1667,
+      "duration": 4.2333,
       "transition": "cut",
       "camera": {
         "move": "drift",
@@ -262,15 +262,38 @@
     },
     {
       "id": "s11",
-      "duration": 3.6667,
-      "transition": "dip",
+      "duration": 5.9667,
+      "transition": "cut",
       "camera": {
         "move": "static",
         "amount": 0.0,
         "ease": "ease-in-out"
       },
+      "vo": "\u7b97\u4e0b\u6765\uff0c\u4e00\u5957\u56fe\u4e8c\u5341\u4e00\u5757\u4e94\u3002\u4e24\u5343\u5757\u6708\u8d39\uff0c\u5149\u51fa\u56fe\u80fd\u505a\u4e5d\u5341\u591a\u5957\u3002",
+      "beat": "\u79ef\u5206\u6298\u6210\u94b1\uff1a1,508 \u79ef\u5206\u7ea6 21.5 \u5143\uff1b\u6708\u8d39 2000 \u5143 = 14 \u4e07\u79ef\u5206\uff0c\u53ea\u51fa\u56fe\u7ea6 92 \u5957\uff1b\u52a0\u6846\u6ce8\u660e\u5c5e\u6027\u5206\u6790\u53e6\u8ba1\uff08\u672c\u6b21 13,440 \u79ef\u5206\uff0c\u7ea6 192 \u5143\uff09",
+      "layers": [
+        {
+          "type": "text",
+          "text": "\u7ea6 21.5 \u5143 \u00b7 \u53ea\u51fa\u56fe\u7ea6 92 \u5957 / \u6708",
+          "style": "subtitle",
+          "x": 0.5,
+          "y": 0.5,
+          "in": 0.3,
+          "anim": "rise"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "duration": 3.7,
+      "transition": "dip",
+      "camera": {
+        "move": "pull-out",
+        "amount": 0.05,
+        "ease": "ease-in-out"
+      },
       "vo": "\u62ff\u4f60\u6b63\u5728\u7b49\u56fe\u7684\u90a3\u4e00\u6b3e\uff0c\u81ea\u5df1\u8dd1\u4e00\u904d\u3002",
-      "beat": "\u54c1\u724c\u3001\u884c\u52a8\u6309\u94ae\u3001\u7f51\u5740\uff1b\u4e00\u884c\u5199\u7247\u4e2d\u6f14\u793a\u8fc7\u7684\u4e09\u4ef6\u4e8b",
+      "beat": "\u54c1\u724c\u3001\u884c\u52a8\u6309\u94ae\u3001\u7f51\u5740\uff1b\u4e00\u884c\u5199\u7247\u4e2d\u6f14\u793a\u8fc7\u7684\u4e09\u4ef6\u4e8b\uff1a\u6574\u5957\u4e00\u6b21\u51fa\u3001\u5355\u5f20\u53ef\u91cd\u753b\u3001\u4e00\u5957\u56fe\u7ea6 21.5 \u5143",
       "layers": [
         {
           "type": "text",

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""build_scene.py — lay the OPC Seller film out on the timed beats (v7: the 45-second cut about making the images).
+"""build_scene.py — lay the OPC Seller film out on the timed beats (v8: the 50-second cut about making the images).
 
 beat_board.py supplies the narration text and the transitions. Shot lengths
 come from timing_lock.json. This script puts the real layout on those shots:
@@ -7,8 +7,8 @@ pieces of the screen recording inside a window card, product images, figures,
 captions. It writes a scene.v1 file for one aspect; run it once for 9:16 and
 once for 16:9.
 
-This is the main film: the image set, the redraw of one image, the time and
-the credits. The attribute analysis gets one line here; the 55-second cut
+This is the main film: the image set, the redraw of one image, the time, the
+credits and what those credits cost on the monthly plan. The attribute analysis gets one line here; the 55-second cut
 that walks through the analysis table is the state of this folder at commit
 d2cd1ac.
 
@@ -66,7 +66,16 @@ FACTS = {
     "aplus_images": 4, "aplus_modules": 3,
     # the recording's address bar
     "domain": "opcseller.com",
+    # ledger: the analysis task that evening, 6 + 13,434 credits in 385 charges (18:51:57 to 19:21:55).
+    # Another 1,557 credits under the same task name the next day (00:57 to 01:06) are not counted here.
+    "credits_analysis": 13440,
+    # the plan: price as the owner stated it; the monthly credit quota as the owner confirmed it on 2026-12-22
+    "price_month": 2000, "quota_month": 140000,
 }
+YUAN = FACTS["price_month"] / FACTS["quota_month"]                 # yuan per credit on that plan
+SET_YUAN = f"{FACTS['credits_total'] * YUAN:.1f}"                    # 1,508 credits -> 21.5
+SETS_MONTH = FACTS["quota_month"] // FACTS["credits_total"]         # 140,000 / 1,508 -> 92 whole sets
+ANALYSIS_YUAN = round(FACTS["credits_analysis"] * YUAN)             # 13,440 credits -> 192
 
 CANVAS = {"9:16": (1080, 1920), "16:9": (1920, 1080)}
 FPS = 30
@@ -521,6 +530,36 @@ def s_proof(c, d):
     return {"camera": {"move": "static"}, "layers": L}
 
 
+def s_cost(c, d):
+    """What the credits come to in money on the monthly plan. Images only; the analysis is priced beside it."""
+    L = [hud(c)]
+    t_a = round(spoken("s11", 0) + 1.45, 3)     # the figure lands on "二十一块五" (said from 1.5 s into the line)
+    t_b = round(spoken("s11", 1), 3)            # "两千块月费"
+    t_c = round(spoken("s11", 2) + 0.2, 3)      # "光出图能做九十多套"
+    what = f"{FACTS['credits_total']:,} 积分 = 7 张主图 + A+ 双端 + 重绘 1 次"
+    plan = f"月费 {FACTS['price_month']} 元 = {FACTS['quota_month'] // 10000} 万积分"
+    sets = f"只出图：约 {SETS_MONTH} 套 / 月"
+    fine = f"属性分析另计 · 本次 {FACTS['credits_analysis']:,} 积分，约 {ANALYSIS_YUAN} 元"
+    if c.portrait:
+        x1 = x2 = 540
+        y = (400, 610, 790, 1000, 1150, 1385)
+        big = 190
+    else:
+        x1, x2 = 500, 1400
+        y = (270, 450, 620, 330, 480, 680)
+        big = 170
+    L.append(c.text("这一套图，折成钱", x1, y[0], size=58, style="subtitle", anim="rise", dur=0.4))
+    L.append(c.text(f"约 {SET_YUAN} 元", x1, y[1], size=big, style="title", color="accent", anim="scale", dur=0.5,
+                    ease="back-out", **{"in": t_a}))
+    L.append(c.text(what, x1, y[2], size=34, style="caption", color="muted", w=900, anim="fade", **{"in": 0.4}))
+    L.append(c.text(plan, x2, y[3], size=60, style="subtitle", anim="rise", dur=0.4, **{"in": t_b}))
+    L.append(c.text(sets, x2, y[4], size=92, style="title", anim="rise", dur=0.4, **{"in": t_c}))
+    L.append(c.text(fine, x2, y[5], size=36, style="caption", weight=700, box=True, w=900, anim="fade", **{"in": 0.5}))
+    sfx(t_a, "thud")
+    sfx(t_c, "tick")
+    return {"camera": {"move": "static"}, "layers": L}
+
+
 def s_cta(c, d):
     cx = c.W / 2
     y = (600, 760, 970, 1105, 1215, 1368) if c.portrait else (270, 410, 560, 668, 752, 858)
@@ -533,7 +572,7 @@ def s_cta(c, d):
                dur=0.3, **{"in": 1.05}),
         c.text(FACTS["domain"], cx, y[3], size=54, style="subtitle", weight=700, anim="fade", **{"in": 1.3}),
         # the three things the film showed, in the order it showed them
-        c.text("整套一次出 · 单张可重画 · 积分消耗可查", cx, y[4], size=36, style="caption", color="muted",
+        c.text(f"整套一次出 · 单张可重画 · 一套图约 {SET_YUAN} 元", cx, y[4], size=36, style="caption", color="muted",
                anim="fade", **{"in": 1.5}),
         c.text("除两张原图外，片中商品图均由 OPC Seller 生成 · 录屏为原速，等待处已剪掉\n"
                f"数据取自 {FACTS['test_date']} 实测的积分流水 · 配音为 AI 合成", cx, y[5], size=26, style="caption",
@@ -542,7 +581,8 @@ def s_cta(c, d):
     return {"camera": {"move": "static"}, "layers": L}
 
 
-BUILDERS = [s_hook, s_pain, s_upload, s_start, s_main_a, s_main_b, s_aplus, s_redraw, s_compare, s_proof, s_cta]
+BUILDERS = [s_hook, s_pain, s_upload, s_start, s_main_a, s_main_b, s_aplus, s_redraw, s_compare, s_proof, s_cost,
+            s_cta]
 
 
 def main() -> int:

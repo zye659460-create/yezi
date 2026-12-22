@@ -1,6 +1,6 @@
 {
  "note": "Interface sounds, placed by the shot layouts in tools/build_scene.py (film time in seconds). tools/sfx.py synthesises the track from this list.",
- "total_s": 43.8,
+ "total_s": 50.4,
  "cues": [
   {
    "t": 0.45,
@@ -140,6 +140,18 @@
    "kind": "tick",
    "gain": 1.0,
    "shot": "s10"
+  },
+  {
+   "t": 40.8,
+   "kind": "thud",
+   "gain": 1.0,
+   "shot": "s11"
+  },
+  {
+   "t": 43.8,
+   "kind": "tick",
+   "gain": 1.0,
+   "shot": "s11"
   }
  ]
 }

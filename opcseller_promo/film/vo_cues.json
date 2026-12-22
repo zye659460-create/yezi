@@ -1,6 +1,6 @@
 {
  "note": "One recorded narration line per shot, placed at start (0.15 s after the shot starts). speech_dur and the phrase times were measured on the final takes (vo_timing.json); end is when the line's last caption leaves. The burned-in captions and captions.srt use the same phrase times. The credit total is on screen only and is not spoken.",
- "total_s": 43.8,
+ "total_s": 50.4,
  "cues": [
   {
    "shot": "s1",
@@ -222,7 +222,7 @@
   {
    "shot": "s10",
    "shot_start": 34.8,
-   "shot_end": 39.6,
+   "shot_end": 39.2,
    "start": 34.95,
    "end": 37.7,
    "speech_dur": 2.5,
@@ -239,24 +239,52 @@
   },
   {
    "shot": "s11",
-   "shot_start": 39.6,
-   "shot_end": 43.8,
-   "start": 39.75,
-   "end": 42.49,
+   "shot_start": 39.2,
+   "shot_end": 46.2,
+   "start": 39.35,
+   "end": 45.46,
+   "speech_dur": 5.86,
+   "speech_end": 45.21,
+   "text": "算下来，一套图二十一块五。两千块月费，光出图能做九十多套。",
+   "say": "算下来，一套图二十一块五。两千块月费，光出图能做九十多套。",
+   "phrases": [
+    {
+     "text": "算下来，一套图二十一块五",
+     "start": 39.35,
+     "end": 42.14
+    },
+    {
+     "text": "两千块月费",
+     "start": 42.2,
+     "end": 43.54
+    },
+    {
+     "text": "光出图能做九十多套",
+     "start": 43.6,
+     "end": 45.46
+    }
+   ]
+  },
+  {
+   "shot": "s12",
+   "shot_start": 46.2,
+   "shot_end": 50.4,
+   "start": 46.35,
+   "end": 49.09,
    "speech_dur": 2.49,
-   "speech_end": 42.24,
+   "speech_end": 48.84,
    "text": "拿你正在等图的那一款，自己跑一遍。",
    "say": "拿你正在等图的那一款，自己跑一遍。",
    "phrases": [
     {
      "text": "拿你正在等图的那一款",
-     "start": 39.75,
-     "end": 41.67
+     "start": 46.35,
+     "end": 48.27
     },
     {
      "text": "自己跑一遍",
-     "start": 41.73,
-     "end": 42.49
+     "start": 48.33,
+     "end": 49.09
     }
    ]
   }

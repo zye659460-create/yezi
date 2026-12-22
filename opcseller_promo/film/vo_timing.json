@@ -199,6 +199,30 @@
   {
    "shot": "s11",
    "wav": "vo_s11.wav",
+   "say": "算下来，一套图二十一块五。两千块月费，光出图能做九十多套。",
+   "speech_dur": 5.86,
+   "target_shot_s": 6.7,
+   "phrases": [
+    {
+     "text": "算下来，一套图二十一块五",
+     "rel_start": 0.0,
+     "rel_end": 2.79
+    },
+    {
+     "text": "两千块月费",
+     "rel_start": 2.85,
+     "rel_end": 4.19
+    },
+    {
+     "text": "光出图能做九十多套",
+     "rel_start": 4.25,
+     "rel_end": 6.11
+    }
+   ]
+  },
+  {
+   "shot": "s12",
+   "wav": "vo_s12.wav",
    "say": "拿你正在等图的那一款，自己跑一遍。",
    "speech_dur": 2.49,
    "target_shot_s": 3.9,
