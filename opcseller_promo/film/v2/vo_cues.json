@@ -1,0 +1,105 @@
+{
+ "note": "One narration line per shot. Synthesize each line on its own, keep it within max_speech_s, and place it at start. est_speech_s is the line at 4.5 syllables a second, counting 'OPC Seller' as five syllables (O-P-C, then the word) and 'A+' as two. 'say' spells A+ the way it is read; check how the voice reads 'OPC Seller'. The credit total is on screen only and is not spoken.",
+ "cues": [
+  {
+   "shot": "s1",
+   "start": 0.15,
+   "end": 3.05,
+   "max_speech_s": 2.9,
+   "est_speech_s": 2.67,
+   "syllables": 12,
+   "text": "这一整套图，原图只有这两张。",
+   "say": "这一整套图，原图只有这两张。"
+  },
+  {
+   "shot": "s2",
+   "start": 3.45,
+   "end": 7.35,
+   "max_speech_s": 3.9,
+   "est_speech_s": 3.56,
+   "syllables": 16,
+   "text": "做亚马逊精铺，最怕货到了，图还在排期。",
+   "say": "做亚马逊精铺，最怕货到了，图还在排期。"
+  },
+  {
+   "shot": "s3",
+   "start": 7.75,
+   "end": 11.35,
+   "max_speech_s": 3.6,
+   "est_speech_s": 3.56,
+   "syllables": 16,
+   "text": "这款猫窝边几，用 OPC Seller 实测一遍。",
+   "say": "这款猫窝边几，用 OPC Seller 实测一遍。"
+  },
+  {
+   "shot": "s4",
+   "start": 11.75,
+   "end": 17.85,
+   "max_speech_s": 6.1,
+   "est_speech_s": 5.78,
+   "syllables": 26,
+   "text": "先让它在后台拆美国站同类：九十六个有效样本，三十一个属性。",
+   "say": "先让它在后台拆美国站同类：九十六个有效样本，三十一个属性。"
+  },
+  {
+   "shot": "s5",
+   "start": 18.25,
+   "end": 21.65,
+   "max_speech_s": 3.4,
+   "est_speech_s": 3.11,
+   "syllables": 14,
+   "text": "传上两张原图，七张主图一次出齐。",
+   "say": "传上两张原图，七张主图一次出齐。"
+  },
+  {
+   "shot": "s6",
+   "start": 22.05,
+   "end": 24.45,
+   "max_speech_s": 2.4,
+   "est_speech_s": 2.22,
+   "syllables": 10,
+   "text": "白底、场景、细节、对比，都有。",
+   "say": "白底、场景、细节、对比，都有。"
+  },
+  {
+   "shot": "s7",
+   "start": 24.85,
+   "end": 28.95,
+   "max_speech_s": 4.1,
+   "est_speech_s": 3.78,
+   "syllables": 17,
+   "text": "A+ 页面，电脑端、手机端各一套，也一起出。",
+   "say": "A 加页面，电脑端、手机端各一套，也一起出。"
+  },
+  {
+   "shot": "s8",
+   "start": 29.35,
+   "end": 35.45,
+   "max_speech_s": 6.1,
+   "est_speech_s": 5.56,
+   "syllables": 25,
+   "text": "第三张左下角这个放大圈，我不想要。只重画这一张，别的不动。",
+   "say": "第三张左下角这个放大圈，我不想要。只重画这一张，别的不动。"
+  },
+  {
+   "shot": "s9",
+   "start": 35.85,
+   "end": 40.717,
+   "max_speech_s": 4.87,
+   "est_speech_s": 3.11,
+   "syllables": 14,
+   "text": "从出图到改完，一共六分三十八秒。",
+   "say": "从出图到改完，一共六分三十八秒。"
+  },
+  {
+   "shot": "s10",
+   "start": 41.117,
+   "end": 44.75,
+   "max_speech_s": 3.63,
+   "est_speech_s": 3.33,
+   "syllables": 15,
+   "text": "拿你正在等图的那一款，自己跑一遍。",
+   "say": "拿你正在等图的那一款，自己跑一遍。"
+  }
+ ]
+}

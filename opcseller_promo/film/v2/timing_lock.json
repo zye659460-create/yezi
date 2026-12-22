@@ -1,0 +1,15 @@
+{
+ "note": "Shot lengths fixed at the v1 cut, so a change of narration does not move any shot's start or end. build_scene.py uses these instead of the lengths beat_board.py works out. They must add up to the film length.",
+ "durations": {
+  "s1": 3.3,
+  "s2": 4.3,
+  "s3": 4.0,
+  "s4": 6.5,
+  "s5": 3.8,
+  "s6": 2.8,
+  "s7": 4.5,
+  "s8": 6.5,
+  "s9": 5.2667,
+  "s10": 4.0333
+ }
+}

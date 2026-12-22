@@ -1,0 +1,19 @@
+{
+ "note": "Every piece of the screen recording used in the film. in/out are seconds in the recording, crop is [w, h, x, y] in recording pixels (2128x1320), speed 1.0 means original speed. Nothing is sped up: where waiting was cut out, the film says so on screen. The crops leave out the browser bar and tabs (y < 152), the icon rail on the left (x < 86), the translate button on the right edge (x > 2052) and, for the image pages, the settings below the product text where the image model is named. Times to avoid when re-cutting: 0-5 s (recorder overlay), 93.2 s onward on the main-image form (model field in view), 263-290 s (sidebar open), 526-530 s (browser downloads list), 538.3-547 s (the sample list is open: other sellers' ASINs and Amazon links are readable).",
+ "recording": "OPCSeller_完整操作_含属性分析补录.mp4",
+ "clips": {
+  "c3":  {"shot": "s3", "in": 89.05, "out": 93.05, "crop": [800, 1168, 86, 152],   "speed": 1.0, "shows": "主图页：两张原图已上传，填产品信息，底部是「生成主图方案」"},
+  "c4a": {"shot": "s4", "in": 10.55, "out": 12.45, "crop": [1000, 838, 440, 482],  "speed": 1.0, "shows": "属性分析：输入框里的分析指令"},
+  "c4b": {"shot": "s4", "in": 72.0,  "out": 73.5,  "crop": [1000, 840, 440, 460],  "speed": 1.0, "shows": "属性分析进度 3/12：前三步已完成，第 4 步进行中，计时在走"},
+  "c4c": {"shot": "s4", "in": 536.9, "out": 538.2, "crop": [1200, 1000, 240, 0],   "speed": 1.0, "shows": "分析完成：对话里的「96 个有效样本、31 个标准属性」（分析表打开之前）"},
+  "c4d": {"shot": "s4", "in": 547.5, "out": 549.3, "crop": [1262, 1320, 790, 0],   "speed": 1.0, "shows": "分析表 03 产品属性分析：属性值、ASIN 数、提及率；页签上是 96 / 31（没有 ASIN 和链接）"},
+  "c5a": {"shot": "s5", "in": 173.9, "out": 175.2, "crop": [1116, 1030, 936, 290], "speed": 1.0, "shows": "主图生成中：各张图「正在制作」"},
+  "c5b": {"shot": "s5", "in": 383.0, "out": 384.6, "crop": [1900, 970, 150, 350],  "speed": 1.0, "shows": "主图结果页：生成完成，第 1 到 4 张"},
+  "c7a": {"shot": "s7", "in": 355.6, "out": 357.0, "crop": [1112, 1064, 940, 256], "speed": 1.0, "shows": "A+ 生成中：前面的图已出，最后一张「正在生成」"},
+  "c7b": {"shot": "s7", "in": 366.2, "out": 369.5, "crop": [1112, 1064, 940, 256], "speed": 1.0, "shows": "A+ 生成完成：PC 端预览，点到 App 预览"},
+  "c8a": {"shot": "s8", "in": 384.1, "out": 386.4, "crop": [1410, 900, 640, 420],  "speed": 1.0, "shows": "结果页：第 3 张重绘前，左下角有放大圈"},
+  "c8b": {"shot": "s8", "in": 395.2, "out": 397.4, "crop": [1610, 1020, 260, 240], "speed": 1.0, "shows": "「重绘第3张图片」对话框和改过的提示词"},
+  "c8c": {"shot": "s8", "in": 463.0, "out": 464.7, "crop": [1410, 900, 640, 420],  "speed": 1.0, "shows": "重绘中：只有第 3 张在重新生成，其余原样"},
+  "c8d": {"shot": "s8", "in": 522.1, "out": 523.7, "crop": [1410, 900, 640, 420],  "speed": 1.0, "shows": "重绘完成：第 3 张已替换"}
+ }
+}

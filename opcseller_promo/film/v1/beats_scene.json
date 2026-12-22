@@ -1,0 +1,277 @@
+{
+  "schema": "scene.v1",
+  "meta": {
+    "title": "OPCSeller \u5b9e\u6d4b\uff1a\u4e24\u5f20\u539f\u56fe\u5230\u4e00\u6574\u5957\u56fe",
+    "aspect": "9:16",
+    "fps": 30,
+    "target_duration": 45.0,
+    "mode": "greybox",
+    "captions": false
+  },
+  "theme": {
+    "bg": "#0E0F13",
+    "fg": "#F6F3EE",
+    "accent": "#FF8A3D",
+    "muted": "#9AA0AB",
+    "font_heading": "Noto Sans SC",
+    "font_body": "Noto Sans SC"
+  },
+  "shots": [
+    {
+      "id": "s1",
+      "duration": 3.3,
+      "transition": "cut",
+      "camera": {
+        "move": "push-in",
+        "amount": 0.06,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u8fd9\u4e00\u6574\u5957\u56fe\uff0c\u539f\u56fe\u53ea\u6709\u8fd9\u4e24\u5f20\u3002",
+      "beat": "\u4e24\u5f20\u539f\u56fe\u5728\u753b\u9762\u4e2d\u592e\uff0c\u968f\u5373\u5c55\u5f00\u6210\u4e03\u5f20\u4e3b\u56fe\u548c A+ \u7684\u4e5d\u5bab\u683c",
+      "layers": [
+        {
+          "type": "text",
+          "text": "2 \u5f20\u539f\u56fe \u2192 \u4e00\u6574\u5957\u56fe",
+          "style": "title",
+          "x": 0.5,
+          "y": 0.5,
+          "in": 0.3,
+          "anim": "words"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "duration": 4.3,
+      "transition": "cut",
+      "camera": {
+        "move": "drift",
+        "amount": 0.04,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u505a\u4e9a\u9a6c\u900a\u7cbe\u94fa\uff0c\u6700\u6015\u8d27\u5230\u4e86\uff0c\u56fe\u8fd8\u5728\u6392\u671f\u3002",
+      "beat": "\u50ac\u56fe\u7684\u6d88\u606f\u4e00\u6761\u6761\u5f39\u51fa\u6765",
+      "layers": [
+        {
+          "type": "text",
+          "text": "\u8d27\u5230\u4e86\uff0c\u56fe\u8fd8\u5728\u6392\u671f",
+          "style": "subtitle",
+          "x": 0.5,
+          "y": 0.5,
+          "in": 0.3,
+          "anim": "rise"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "duration": 4.0,
+      "transition": "cut",
+      "camera": {
+        "move": "static",
+        "amount": 0.0,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u8fd9\u6b3e\u732b\u7a9d\u8fb9\u51e0\uff0c\u6211\u7528 OPCSeller \u5b9e\u6d4b\u4e86\u4e00\u904d\u3002",
+      "beat": "\u4e24\u5f20\u539f\u56fe\u653e\u5927\uff0c\u6807\u51fa\u5c3a\u5bf8 800\u00d7800 \u548c 620\u00d7620",
+      "layers": [
+        {
+          "type": "text",
+          "text": "\u5b9e\u6d4b\u4e00\u6b3e\uff1a\u85e4\u7f16\u732b\u7a9d\u8fb9\u51e0",
+          "style": "subtitle",
+          "x": 0.5,
+          "y": 0.5,
+          "in": 0.3,
+          "anim": "rise"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "duration": 6.5,
+      "transition": "cut",
+      "camera": {
+        "move": "pull-out",
+        "amount": 0.05,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u5b83\u5148\u53bb\u7f8e\u56fd\u7ad9\u62c6\u540c\u7c7b\u5546\u54c1\uff1a\u4e5d\u5341\u516d\u4e2a\u6709\u6548\u6837\u672c\uff0c\u4e09\u5341\u4e00\u4e2a\u5c5e\u6027\u3002",
+      "beat": "\u5206\u6790\u4efb\u52a1\u540d\u9010\u5b57\u6253\u51fa\uff0c\u4e24\u4e2a\u6570\u5b57\u4f9d\u6b21\u6570\u4e0a\u6765\uff08\u5f55\u5c4f\u5230\u624b\u540e\u6362\u6210\u5206\u6790\u7ed3\u679c\u9875\uff09",
+      "layers": [
+        {
+          "type": "counter",
+          "from": 0,
+          "to": 96,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "x": 0.5,
+          "y": 0.42,
+          "style": "title",
+          "in": 0.2,
+          "dur": 1.4
+        },
+        {
+          "type": "text",
+          "text": "96 \u4e2a\u6709\u6548\u6837\u672c \u00b7 31 \u4e2a\u6807\u51c6\u5c5e\u6027",
+          "style": "subtitle",
+          "x": 0.5,
+          "y": 0.6,
+          "in": 0.7,
+          "anim": "rise"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "duration": 3.8,
+      "transition": "cut",
+      "camera": {
+        "move": "push-in",
+        "amount": 0.06,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u4f20\u4e0a\u4e24\u5f20\u539f\u56fe\uff0c\u4e03\u5f20\u4e3b\u56fe\u4e00\u6b21\u51fa\u9f50\u3002",
+      "beat": "\u4e3b\u56fe 01 \u5230 04 \u9010\u5f20\u6ee1\u5e45\u51fa\u73b0\uff0c\u89d2\u4e0a\u6807\u56fe\u7684\u7c7b\u578b",
+      "layers": [
+        {
+          "type": "text",
+          "text": "7 \u5f20\u4e3b\u56fe \u00b7 \u4e00\u6b21\u51fa\u9f50",
+          "style": "subtitle",
+          "x": 0.5,
+          "y": 0.5,
+          "in": 0.3,
+          "anim": "rise"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "duration": 2.8,
+      "transition": "cut",
+      "camera": {
+        "move": "drift",
+        "amount": 0.04,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u767d\u5e95\u3001\u573a\u666f\u3001\u7ec6\u8282\u3001\u5bf9\u6bd4\uff0c\u90fd\u6709\u3002",
+      "beat": "\u4e3b\u56fe 05 \u5230 07 \u9010\u5f20\u6ee1\u5e45\u51fa\u73b0",
+      "layers": [
+        {
+          "type": "text",
+          "text": "\u767d\u5e95 \u00b7 \u573a\u666f \u00b7 \u7ec6\u8282 \u00b7 \u5bf9\u6bd4",
+          "style": "subtitle",
+          "x": 0.5,
+          "y": 0.5,
+          "in": 0.3,
+          "anim": "rise"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "duration": 4.5,
+      "transition": "cut",
+      "camera": {
+        "move": "static",
+        "amount": 0.0,
+        "ease": "ease-in-out"
+      },
+      "vo": "A+ \u9875\u9762\uff0c\u7535\u8111\u7aef\u3001\u624b\u673a\u7aef\u5404\u4e00\u5957\uff0c\u4e5f\u4e00\u8d77\u51fa\u3002",
+      "beat": "\u5148\u4e24\u5f20\u7535\u8111\u7aef\u6a2a\u5e45\uff0c\u518d\u4e24\u5f20\u624b\u673a\u7aef\u7ad6\u6392",
+      "layers": [
+        {
+          "type": "text",
+          "text": "A+ \u9875\u9762 \u00b7 \u7535\u8111\u7aef + \u624b\u673a\u7aef",
+          "style": "subtitle",
+          "x": 0.5,
+          "y": 0.5,
+          "in": 0.3,
+          "anim": "rise"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "duration": 6.5,
+      "transition": "cut",
+      "camera": {
+        "move": "pull-out",
+        "amount": 0.05,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u7b2c\u4e09\u5f20\u5de6\u4e0b\u89d2\u8fd9\u4e2a\u653e\u5927\u5708\uff0c\u6211\u4e0d\u60f3\u8981\u3002\u53ea\u91cd\u753b\u8fd9\u4e00\u5f20\uff0c\u522b\u7684\u4e0d\u52a8\u3002",
+      "beat": "\u91cd\u7ed8\u524d\u5708\u51fa\u5de6\u4e0b\u89d2\u7684\u653e\u5927\u5708\uff0c\u5207\u5230\u91cd\u7ed8\u540e\u7684\u56fe\uff0c\u5176\u4f59\u516d\u5f20\u7f29\u7565\u56fe\u4e0d\u53d8",
+      "layers": [
+        {
+          "type": "text",
+          "text": "\u53ea\u91cd\u753b\u8fd9\u4e00\u5f20",
+          "style": "subtitle",
+          "x": 0.5,
+          "y": 0.5,
+          "in": 0.3,
+          "anim": "rise"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "duration": 5.2667,
+      "transition": "cut",
+      "camera": {
+        "move": "push-in",
+        "amount": 0.06,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u4ece\u51fa\u56fe\u5230\u6539\u5b8c\uff0c\u516d\u5206\u4e09\u5341\u516b\u79d2\uff0c\u4e00\u5343\u4e94\u767e\u96f6\u516b\u79ef\u5206\u3002",
+      "beat": "\u5927\u5b57\u65f6\u95f4\uff0c\u79ef\u5206\u6570\u4e0a\u6765\uff0c\u4e09\u6839\u67f1\u5b50\u5206\u522b\u662f\u4e3b\u56fe\u3001A+\u3001\u91cd\u7ed8\u7684\u79ef\u5206",
+      "layers": [
+        {
+          "type": "counter",
+          "from": 0,
+          "to": 1508,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "x": 0.5,
+          "y": 0.42,
+          "style": "title",
+          "in": 0.2,
+          "dur": 1.4
+        },
+        {
+          "type": "text",
+          "text": "6 \u5206 38 \u79d2 \u00b7 1,508 \u79ef\u5206",
+          "style": "subtitle",
+          "x": 0.5,
+          "y": 0.6,
+          "in": 0.7,
+          "anim": "rise"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "duration": 4.0333,
+      "transition": "dip",
+      "camera": {
+        "move": "drift",
+        "amount": 0.04,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u62ff\u4f60\u6b63\u5728\u7b49\u56fe\u7684\u90a3\u4e00\u6b3e\uff0c\u81ea\u5df1\u8dd1\u4e00\u904d\u3002",
+      "beat": "\u54c1\u724c\u5b57\u6807\u3001\u53e3\u53f7\u3001\u884c\u52a8\u6309\u94ae",
+      "layers": [
+        {
+          "type": "text",
+          "text": "OPCSeller \u00b7 \u4e0a\u65b0\uff0c\u4e0d\u518d\u7b49\u56fe",
+          "style": "title",
+          "x": 0.5,
+          "y": 0.5,
+          "in": 0.3,
+          "anim": "rise"
+        }
+      ]
+    }
+  ]
+}

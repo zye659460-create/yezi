@@ -1,0 +1,15 @@
+{
+ "note": "Shot lengths conformed to the recorded narration (v3): each is the line's speech length plus breathing room, with extra time on s9 to read the figures and on s10 to read the address. build_scene.py uses these instead of the lengths beat_board.py works out. They must add up to the film length in brief.json.",
+ "durations": {
+  "s1": 3.2,
+  "s2": 3.6,
+  "s3": 3.8,
+  "s4": 5.8,
+  "s5": 3.6,
+  "s6": 3.1,
+  "s7": 3.9,
+  "s8": 5.6,
+  "s9": 4.5,
+  "s10": 4.2
+ }
+}

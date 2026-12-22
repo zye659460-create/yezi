@@ -1,0 +1,180 @@
+{
+ "note": "Measured from the final narration takes. All times are seconds relative to the moment the line starts playing (the cue start). speech_dur is the trimmed audio length. target_shot_s is the suggested shot length (speech plus breathing room).",
+ "lines": [
+  {
+   "shot": "s1",
+   "wav": "vo_s1.wav",
+   "say": "这一整套图，原图只有这两张。",
+   "speech_dur": 2.25,
+   "target_shot_s": 3.2,
+   "phrases": [
+    {
+     "text": "这一整套图，原图只有这两张",
+     "rel_start": 0.0,
+     "rel_end": 2.5
+    }
+   ]
+  },
+  {
+   "shot": "s2",
+   "wav": "vo_s2.wav",
+   "say": "做亚马逊精铺，最怕货到了，图还在排期。",
+   "speech_dur": 2.73,
+   "target_shot_s": 3.5,
+   "phrases": [
+    {
+     "text": "做亚马逊精铺，最怕货到了",
+     "rel_start": 0.0,
+     "rel_end": 1.81
+    },
+    {
+     "text": "图还在排期",
+     "rel_start": 1.87,
+     "rel_end": 2.98
+    }
+   ]
+  },
+  {
+   "shot": "s3",
+   "wav": "vo_s3.wav",
+   "say": "这款猫窝边几，用 OPC Seller 实测一遍。",
+   "speech_dur": 3.13,
+   "target_shot_s": 3.8,
+   "phrases": [
+    {
+     "text": "这款猫窝边几",
+     "rel_start": 0.0,
+     "rel_end": 1.36
+    },
+    {
+     "text": "用 OPC Seller 实测一遍",
+     "rel_start": 1.42,
+     "rel_end": 3.38
+    }
+   ]
+  },
+  {
+   "shot": "s4",
+   "wav": "vo_s4.wav",
+   "say": "先让它在后台拆美国站同类：九十六个有效样本，三十一个属性。",
+   "speech_dur": 4.82,
+   "target_shot_s": 5.7,
+   "phrases": [
+    {
+     "text": "先让它在后台拆美国站同类",
+     "rel_start": 0.0,
+     "rel_end": 2.48
+    },
+    {
+     "text": "九十六个有效样本，三十一个属性",
+     "rel_start": 2.54,
+     "rel_end": 5.07
+    }
+   ]
+  },
+  {
+   "shot": "s5",
+   "wav": "vo_s5.wav",
+   "say": "传上两张原图，七张主图一次出齐。",
+   "speech_dur": 2.98,
+   "target_shot_s": 3.6,
+   "phrases": [
+    {
+     "text": "传上两张原图，七张主图一次出齐",
+     "rel_start": 0.0,
+     "rel_end": 3.23
+    }
+   ]
+  },
+  {
+   "shot": "s6",
+   "wav": "vo_s6.wav",
+   "say": "白底、场景、细节、对比，都有。",
+   "speech_dur": 2.49,
+   "target_shot_s": 3.0,
+   "phrases": [
+    {
+     "text": "白底、场景、细节、对比，都有",
+     "rel_start": 0.0,
+     "rel_end": 2.74
+    }
+   ]
+  },
+  {
+   "shot": "s7",
+   "wav": "vo_s7.wav",
+   "say": "A 加页面，电脑端、手机端各一套，也一起出。",
+   "speech_dur": 3.05,
+   "target_shot_s": 3.9,
+   "phrases": [
+    {
+     "text": "A+ 页面，电脑端、手机端各一套",
+     "rel_start": 0.0,
+     "rel_end": 2.01
+    },
+    {
+     "text": "也一起出",
+     "rel_start": 2.07,
+     "rel_end": 3.3
+    }
+   ]
+  },
+  {
+   "shot": "s8",
+   "wav": "vo_s8.wav",
+   "say": "第三张左下角这个放大圈，我不想要。只重画这一张，别的不动。",
+   "speech_dur": 4.73,
+   "target_shot_s": 5.6,
+   "phrases": [
+    {
+     "text": "第三张左下角这个放大圈",
+     "rel_start": 0.0,
+     "rel_end": 2.02
+    },
+    {
+     "text": "我不想要",
+     "rel_start": 2.08,
+     "rel_end": 2.91
+    },
+    {
+     "text": "只重画这一张，别的不动",
+     "rel_start": 2.97,
+     "rel_end": 4.98
+    }
+   ]
+  },
+  {
+   "shot": "s9",
+   "wav": "vo_s9.wav",
+   "say": "从出图到改完，一共六分三十八秒。",
+   "speech_dur": 2.5,
+   "target_shot_s": 4.2,
+   "phrases": [
+    {
+     "text": "从出图到改完，一共六分三十八秒",
+     "rel_start": 0.0,
+     "rel_end": 2.75
+    }
+   ]
+  },
+  {
+   "shot": "s10",
+   "wav": "vo_s10.wav",
+   "say": "拿你正在等图的那一款，自己跑一遍。",
+   "speech_dur": 2.49,
+   "target_shot_s": 3.9,
+   "phrases": [
+    {
+     "text": "拿你正在等图的那一款",
+     "rel_start": 0.0,
+     "rel_end": 1.92
+    },
+    {
+     "text": "自己跑一遍",
+     "rel_start": 1.98,
+     "rel_end": 2.74
+    }
+   ]
+  }
+ ]
+}

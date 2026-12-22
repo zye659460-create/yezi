@@ -1,0 +1,27 @@
+{
+  "title": "OPC Seller 实测：两张原图到一整套图",
+  "goal": "Get Amazon sellers who are waiting on designers to bring one of their own pending SKUs and run it through OPC Seller / 让正在等图的亚马逊精铺团队拿一款自己的新品来试",
+  "audience": "有稳定上新、美工排不过来的亚马逊精铺公司：老板付钱，运营动手；刷到时还不认识 OPC Seller",
+  "platform": "tiktok",
+  "platform_note": "抖音 / 视频号信息流竖版首发；官网和销售转发用同一条片重排成 16:9",
+  "aspect": "9:16",
+  "duration_s": 45.0,
+  "tone": "一个懂行的人实测给你看：只讲核对过的事实，不夸张，不演戏",
+  "cta": "拿你正在等图的那一款，自己跑一遍",
+  "vo": "ai-voice",
+  "vo_note": "AI 配音（MiniMax speech-2.8-hd，等 API key），不用微软语音；用户不方便真人录音。先出带字幕的无声审片版，静音也能看懂；每句旁白对应一个镜头，配音到手后按 vo_cues.json 的起止时间逐句放入。v2 起镜头时长锁在 timing_lock.json，改旁白不改镜头起止。",
+  "brand": {
+    "bg": "#0A0A0A",
+    "fg": "#F3F6F4",
+    "accent": "#1CC460",
+    "muted": "#98A19C",
+    "font_heading": "Noto Sans SC",
+    "font_body": "Noto Sans SC"
+  },
+  "upgrade_allowed": false,
+  "budget_credits": 0,
+  "real_people": false,
+  "vo_word_budget": 112,
+  "lane": "motion-only",
+  "disclosure": null
+}

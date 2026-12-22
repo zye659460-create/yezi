@@ -1,0 +1,277 @@
+{
+  "schema": "scene.v1",
+  "meta": {
+    "title": "OPC Seller \u5b9e\u6d4b\uff1a\u4e24\u5f20\u539f\u56fe\u5230\u4e00\u6574\u5957\u56fe",
+    "aspect": "9:16",
+    "fps": 30,
+    "target_duration": 45.0,
+    "mode": "greybox",
+    "captions": false
+  },
+  "theme": {
+    "bg": "#0A0A0A",
+    "fg": "#F3F6F4",
+    "accent": "#1CC460",
+    "muted": "#98A19C",
+    "font_heading": "Noto Sans SC",
+    "font_body": "Noto Sans SC"
+  },
+  "shots": [
+    {
+      "id": "s1",
+      "duration": 3.3333,
+      "transition": "cut",
+      "camera": {
+        "move": "push-in",
+        "amount": 0.06,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u8fd9\u4e00\u6574\u5957\u56fe\uff0c\u539f\u56fe\u53ea\u6709\u8fd9\u4e24\u5f20\u3002",
+      "beat": "\u4e24\u5f20\u539f\u56fe\u5728\u753b\u9762\u4e2d\u592e\uff0c\u968f\u5373\u5c55\u5f00\u6210\u4e03\u5f20\u4e3b\u56fe\u548c A+ \u7684\u4e5d\u5bab\u683c",
+      "layers": [
+        {
+          "type": "text",
+          "text": "2 \u5f20\u539f\u56fe \u2192 \u4e00\u6574\u5957\u56fe",
+          "style": "title",
+          "x": 0.5,
+          "y": 0.5,
+          "in": 0.3,
+          "anim": "words"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "duration": 4.3333,
+      "transition": "cut",
+      "camera": {
+        "move": "drift",
+        "amount": 0.04,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u505a\u4e9a\u9a6c\u900a\u7cbe\u94fa\uff0c\u6700\u6015\u8d27\u5230\u4e86\uff0c\u56fe\u8fd8\u5728\u6392\u671f\u3002",
+      "beat": "\u50ac\u56fe\u7684\u6d88\u606f\u4e00\u6761\u6761\u5f39\u51fa\u6765",
+      "layers": [
+        {
+          "type": "text",
+          "text": "\u8d27\u5230\u4e86\uff0c\u56fe\u8fd8\u5728\u6392\u671f",
+          "style": "subtitle",
+          "x": 0.5,
+          "y": 0.5,
+          "in": 0.3,
+          "anim": "rise"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "duration": 4.0,
+      "transition": "cut",
+      "camera": {
+        "move": "static",
+        "amount": 0.0,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u8fd9\u6b3e\u732b\u7a9d\u8fb9\u51e0\uff0c\u7528 OPC Seller \u5b9e\u6d4b\u4e00\u904d\u3002",
+      "beat": "\u5f55\u5c4f\uff1a\u4e3b\u56fe\u9875\uff0c\u4e24\u5f20\u539f\u56fe\u5df2\u4e0a\u4f20\uff0c\u586b\u4ea7\u54c1\u4fe1\u606f\uff0c\u5e95\u90e8\u662f\u300c\u751f\u6210\u4e3b\u56fe\u65b9\u6848\u300d",
+      "layers": [
+        {
+          "type": "text",
+          "text": "\u5b9e\u6d4b\u4e00\u6b3e\uff1a\u85e4\u7f16\u732b\u7a9d\u8fb9\u51e0",
+          "style": "subtitle",
+          "x": 0.5,
+          "y": 0.5,
+          "in": 0.3,
+          "anim": "rise"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "duration": 6.8333,
+      "transition": "cut",
+      "camera": {
+        "move": "pull-out",
+        "amount": 0.05,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u5148\u8ba9\u5b83\u5728\u540e\u53f0\u62c6\u7f8e\u56fd\u7ad9\u540c\u7c7b\uff1a\u4e5d\u5341\u516d\u4e2a\u6709\u6548\u6837\u672c\uff0c\u4e09\u5341\u4e00\u4e2a\u5c5e\u6027\u3002",
+      "beat": "\u5f55\u5c4f\uff1a\u5206\u6790\u6307\u4ee4 \u2192 \u6b65\u9aa4\u5728\u540e\u53f0\u8dd1 \u2192 \u7ed3\u679c\u91cc\u7684\u300c96 \u4e2a\u6709\u6548\u6837\u672c\u300131 \u4e2a\u6807\u51c6\u5c5e\u6027\u300d\u548c\u5206\u6790\u8868\u9875\u7b7e\uff1b\u753b\u9762\u6ce8\u660e\u5206\u6790\u5728\u540e\u53f0\u8fd0\u884c\u7ea6 30 \u5206\u949f",
+      "layers": [
+        {
+          "type": "counter",
+          "from": 0,
+          "to": 96,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "x": 0.5,
+          "y": 0.42,
+          "style": "title",
+          "in": 0.2,
+          "dur": 1.4
+        },
+        {
+          "type": "text",
+          "text": "96 \u4e2a\u6709\u6548\u6837\u672c \u00b7 31 \u4e2a\u6807\u51c6\u5c5e\u6027",
+          "style": "subtitle",
+          "x": 0.5,
+          "y": 0.6,
+          "in": 0.7,
+          "anim": "rise"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "duration": 3.8333,
+      "transition": "cut",
+      "camera": {
+        "move": "push-in",
+        "amount": 0.06,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u4f20\u4e0a\u4e24\u5f20\u539f\u56fe\uff0c\u4e03\u5f20\u4e3b\u56fe\u4e00\u6b21\u51fa\u9f50\u3002",
+      "beat": "\u5f55\u5c4f\uff1a\u5404\u5f20\u56fe\u300c\u6b63\u5728\u5236\u4f5c\u300d\u2192\uff08\u526a\u6389\u7b49\u5f85\uff09\u7ed3\u679c\u9875\u4e00\u6392\u6210\u54c1\uff0c\u518d\u6ee1\u5e45\u653e\u7b2c 1 \u5f20\u767d\u5e95\u4e3b\u56fe",
+      "layers": [
+        {
+          "type": "text",
+          "text": "7 \u5f20\u4e3b\u56fe \u00b7 \u4e00\u6b21\u51fa\u9f50",
+          "style": "subtitle",
+          "x": 0.5,
+          "y": 0.5,
+          "in": 0.3,
+          "anim": "rise"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "duration": 2.8333,
+      "transition": "cut",
+      "camera": {
+        "move": "drift",
+        "amount": 0.04,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u767d\u5e95\u3001\u573a\u666f\u3001\u7ec6\u8282\u3001\u5bf9\u6bd4\uff0c\u90fd\u6709\u3002",
+      "beat": "\u4e3b\u56fe 04 \u5230 07 \u56db\u5f20\u6210\u54c1 2\u00d72",
+      "layers": [
+        {
+          "type": "text",
+          "text": "\u767d\u5e95 \u00b7 \u573a\u666f \u00b7 \u7ec6\u8282 \u00b7 \u5bf9\u6bd4",
+          "style": "subtitle",
+          "x": 0.5,
+          "y": 0.5,
+          "in": 0.3,
+          "anim": "rise"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "duration": 4.5333,
+      "transition": "cut",
+      "camera": {
+        "move": "static",
+        "amount": 0.0,
+        "ease": "ease-in-out"
+      },
+      "vo": "A+ \u9875\u9762\uff0c\u7535\u8111\u7aef\u3001\u624b\u673a\u7aef\u5404\u4e00\u5957\uff0c\u4e5f\u4e00\u8d77\u51fa\u3002",
+      "beat": "\u5f55\u5c4f\uff1aA+ \u6700\u540e\u4e00\u5f20\u300c\u6b63\u5728\u751f\u6210\u300d\u2192\uff08\u526a\u6389\u7b49\u5f85\uff09\u751f\u6210\u5b8c\u6210\uff0cPC \u7aef\u9884\u89c8\u5207\u5230 App \u9884\u89c8",
+      "layers": [
+        {
+          "type": "text",
+          "text": "A+ \u9875\u9762 \u00b7 \u7535\u8111\u7aef + \u624b\u673a\u7aef",
+          "style": "subtitle",
+          "x": 0.5,
+          "y": 0.5,
+          "in": 0.3,
+          "anim": "rise"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "duration": 6.5667,
+      "transition": "cut",
+      "camera": {
+        "move": "pull-out",
+        "amount": 0.05,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u7b2c\u4e09\u5f20\u5de6\u4e0b\u89d2\u8fd9\u4e2a\u653e\u5927\u5708\uff0c\u6211\u4e0d\u60f3\u8981\u3002\u53ea\u91cd\u753b\u8fd9\u4e00\u5f20\uff0c\u522b\u7684\u4e0d\u52a8\u3002",
+      "beat": "\u5f55\u5c4f\uff1a\u7b2c 3 \u5f20\u5de6\u4e0b\u89d2\u7684\u653e\u5927\u5708 \u2192 \u91cd\u7ed8\u5bf9\u8bdd\u6846\u91cc\u7684\u63d0\u793a\u8bcd \u2192 \u53ea\u6709\u7b2c 3 \u5f20\u5728\u91cd\u65b0\u751f\u6210 \u2192\uff08\u526a\u6389\u7b49\u5f85\uff09\u91cd\u7ed8\u540e\u7684\u7b2c 3 \u5f20",
+      "layers": [
+        {
+          "type": "text",
+          "text": "\u53ea\u91cd\u753b\u8fd9\u4e00\u5f20",
+          "style": "subtitle",
+          "x": 0.5,
+          "y": 0.5,
+          "in": 0.3,
+          "anim": "rise"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "duration": 4.6667,
+      "transition": "cut",
+      "camera": {
+        "move": "push-in",
+        "amount": 0.06,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u4ece\u51fa\u56fe\u5230\u6539\u5b8c\uff0c\u4e00\u5171\u516d\u5206\u4e09\u5341\u516b\u79d2\u3002",
+      "beat": "\u5927\u5b57\u65f6\u95f4\uff1b1,508 \u79ef\u5206\u548c\u4e3b\u56fe\u3001A+\u3001\u91cd\u7ed8\u4e09\u6839\u67f1\u5b50\u53ea\u5728\u753b\u9762\u4e0a\u51fa\u73b0\uff0c\u4e0d\u5ff5",
+      "layers": [
+        {
+          "type": "counter",
+          "from": 0,
+          "to": 1508,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "x": 0.5,
+          "y": 0.42,
+          "style": "title",
+          "in": 0.2,
+          "dur": 1.4
+        },
+        {
+          "type": "text",
+          "text": "6 \u5206 38 \u79d2 \u00b7 1,508 \u79ef\u5206",
+          "style": "subtitle",
+          "x": 0.5,
+          "y": 0.6,
+          "in": 0.7,
+          "anim": "rise"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "duration": 4.0667,
+      "transition": "dip",
+      "camera": {
+        "move": "drift",
+        "amount": 0.04,
+        "ease": "ease-in-out"
+      },
+      "vo": "\u62ff\u4f60\u6b63\u5728\u7b49\u56fe\u7684\u90a3\u4e00\u6b3e\uff0c\u81ea\u5df1\u8dd1\u4e00\u904d\u3002",
+      "beat": "\u54c1\u724c\u5b57\u6807\u3001\u53e3\u53f7\u3001\u884c\u52a8\u6309\u94ae\u3001\u57df\u540d",
+      "layers": [
+        {
+          "type": "text",
+          "text": "OPC Seller \u00b7 \u4e0a\u65b0\uff0c\u4e0d\u518d\u7b49\u56fe \u00b7 opcseller.com",
+          "style": "title",
+          "x": 0.5,
+          "y": 0.5,
+          "in": 0.3,
+          "anim": "rise"
+        }
+      ]
+    }
+  ]
+}

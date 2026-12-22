@@ -1,0 +1,12 @@
+# 仓库是公开的：客户素材、录屏片段、积分流水和含素材的成片都不入库（原图使用权未确认）
+assets/
+data/
+clips/
+frames*/
+*.mp4
+*.webm
+*.mov
+# 生成物：build.sh / render.sh 会重新写出来
+animatic*.html
+final*.html
+*.log
