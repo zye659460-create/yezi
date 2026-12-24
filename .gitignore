@@ -6,3 +6,5 @@ data_collector/collector.db
 data_collector/inbox/
 .env
 *.env.local
+data_collector/out/
+data_collector/candidates.csv

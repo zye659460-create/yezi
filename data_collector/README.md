@@ -191,3 +191,28 @@ collector/storage/         数据库表结构与读写
 deploy/                    GitHub Actions、cron 模板
 tests/                     自动化测试
 ```
+
+## 10. 选品抓取与筛选（selection）
+
+抓乐天女装 11 个类目的公开页面（每类当天销量前 100），按款式汇总，再套红线、运费、毛利、过季和 100 分评分，出一份 Excel。
+
+**Windows：双击 `4_select.bat`**。第一次会自动装依赖，抓一轮约 5 分钟，结果在 `out\日期\款式筛选.xlsx`。不需要数据库。
+
+命令行：
+
+```bash
+python -m selection run
+```
+
+**判断 1688 候选：** 把 `examples/candidates_template.csv` 复制成 `data_collector/candidates.csv`，删掉示例行，一行填一个商品，再双击 `4_select.bat`（或运行下面这句）。结果在 `out\日期\候选判断.xlsx`。
+
+```bash
+python -m selection check candidates.csv
+```
+
+- 「款式」列照抄 `款式筛选.xlsx` 里的款式名；「售价円」可以留空，会用市场中位价。
+- 成本没填就显示「待补」，不会硬给结论；重量没填会用假设值，最高只给「小批量测试」。
+
+**改规则不用改代码：** 汇率、佣金、红线词、季节截止日、款式库和人工打分都在 `config/selection.yaml`；日文商品名和脚本在 `config/selection_copy.yaml`。
+
+**抓不到的：** 乐天排行榜站和搜索站（拒绝访问）、TikTok 日本站（人机验证）。程序遇到拒绝、限流、验证码就停，不绕过。1688 的成本、重量、尺码需要你填。

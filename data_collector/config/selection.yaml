@@ -1,0 +1,338 @@
+# 选品抓取与筛选的全部参数。改这里就行，不用改代码。
+# 标「人工」的是主观判断，标「假设」的要用样品实测或工厂报价替换。
+
+source:
+  # 诚实标识自己是程序；不要写店铺名、邮箱等个人信息
+  user_agent: "SelectionResearchBot/0.1"
+  min_interval_seconds: 10
+  # 乐天类目编号 → 名称（2026-12-24 从类目页读到）
+  genres:
+    303656: Tシャツ・カットソー
+    206471: シャツ・ブラウス
+    206488: ニット・セーター
+    403871: カーディガン・ボレロ
+    403923: スウェット・トレーナー
+    403890: ベスト・ジレ
+    206440: パンツ
+    110734: スカート
+    110729: ワンピース
+    555087: コート・ジャケット
+    555091: スーツ・セットアップ
+
+pricing:
+  fx: 24                    # 円/元
+  commission: 0.11          # 后台 11%；官方类目费率 12%，以 Seller Center 为准
+  per_kg_jpy: 340
+  first_weight: {low_kg: 0.35, low_jpy: 245, high_kg: 0.85, high_jpy: 545}
+  discount: 0.65            # 展示折前价 = 售价 ÷ 0.65，仅作参考
+  max_price: 4980           # 建议售价封顶：项目价格档的最高档，新店没评价，不往上定
+  comparable: [1500, 6500]  # 只和券后价在这个范围内的商品比价（円），更贵的是品牌货，没有可比性
+  target_profit_cny: 40     # 没落在下面价格档时的目标毛利
+  margin_above_main: 0.38   # 超过主力档、又没落在利润档的价格，也按 38% 毛利率要求
+  # 价格档：毛利率目标取项目说明里的下限；引流档只保目标毛利额
+  bands:
+    - {name: 引流, low: 2180, high: 2680, margin: null, profit_cny: 30, points: 5}
+    - {name: 主力, low: 3180, high: 3680, margin: 0.44, points: 8}
+    - {name: 利润, low: 4680, high: 4980, margin: 0.38, points: 8}
+
+redlines:
+  max_weight_kg: 0.8
+  heavy_ok_price: 6000      # 超重时，客单 ≥ 6,000 円且毛利 ≥ 45% 才放行
+  heavy_ok_margin: 0.45
+  min_price: 1500
+  required_sizes: [S, M, L, XL]
+  # 标题命中即淘汰（中日文都查）
+  brand_ip: [ディズニー, ミッキー, スヌーピー, サンリオ, キティ, ちいかわ, ポケモン, 迪士尼, 米奇, 史努比, 三丽鸥, 宝可梦, 皮卡丘, 卡通, 动漫, 大牌同款, 大牌风, 小香风同款, 高仿, 复刻, ロゴ, LOGO, logo]
+  licensed: [医薬, 化粧品, 医療機器, サプリ, 食品, 药, 化妆品, 医疗, 保健品, 充电, 电热, 電熱, ヒーター]
+  revealing: [ミニスカート, 肩出し, オフショル, へそ出し, 深V, 透け透け, 超短裙, 迷你裙, 露脐, 露腰, 露肩, 包臀, 蛍光, ネオン, 荧光, スパンコール, 亮片]
+  sized_bra: [ブラジャー, ナイトブラ, 文胸, 罩杯, A-Gカップ]
+  one_size: [フリーサイズ, ワンサイズ, 均码, 均碼]
+
+season:
+  # 现在下单，约多少天后能在日本上架销售（项目口径：约 1 月上旬到日本）
+  arrival_days: 17
+  min_selling_days: 45      # 到货后剩余可卖天数低于这个数 = 过季（人工）
+  # 每类的销售截止日（人工判断，月-日）
+  ends:
+    深冬: "02-15"           # 裏起毛・ボア・中綿・ダウン
+    冬末: "03-10"           # 中厚针织、毛感面料
+    冬春: "04-30"           # 薄针织、开衫、裤子、衬衫
+    春夏: "06-30"
+
+# 从市场样本里排除的商品：不是我们的类目，或大牌价格没有可比性
+market_exclude:
+  not_our_item: [ブラトップ, カップ付き, ナイトブラ, ルームウェア, パジャマ, レギンス, タイツ, レギパン, 福袋, 中古, 付け襟, つけ襟, ペチコート, 着物, 袴, 作業着, 事務服, 制服, マタニティ, 授乳, キッズ, 子供, 水着, ダウンパンツ, スパッツ, 喪服, メンズ]
+  big_brands: [UNITED ARROWS, SHIPS, URBAN RESEARCH, FREAK'S STORE, GLOBAL WORK, NORTH FACE, ノースフェイス, lululemon, モンベル, mont-bell, コロンビア, Columbia, adidas, アディダス, NIKE, ナイキ, PUMA, プーマ, Champion, チャンピオン, POLO, ポロラルフ, 23区, 自由区, 組曲, ICB, nano, NANO, niko and, ROPE, VIS, B.C STOCK, INTERPLANET, UNFILO, N.O.R.C, Spick, COMME CA, natural couture, Mila Owen, Bou Jeloud, Bab , GALLARDAGALANTE, KHA:KI, evernavy, BEAMS, EDIFICE, IENA, SLOBE, JOURNAL STANDARD, Levi, リーバイス, Lee, EDWIN, エドウイン, Wrangler, Discoat, LOWRYS, ローリーズ, OPAQUE, NATURAL BEAUTY, Theory, TOMORROWLAND, ADAM ET ROPE, SNIDEL, FRAY I.D, earth music, studio CLIP, GeeRA, LACOSTE, FRED PERRY, DANTON, ダントン, GRAMICCI, MARGARET HOWELL, COACH, カナダグース, MONCLER]
+
+# 款式库。pattern 是正则，在商品名里匹配；genres 限定类目；exclude 排除。
+# weight_kg = 假设；season / aesthetic / fit / filmable / compliance = 人工（0–满分）。
+# basic: true = GU、优衣库的基本款，竞争度扣分。
+styles:
+  - id: curve_pants
+    name: 弧线裤（カーブ／バレル）
+    genres: [206440]
+    pattern: "カーブパンツ|バレル|コクーンパンツ|カーブデニム|カーブライン"
+    exclude: "デニム"
+    note: "上榜款多带加绒；到货时冬季快结束，拿无绒或薄款"
+    weight_kg: 0.50
+    season: 冬春
+    aesthetic: 17
+    fit: 12
+    filmable: 14
+    compliance: 9
+  - id: denim_wide
+    name: 宽松牛仔裤
+    genres: [206440]
+    pattern: "デニム"
+    exclude: "裏起毛|裏ボア|ニットデニム|デニム風"
+    weight_kg: 0.65
+    season: 冬春
+    aesthetic: 16
+    fit: 10
+    filmable: 12
+    compliance: 9
+    basic: true
+  - id: tuck_wide
+    name: 打褶／中缝阔腿裤
+    genres: [206440]
+    pattern: "(センタープレス|ピンタック|タック|スラックス).*|.*(センタープレス|ピンタック)"
+    exclude: "デニム|カーブ"
+    note: "上榜款多带加绒；到货时冬季快结束，拿无绒款"
+    weight_kg: 0.42
+    season: 冬春
+    aesthetic: 18
+    fit: 12
+    filmable: 12
+    compliance: 9
+    basic: true
+  - id: corduroy_pants
+    name: 灯芯绒裤
+    genres: [206440]
+    pattern: "コーデュロイ"
+    note: "上榜款多带加绒，灯芯绒本身也偏冬"
+    weight_kg: 0.50
+    season: 冬末
+    aesthetic: 17
+    fit: 12
+    filmable: 11
+    compliance: 9
+  - id: fleece_pants
+    name: 加绒裤（裏起毛）
+    genres: [206440]
+    pattern: "裏起毛|裏ボア"
+    weight_kg: 0.55
+    season: 深冬
+    aesthetic: 13
+    fit: 12
+    filmable: 13
+    compliance: 8
+    basic: true
+  - id: flare_pants
+    name: 微喇裤
+    genres: [206440]
+    pattern: "フレアパンツ|フレア パンツ|セミフレア|マーメイドパンツ"
+    note: "上榜款多带加绒；到货时冬季快结束，拿无绒款"
+    weight_kg: 0.40
+    season: 冬春
+    aesthetic: 16
+    fit: 11
+    filmable: 13
+    compliance: 9
+  - id: knit_cardigan
+    name: 针织开衫
+    genres: [403871, 206488]
+    pattern: "カーディガン|カーデ"
+    exclude: "ボレロ|UV|裏起毛|ボア|アンサンブル"
+    weight_kg: 0.35
+    season: 冬春
+    aesthetic: 18
+    fit: 14
+    filmable: 12
+    compliance: 9
+    basic: true
+  - id: rib_highneck
+    name: 高领罗纹针织
+    genres: [206488]
+    pattern: "(リブ.*(ハイネック|タートル|ボトルネック))|((ハイネック|タートル|ボトルネック).*リブ)"
+    exclude: "裏起毛|ワンピース"
+    weight_kg: 0.28
+    season: 冬末
+    aesthetic: 18
+    fit: 14
+    filmable: 11
+    compliance: 9
+    basic: true
+  - id: layered_knit
+    name: 配色／假两件针织
+    genres: [206488, 303656]
+    pattern: "配色|レイヤード風|バイカラー|重ね着風|ドッキング|切り替え"
+    exclude: "裏起毛|ワンピース"
+    weight_kg: 0.33
+    season: 冬春
+    aesthetic: 17
+    fit: 14
+    filmable: 14
+    compliance: 9
+  - id: shaggy_knit
+    name: 毛感针织（シャギー／プードル）
+    genres: [206488, 403871]
+    pattern: "シャギー|プードル|モヘア|フェザー"
+    weight_kg: 0.38
+    season: 冬末
+    aesthetic: 17
+    fit: 14
+    filmable: 13
+    compliance: 7
+  - id: cable_knit
+    name: 麻花／菱格针织
+    genres: [206488, 403871, 403890]
+    pattern: "ケーブル|アーガイル|アラン"
+    weight_kg: 0.48
+    season: 冬末
+    aesthetic: 17
+    fit: 14
+    filmable: 11
+    compliance: 9
+  - id: lace_top
+    name: 蕾丝点缀上衣
+    genres: [206488, 303656, 206471, 403923]
+    pattern: "レース"
+    exclude: "裏起毛|キャミ|インナー|ワンピース"
+    weight_kg: 0.28
+    season: 冬春
+    aesthetic: 17
+    fit: 13
+    filmable: 13
+    compliance: 9
+  - id: blouse
+    name: 通勤衬衫／罩衫
+    genres: [206471]
+    pattern: "ブラウス|シャツ|とろみ"
+    exclude: "裏起毛|レース|フリル|フォーマル|ワンピース|Tシャツ"
+    weight_kg: 0.22
+    season: 春夏
+    aesthetic: 18
+    fit: 13
+    filmable: 11
+    compliance: 9
+    basic: true
+  - id: sweat
+    name: 廓形卫衣（无加绒）
+    genres: [403923]
+    pattern: "スウェット|トレーナー"
+    exclude: "裏起毛|裏シャギー|ボア|ロゴ|プリント|パンツ|セットアップ"
+    weight_kg: 0.45
+    season: 冬春
+    aesthetic: 15
+    fit: 14
+    filmable: 11
+    compliance: 8
+    basic: true
+  - id: gilet
+    name: 长款马甲（ジレ）
+    genres: [403890]
+    pattern: "ジレ|ロングベスト"
+    exclude: "ダウン|中綿|キルティング|ボア|ファー|シャギー|フリース|スウェット|裏毛|ウラケ|ジャンパースカート"
+    weight_kg: 0.45
+    season: 春夏
+    aesthetic: 18
+    fit: 13
+    filmable: 14
+    compliance: 9
+  - id: knit_vest
+    name: 针织马甲
+    genres: [403890]
+    pattern: "ニット"
+    exclude: "ダウン|中綿|キルティング|ボア|ファー|ジレ"
+    weight_kg: 0.28
+    season: 冬春
+    aesthetic: 16
+    fit: 14
+    filmable: 13
+    compliance: 9
+  - id: peplum
+    name: ペプラム上衣
+    genres: [206488, 303656, 206471, 403871, 403890, 403923]
+    pattern: "ペプラム"
+    weight_kg: 0.28
+    season: 春夏
+    aesthetic: 17
+    fit: 13
+    filmable: 14
+    compliance: 9
+  - id: narrow_skirt
+    name: 直筒／鱼尾长裙（ナロー・マーメイド）
+    genres: [110734]
+    pattern: "ナロー|マーメイド|Iライン|タイトスカート|ミラノリブ"
+    exclude: "裏起毛|ボア|ミニ|中綿"
+    weight_kg: 0.40
+    season: 冬春
+    aesthetic: 18
+    fit: 11
+    filmable: 12
+    compliance: 9
+  - id: volume_skirt
+    name: 伞摆长裙（チュール・フレア・プリーツ）
+    genres: [110734]
+    pattern: "チュール|フレア|プリーツ|ギャザー|Aライン"
+    exclude: "裏起毛|ボア|ミニ|中綿|ナロー|マーメイド"
+    weight_kg: 0.40
+    season: 春夏
+    aesthetic: 17
+    fit: 14
+    filmable: 14
+    compliance: 9
+  - id: knit_dress
+    name: 针织连衣裙
+    genres: [110729]
+    pattern: "ニット"
+    exclude: "裏起毛|ミニ|セット|ベスト"
+    weight_kg: 0.55
+    season: 冬末
+    aesthetic: 18
+    fit: 12
+    filmable: 12
+    compliance: 9
+  - id: spring_dress
+    name: 梭织长连衣裙
+    genres: [110729]
+    pattern: "シフォン|とろみ|サテン|プリーツ|シャツワンピ|レース"
+    exclude: "裏起毛|起毛|ニット|ミニ|スウェット"
+    weight_kg: 0.42
+    season: 春夏
+    aesthetic: 17
+    fit: 13
+    filmable: 13
+    compliance: 9
+  - id: knit_setup
+    name: 针织两件套
+    genres: [555091, 206488]
+    pattern: "(ニット.*セットアップ)|(セットアップ.*ニット)"
+    exclude: "裏起毛|ショートパンツ|ルームウェア"
+    weight_kg: 0.75
+    season: 冬末
+    aesthetic: 18
+    fit: 13
+    filmable: 14
+    compliance: 9
+  - id: short_jacket
+    name: 无领／短款外套（非棉服）
+    genres: [555087, 555091]
+    pattern: "ノーカラー|ツイード|ショートジャケット|クラシックジャケット"
+    exclude: "中綿|ダウン|キルティング|ボア|ファー"
+    weight_kg: 0.60
+    season: 冬春
+    aesthetic: 18
+    fit: 11
+    filmable: 12
+    compliance: 9
+  - id: padded_outer
+    name: 棉服／羽绒／ボア外套
+    genres: [555087]
+    pattern: "中綿|ダウン|ボア|キルティング"
+    weight_kg: 0.95
+    season: 深冬
+    aesthetic: 14
+    fit: 13
+    filmable: 12
+    compliance: 8
