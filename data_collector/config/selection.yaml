@@ -59,6 +59,17 @@ season:
     冬春: "04-30"           # 薄针织、开衫、裤子、衬衫
     春夏: "06-30"
 
+# 1688 货源（公开关键词页，只有标价、起订量、供应商；没有重量、尺码、成分）
+supply:
+  domestic_extra_cny: 5     # 假设：国内运费 + 换包装，加到 1688 标价上当产品成本
+  max_pages_per_run: 2      # 1688 连读三四页就弹验证，所以每次只读 2 类，多跑几天慢慢补齐
+  cooldown_hours: 24        # 遇到验证后，多久之内不再访问 1688
+  keep_days: 14             # 抓到的货源价保留多少天
+  max_moq: 20               # 起订量上限，对应「5–20 件/款」的现货测试
+  top_n: 5                  # 每类款式列几个候选
+  # 标题出现这些词就不要：反季、加绒、大码、套装外的品类等
+  exclude: [短袖, 无袖连衣裙, 吊带, 冰丝, 夏季, 夏装, 夏薄, 加绒, 加厚, 羽绒, 棉服, 童装, 女童, 男, 妈妈装, 中老年, 大码, 孕妇, 婚, 舞蹈, 瑜伽, 睡衣, 旗袍, 汉服, 二手, 库存, 尾货, 清仓, 欧美, 性感, 辣妹, JK, 制服, 校服]
+
 # 从市场样本里排除的商品：不是我们的类目，或大牌价格没有可比性
 market_exclude:
   not_our_item: [ブラトップ, カップ付き, ナイトブラ, ルームウェア, パジャマ, レギンス, タイツ, レギパン, 福袋, 中古, 付け襟, つけ襟, ペチコート, 着物, 袴, 作業着, 事務服, 制服, マタニティ, 授乳, キッズ, 子供, 水着, ダウンパンツ, スパッツ, 喪服, メンズ]
@@ -70,6 +81,7 @@ market_exclude:
 styles:
   - id: curve_pants
     name: 弧线裤（カーブ／バレル）
+    supply: {keyword: 弯刀裤女, must: "弯刀|香蕉裤|茧型"}
     genres: [206440]
     pattern: "カーブパンツ|バレル|コクーンパンツ|カーブデニム|カーブライン"
     exclude: "デニム"
@@ -82,6 +94,7 @@ styles:
     compliance: 9
   - id: denim_wide
     name: 宽松牛仔裤
+    supply: {keyword: 宽松阔腿牛仔裤女, must: "牛仔"}
     genres: [206440]
     pattern: "デニム"
     exclude: "裏起毛|裏ボア|ニットデニム|デニム風"
@@ -94,6 +107,7 @@ styles:
     basic: true
   - id: tuck_wide
     name: 打褶／中缝阔腿裤
+    supply: {keyword: 通勤打褶阔腿裤女, must: "阔腿|西装裤|直筒"}
     genres: [206440]
     pattern: "(センタープレス|ピンタック|タック|スラックス).*|.*(センタープレス|ピンタック)"
     exclude: "デニム|カーブ"
@@ -107,6 +121,7 @@ styles:
     basic: true
   - id: corduroy_pants
     name: 灯芯绒裤
+    supply: {keyword: 灯芯绒阔腿裤女, must: "灯芯绒"}
     genres: [206440]
     pattern: "コーデュロイ"
     note: "上榜款多带加绒，灯芯绒本身也偏冬"
@@ -129,6 +144,7 @@ styles:
     basic: true
   - id: flare_pants
     name: 微喇裤
+    supply: {keyword: 微喇裤女通勤, must: "喇"}
     genres: [206440]
     pattern: "フレアパンツ|フレア パンツ|セミフレア|マーメイドパンツ"
     note: "上榜款多带加绒；到货时冬季快结束，拿无绒款"
@@ -140,6 +156,7 @@ styles:
     compliance: 9
   - id: knit_cardigan
     name: 针织开衫
+    supply: {keyword: 针织开衫女春季通勤, must: "开衫"}
     genres: [403871, 206488]
     pattern: "カーディガン|カーデ"
     exclude: "ボレロ|UV|裏起毛|ボア|アンサンブル"
@@ -152,6 +169,7 @@ styles:
     basic: true
   - id: rib_highneck
     name: 高领罗纹针织
+    supply: {keyword: 高领罗纹针织衫女, must: "高领|堆领|半高领"}
     genres: [206488]
     pattern: "(リブ.*(ハイネック|タートル|ボトルネック))|((ハイネック|タートル|ボトルネック).*リブ)"
     exclude: "裏起毛|ワンピース"
@@ -164,6 +182,7 @@ styles:
     basic: true
   - id: layered_knit
     name: 配色／假两件针织
+    supply: {keyword: 拼色假两件针织衫女, must: "假两件|拼色|撞色|配色"}
     genres: [206488, 303656]
     pattern: "配色|レイヤード風|バイカラー|重ね着風|ドッキング|切り替え"
     exclude: "裏起毛|ワンピース"
@@ -175,6 +194,7 @@ styles:
     compliance: 9
   - id: shaggy_knit
     name: 毛感针织（シャギー／プードル）
+    supply: {keyword: 马海毛针织衫女, must: "马海毛|毛绒|仿貂|水貂"}
     genres: [206488, 403871]
     pattern: "シャギー|プードル|モヘア|フェザー"
     weight_kg: 0.38
@@ -185,6 +205,7 @@ styles:
     compliance: 7
   - id: cable_knit
     name: 麻花／菱格针织
+    supply: {keyword: 麻花针织衫女, must: "麻花|菱格|绞花"}
     genres: [206488, 403871, 403890]
     pattern: "ケーブル|アーガイル|アラン"
     weight_kg: 0.48
@@ -195,6 +216,7 @@ styles:
     compliance: 9
   - id: lace_top
     name: 蕾丝点缀上衣
+    supply: {keyword: 蕾丝拼接针织上衣女长袖, must: "蕾丝"}
     genres: [206488, 303656, 206471, 403923]
     pattern: "レース"
     exclude: "裏起毛|キャミ|インナー|ワンピース"
@@ -206,6 +228,7 @@ styles:
     compliance: 9
   - id: blouse
     name: 通勤衬衫／罩衫
+    supply: {keyword: 通勤衬衫女长袖垂感, must: "衬衫|衬衣"}
     genres: [206471]
     pattern: "ブラウス|シャツ|とろみ"
     exclude: "裏起毛|レース|フリル|フォーマル|ワンピース|Tシャツ"
@@ -218,6 +241,7 @@ styles:
     basic: true
   - id: sweat
     name: 廓形卫衣（无加绒）
+    supply: {keyword: 宽松圆领卫衣女无帽, must: "卫衣"}
     genres: [403923]
     pattern: "スウェット|トレーナー"
     exclude: "裏起毛|裏シャギー|ボア|ロゴ|プリント|パンツ|セットアップ"
@@ -230,6 +254,7 @@ styles:
     basic: true
   - id: gilet
     name: 长款马甲（ジレ）
+    supply: {keyword: 西装马甲长款女, must: "马甲"}
     genres: [403890]
     pattern: "ジレ|ロングベスト"
     exclude: "ダウン|中綿|キルティング|ボア|ファー|シャギー|フリース|スウェット|裏毛|ウラケ|ジャンパースカート"
@@ -241,6 +266,7 @@ styles:
     compliance: 9
   - id: knit_vest
     name: 针织马甲
+    supply: {keyword: 针织马甲女, must: "马甲|马夹|背心|坎肩"}
     genres: [403890]
     pattern: "ニット"
     exclude: "ダウン|中綿|キルティング|ボア|ファー|ジレ"
@@ -252,6 +278,7 @@ styles:
     compliance: 9
   - id: peplum
     name: ペプラム上衣
+    supply: {keyword: 收腰荷叶边上衣女长袖, must: "荷叶|收腰|小衫|裙摆|peplum"}
     genres: [206488, 303656, 206471, 403871, 403890, 403923]
     pattern: "ペプラム"
     weight_kg: 0.28
@@ -262,6 +289,7 @@ styles:
     compliance: 9
   - id: narrow_skirt
     name: 直筒／鱼尾长裙（ナロー・マーメイド）
+    supply: {keyword: 针织半身裙女直筒长裙, must: "半身裙|鱼尾|直筒裙|包臀裙"}
     genres: [110734]
     pattern: "ナロー|マーメイド|Iライン|タイトスカート|ミラノリブ"
     exclude: "裏起毛|ボア|ミニ|中綿"
@@ -273,6 +301,7 @@ styles:
     compliance: 9
   - id: volume_skirt
     name: 伞摆长裙（チュール・フレア・プリーツ）
+    supply: {keyword: 网纱半身裙长款女, must: "半身裙|网纱|百褶|伞裙|长裙"}
     genres: [110734]
     pattern: "チュール|フレア|プリーツ|ギャザー|Aライン"
     exclude: "裏起毛|ボア|ミニ|中綿|ナロー|マーメイド"
@@ -284,6 +313,7 @@ styles:
     compliance: 9
   - id: knit_dress
     name: 针织连衣裙
+    supply: {keyword: 针织连衣裙女长袖长款, must: "连衣裙"}
     genres: [110729]
     pattern: "ニット"
     exclude: "裏起毛|ミニ|セット|ベスト"
@@ -295,6 +325,7 @@ styles:
     compliance: 9
   - id: spring_dress
     name: 梭织长连衣裙
+    supply: {keyword: 雪纺连衣裙女长袖长款, must: "连衣裙"}
     genres: [110729]
     pattern: "シフォン|とろみ|サテン|プリーツ|シャツワンピ|レース"
     exclude: "裏起毛|起毛|ニット|ミニ|スウェット"
@@ -306,6 +337,7 @@ styles:
     compliance: 9
   - id: knit_setup
     name: 针织两件套
+    supply: {keyword: 针织套装女两件套半身裙, must: "套装|两件套"}
     genres: [555091, 206488]
     pattern: "(ニット.*セットアップ)|(セットアップ.*ニット)"
     exclude: "裏起毛|ショートパンツ|ルームウェア"
@@ -317,6 +349,7 @@ styles:
     compliance: 9
   - id: short_jacket
     name: 无领／短款外套（非棉服）
+    supply: {keyword: 无领短外套女通勤, must: "外套|小香|夹克"}
     genres: [555087, 555091]
     pattern: "ノーカラー|ツイード|ショートジャケット|クラシックジャケット"
     exclude: "中綿|ダウン|キルティング|ボア|ファー"

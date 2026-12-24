@@ -51,23 +51,38 @@ def _color(ws, col: int) -> None:
         c.fill = PatternFill("solid", fgColor=color)
 
 
-def write_styles_xlsx(path: Path, styles: list[dict], items: list[dict], snapshot: dict, conf: dict, today: date) -> None:
+def write_styles_xlsx(path: Path, styles: list[dict], items: list[dict], snapshot: dict, conf: dict, today: date, supply: dict | None = None) -> None:
     wb = Workbook()
     wb.remove(wb.active)
     dash = lambda r, k: r.get(k) if r.get(k) is not None else "-"
 
     ws = _sheet(wb, "款式结论",
         ["结论", "款式", "总分", "建议售价(円)", "产品成本上限(元)", "按低价位卖的成本上限(元)", "目标毛利(元)", "目标毛利率", "头程(元)",
-         "重量kg(假设)", "到货后可卖天数", "需求", "上榜款数", "最高名次", "低价位P25(円)", "中位价(円)", "高价位P75(円)"]
+         "重量kg(假设)", "到货后可卖天数", "需求", "上榜款数", "最高名次", "低价位P25(円)", "中位价(円)", "高价位P75(円)", "1688标价中位(元)", "1688做得下来/可用货源"]
         + [d for _, d in DIMS] + ["淘汰原因／备注"],
         [[r["verdict"], r["name"], dash(r, "total"), dash(r, "price"), dash(r, "ceiling"), dash(r, "ceiling_low"),
           dash(r, "target"), dash(r, "target_margin"), dash(r, "freight"), r["weight_kg"], r["days_left"], r["demand"],
-          r["hits"], dash(r, "best_rank"), dash(r, "p25"), dash(r, "median"), dash(r, "p75")]
+          r["hits"], dash(r, "best_rank"), dash(r, "p25"), dash(r, "median"), dash(r, "p75"),
+          (r.get("supply") or {}).get("median") or "-", f"{r['supply']['ok']} / {r['supply']['usable']}" if r.get("supply") else "-"]
          + [(r.get("scores") or {}).get(k, "-") for k, _ in DIMS]
          + ["；".join(r["redlines"] + r["notes"])] for r in styles],
-        [12, 30, 8, 11, 12, 14, 10, 10, 9, 10, 11, 7, 8, 8, 11, 11, 11] + [8] * 7 + [38],
+        [12, 30, 8, 11, 12, 14, 10, 10, 9, 10, 11, 7, 8, 8, 11, 11, 11, 11, 13] + [8] * 7 + [38],
         {4: "#,##0", 5: "0.0", 6: "0.0", 7: "0.0", 8: "0%", 9: "0.00", 15: "#,##0", 16: "#,##0", 17: "#,##0"})
     _color(ws, 1)
+
+    if supply:
+        w = conf["supply"]
+        ws = _sheet(wb, "1688候选",
+            ["款式", "1688 标题", "标价(元)", "起订量", "产品成本(元,含假设国内运费包装)", "建议售价(円)", "毛利(元)", "毛利率", "页面显示已售",
+             "回头率", "发货地", "供应商", "尺码 S–XL", "实重(g)", "成分%", "链接"],
+            [[r["name"], o["title"], o["price"], f"{o['moq']}{o['unit'] or ''}", o["cost"], r["price"], o["profit"], o["margin"],
+              o["sold"] or "-", o["repeat_rate"] or "-", o["city"] or "-", o["supplier"], None, None, None, o["url"]]
+             for r in styles if r.get("supply") for o in r["supply"]["top"]],
+            [24, 52, 9, 8, 14, 11, 9, 8, 10, 9, 10, 28, 14, 10, 14, 46],
+            {3: "0.00", 5: "0.00", 6: "#,##0", 7: "0.0", 8: "0%"})
+        for row in ws.iter_rows(min_row=2, min_col=13, max_col=15):
+            for c in row:
+                c.fill = INPUT
 
     # 上架素材：商品名、15 秒脚本、合规、问工厂、风险
     copy = conf.get("copy") or {}
@@ -139,6 +154,13 @@ def write_styles_xlsx(path: Path, styles: list[dict], items: list[dict], snapsho
         ["局限 3", "排行榜里的商品名会被截断，个别商品可能归错款式；评价数只有部分商品能取到"],
         ["红线", f"重量 >{red['max_weight_kg']}kg、均码或缺 S–XL、品牌/IP、需资质、过露/荧光/亮片、需精确罩杯、单价 <{red['min_price']} 円、过季"],
     ]
+    if supply:
+        notes += [
+            ["1688 数据", f"{supply['source']}。已有：" + "；".join(f"{r['name']}（{supply['fetched_at'][r['id']]}）" for r in styles if r["id"] in supply["fetched_at"])
+             + "。其余款式还没有货源价：1688 连读几页就弹人机验证，程序每次只补 2 类"],
+            ["1688 成本", f"标价（最低规格价）+ {conf['supply']['domestic_extra_cny']} 元国内运费和包装（假设）。不是厂家正式报价，毛利按假设重量算"],
+            ["1688 候选怎么选", f"成本不超过上限、起订量 ≤{conf['supply']['max_moq']}、标题没命中红线词；先排有回头率和销量的。尺码、实重、成分页面上没有，黄底格要问厂家，均码直接淘汰"],
+        ]
     _sheet(wb, "口径说明", ["项目", "说明"], notes, [16, 110])
     wb.save(path)
 

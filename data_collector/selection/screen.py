@@ -296,3 +296,37 @@ def screen_candidates(rows: list[dict], styles: list[dict], conf: dict, today: d
             elif row["verdict"] == "上架" and (row["profit"] < row["target"] or any("重量" in a for a in assumed)):
                 row["verdict"] = "小批量测试"      # 毛利没达标或重量没实测，先不直接上架
     return out
+
+
+# ---------- 1688 货源：和成本上限对比 ----------
+def _rate(text: Any) -> float:
+    return _num(text) or 0.0
+
+
+def screen_supply(styles: list[dict], offers_by_style: dict[str, list[dict]], conf: dict) -> None:
+    """给每类款式补上 supply：多少货源价格做得下来，以及最值得先问的几个。"""
+    p, red, sup = conf["pricing"], conf["redlines"], conf["supply"]
+    must = {s["id"]: s["supply"]["must"] for s in conf["styles"] if s.get("supply")}
+    bad_words = red["brand_ip"] + red["licensed"] + red["revealing"] + red["sized_bra"] + red["one_size"] + sup["exclude"]
+    for row in styles:
+        offers = offers_by_style.get(row["id"])
+        if not offers or not row.get("price"):
+            continue
+        usable = []
+        for o in offers:
+            if not re.search(must[row["id"]], o["title"], re.I) or _has_any(o["title"], bad_words):
+                continue
+            cost = o["price"] + sup["domestic_extra_cny"]
+            profit = pricing.profit_cny(row["price"], cost, row["weight_kg"], p)
+            usable.append({**o, "cost": cost, "profit": profit,
+                           "margin": profit / pricing.net_income_cny(row["price"], p), "ok": cost <= row["ceiling"]})
+        if not usable:
+            row["supply"] = {"total": len(offers), "usable": 0, "ok": 0, "median": None, "top": []}
+            continue
+        pick = [o for o in usable if o["ok"] and (o["moq"] or 1) <= sup["max_moq"]]
+        # 有回头率和销量的排前面；价格不参与排序，避免总把最便宜的顶上来
+        pick.sort(key=lambda o: (-(_rate(o["repeat_rate"]) >= 20), -_rate(o["sold"]), -_rate(o["repeat_rate"])))
+        row["supply"] = {
+            "total": len(offers), "usable": len(usable), "ok": sum(o["ok"] for o in usable),
+            "median": statistics.median(o["price"] for o in usable), "top": pick[:sup["top_n"]],
+        }

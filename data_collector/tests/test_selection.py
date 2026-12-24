@@ -1,16 +1,18 @@
 """选品筛选的测试：公式对照项目说明里的算例，红线逐条验证，页面解析用小样本。"""
 
 import json
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 
+import httpx
 import pytest
 import yaml
 
 from collector.errors import StructureChanged
 from selection import pricing
-from selection.cli import ROOT
+from selection.cli import ROOT, cmd_supply, make_fetcher
+from selection.alibaba import keyword_url, parse_offers
 from selection.rakuten import parse_category
-from selection.screen import effective_price, match_style, parse_sizes, screen_candidates, screen_styles, selling_days
+from selection.screen import effective_price, match_style, parse_sizes, screen_candidates, screen_styles, screen_supply, selling_days
 
 CONF = yaml.safe_load((ROOT / "config" / "selection.yaml").read_text(encoding="utf-8"))
 P = CONF["pricing"]
@@ -180,3 +182,60 @@ def test_target_profit_between_bands():
     assert pricing.target_profit(2480, P) == 30
     assert pricing.target_profit(2980, P) == 40
     assert pricing.target_profit(3980, P) == pytest.approx(0.38 * net(3980))
+
+
+# ---------- 1688 货源 ----------
+def _offer_page(products):
+    inner = json.dumps({"search": {"products": products}}, ensure_ascii=False)
+    return "<script>x['home-seo-stream'] = " + json.dumps(inner, ensure_ascii=False) + ";</script>"
+
+
+def _product(n, title, price, **kw):
+    return {"productId": str(n), "title": title, "priceMin": price, "priceMax": price, "moq": 1, "unit": "件",
+            "detailUrl": f"https://detail.1688.com/offer/{n}.html", "isAd": False, **kw}
+
+
+def test_1688_parse_and_url():
+    assert keyword_url("针织马甲女").endswith("/kq/-D5EBD6AFC2EDBCD7C5AE.html")
+    offers = parse_offers(_offer_page([_product(1, "弯刀裤", 30), _product(2, "弯刀裤", 30, isAd=True)]))
+    assert [(o["id"], o["price"]) for o in offers] == [("1", 30.0)]
+    with pytest.raises(StructureChanged):
+        parse_offers("<html>请登录</html>")
+
+
+def test_supply_against_ceiling(styles):
+    offers = parse_offers(_offer_page([
+        _product(1, "弯刀裤女 高腰", 30, repeatRate="30%"), _product(2, "弯刀裤女 贵", 200), _product(3, "弯刀裤女 加绒", 20),
+        _product(4, "弯刀裤女 均码", 20), _product(5, "半身裙", 20), _product(6, "弯刀裤女 大单", 30, moq=100),
+    ]))
+    screen_supply(styles, {"curve_pants": offers}, CONF)
+    s = _style(styles, "curve_pants")["supply"]
+    assert (s["usable"], s["ok"], [o["id"] for o in s["top"]]) == (3, 2, ["1"])
+    assert s["top"][0]["cost"] == 30 + CONF["supply"]["domestic_extra_cny"]
+
+
+def test_supply_stops_on_verification_and_cools_down(tmp_path):
+    """第一页正常、第二页弹验证：保住第一页，停下；冷却期内一次都不访问，过后再试。"""
+    calls = []
+    good = _offer_page([_product(1, "x", 30)])
+
+    def handler(req):
+        if req.url.path == "/robots.txt":
+            return httpx.Response(200, text="User-agent: *\nAllow: /kq/\nDisallow: /")
+        calls.append(req.url.path)
+        return httpx.Response(200, text=good if len(calls) != 2 else "<script src='/_____tmd_____/x'></script>")
+
+    def fetcher():
+        f = make_fetcher(CONF, "t")
+        f.client = httpx.Client(transport=httpx.MockTransport(handler))
+        f.sleep = lambda s: None
+        return f
+
+    todo = [{"id": i, "name": i, "verdict": "小批量测试"} for i in ("curve_pants", "gilet", "peplum")]
+    path, t0 = tmp_path / "s.json", datetime(2026, 12, 24, 15, tzinfo=timezone(timedelta(hours=9)))
+    d = cmd_supply(CONF, todo, path, fetcher(), t0)
+    assert (list(d["offers"]), len(calls)) == (["curve_pants"], 2) and d["blocked_at"]
+    cmd_supply(CONF, todo, path, fetcher(), t0 + timedelta(hours=5))
+    assert len(calls) == 2
+    d = cmd_supply(CONF, todo, path, fetcher(), t0 + timedelta(hours=25))
+    assert list(d["offers"]) == ["curve_pants", "gilet", "peplum"] and d["blocked_at"] is None
